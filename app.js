@@ -21,12 +21,12 @@ const MANGA_DATABASE = [
       "Time Travel"
     ],
     "rating": 4.92,
-    "totalChapters": 1,
+    "totalChapters": 3,
     "releaseDay": "Wed",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "120K",
+      "number": 3,
+      "title": "Chapter 3: The Void Tower Awakening",
+      "views": "145K",
       "dropTime": "Today (Auto-Synced)"
     },
     "isSimulpub": true,
@@ -37,7 +37,18 @@ const MANGA_DATABASE = [
     "chapters": [
       {
         "number": 1,
+        "title": "Chapter 1: The Ten-Year Rebirth",
         "pdfData": "https://muoqixvulkijdsqvehou.supabase.co/storage/v1/object/public/manga-pdfs/chrono-blade/ch-1.pdf"
+      },
+      {
+        "number": 2,
+        "title": "Chapter 2: The Duel of Frozen Steel",
+        "pdfData": "https://muoqixvulkijdsqvehou.supabase.co/storage/v1/object/public/manga-pdfs/chrono-blade/ch-2.pdf"
+      },
+      {
+        "number": 3,
+        "title": "Chapter 3: The Void Tower Awakening",
+        "pdfData": "https://muoqixvulkijdsqvehou.supabase.co/storage/v1/object/public/manga-pdfs/chrono-blade/ch-3.pdf"
       }
     ],
     "author": "Kenji Tachibana",
@@ -57,12 +68,12 @@ const MANGA_DATABASE = [
       "Dungeon"
     ],
     "rating": 4.95,
-    "totalChapters": 2,
+    "totalChapters": 3,
     "releaseDay": "Sun",
     "latestChapter": {
-      "number": 2,
-      "title": "Chapter 2",
-      "views": "120K",
+      "number": 3,
+      "title": "Chapter 3: Flight of the Abyssal Sovereign",
+      "views": "185K",
       "dropTime": "Today (Auto-Synced)"
     },
     "isSimulpub": true,
@@ -71,15 +82,22 @@ const MANGA_DATABASE = [
     "coverColor": { "bg1": "#2e1065", "bg2": "#090514", "accent": "#a855f7" },
     "kanjiSeal": "霊",
     "coverPath": null,
-    "pdfData": "https://muoqixvulkijdsqvehou.supabase.co/storage/v1/object/public/manga-pdfs/solo-necromancer/ch-2.pdf",
+    "pdfData": "https://muoqixvulkijdsqvehou.supabase.co/storage/v1/object/public/manga-pdfs/solo-necromancer/ch-3.pdf",
     "chapters": [
       {
         "number": 1,
+        "title": "Chapter 1: The Crimson Awakening",
         "pdfData": "https://muoqixvulkijdsqvehou.supabase.co/storage/v1/object/public/manga-pdfs/solo-necromancer/ch-1.pdf"
       },
       {
         "number": 2,
+        "title": "Chapter 2: Army of the Ashen Sovereign",
         "pdfData": "https://muoqixvulkijdsqvehou.supabase.co/storage/v1/object/public/manga-pdfs/solo-necromancer/ch-2.pdf"
+      },
+      {
+        "number": 3,
+        "title": "Chapter 3: Flight of the Abyssal Sovereign",
+        "pdfData": "https://muoqixvulkijdsqvehou.supabase.co/storage/v1/object/public/manga-pdfs/solo-necromancer/ch-3.pdf"
       }
     ],
     "author": "Han Jin-Woo",
@@ -100,23 +118,34 @@ const MANGA_DATABASE = [
       "Reijo/Villainess"
     ],
     "rating": 4.89,
-    "totalChapters": 1,
+    "totalChapters": 3,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 1,
-      "title": "Chapter 1",
-      "views": "120K",
-      "dropTime": "Archive Vault"
+      "number": 3,
+      "title": "Chapter 3: The Grand Tea Fair of Lucerna",
+      "views": "160K",
+      "dropTime": "Today (Auto-Synced)"
     },
     "isSimulpub": false,
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx104458-nxiQF7yOEiKn.jpg",
     "coverPath": null,
-    "pdfData": "https://muoqixvulkijdsqvehou.supabase.co/storage/v1/object/public/manga-pdfs/villainess-tea-empire/ch-1.pdf",
+    "pdfData": "https://muoqixvulkijdsqvehou.supabase.co/storage/v1/object/public/manga-pdfs/villainess-tea-empire/ch-3.pdf",
     "chapters": [
       {
         "number": 1,
+        "title": "Chapter 1: A Bouquet of Dried Jasmine",
         "pdfData": "https://muoqixvulkijdsqvehou.supabase.co/storage/v1/object/public/manga-pdfs/villainess-tea-empire/ch-1.pdf"
+      },
+      {
+        "number": 2,
+        "title": "Chapter 2: The Duke's Secret Invitation",
+        "pdfData": "https://muoqixvulkijdsqvehou.supabase.co/storage/v1/object/public/manga-pdfs/villainess-tea-empire/ch-2.pdf"
+      },
+      {
+        "number": 3,
+        "title": "Chapter 3: The Grand Tea Fair of Lucerna",
+        "pdfData": "https://muoqixvulkijdsqvehou.supabase.co/storage/v1/object/public/manga-pdfs/villainess-tea-empire/ch-3.pdf"
       }
     ],
     "author": "Haruka Shirasaki",
@@ -33369,7 +33398,9 @@ async function fetchSupabaseChapters(mangaId) {
           id: r.id,
           number: String(r.chapter_number),
           title: r.title || `Chapter ${r.chapter_number}`,
-          pages: r.total_pages || 1,
+          pages: Array.isArray(r.pages) ? r.pages : (r.total_pages || 1),
+          pageUrls: Array.isArray(r.pages) ? r.pages : (Array.isArray(r.page_urls) ? r.page_urls : null),
+          totalPages: r.total_pages || (Array.isArray(r.pages) ? r.pages.length : 1),
           pdfUrl: r.pdf_url,
           source: 'supabase'
         }));
@@ -34248,42 +34279,64 @@ async function openReader(mangaId, chapterNum = 1, mangadexChapterId = null) {
 
   updateReaderSEOMeta(manga, chapterNum);
 
-  // Resolve distinct chapter PDF specifically for chapterNum (do NOT bleed between chapters)
+  // Resolve distinct chapter pages or PDF specifically for chapterNum (do NOT bleed between chapters)
   let activeChapterPdf = null;
+  let activeChapterPages = null;
+
   if (manga.chapters && Array.isArray(manga.chapters)) {
     const activeChObj = manga.chapters.find(c => String(c.number) === String(chapterNum));
-    if (activeChObj && activeChObj.pdfData) {
-      activeChapterPdf = activeChObj.pdfData;
+    if (activeChObj) {
+      if (activeChObj.pages && Array.isArray(activeChObj.pages) && activeChObj.pages.length > 0) {
+        activeChapterPages = activeChObj.pages;
+      } else if (activeChObj.pdfData) {
+        activeChapterPdf = activeChObj.pdfData;
+      }
     }
   }
 
   // ── Try Supabase Cloud chapters for this specific chapter number
-  if (!activeChapterPdf) {
+  if (!activeChapterPages && !activeChapterPdf) {
     try {
       const sbChapters = await fetchSupabaseChapters(manga.id);
       if (sbChapters) {
         const sbCh = sbChapters.find(c => String(c.number) === String(chapterNum));
-        if (sbCh?.pdfUrl) {
-          activeChapterPdf = sbCh.pdfUrl;
+        if (sbCh) {
+          if (sbCh.pageUrls && Array.isArray(sbCh.pageUrls) && sbCh.pageUrls.length > 0) {
+            activeChapterPages = sbCh.pageUrls;
+          } else if (Array.isArray(sbCh.pages) && sbCh.pages.length > 0) {
+            activeChapterPages = sbCh.pages;
+          } else if (sbCh.pdfUrl) {
+            activeChapterPdf = sbCh.pdfUrl;
+          }
         }
       }
     } catch (e) {}
   }
 
   // ── Try PHP API chapters for this specific chapter number
-  if (!activeChapterPdf) {
+  if (!activeChapterPages && !activeChapterPdf) {
     try {
       const apiChapters = await fetchApiChapters(manga.id);
       if (apiChapters) {
         const apiCh = apiChapters.find(c => String(c.number) === String(chapterNum));
-        if (apiCh?.pdfUrl) {
-          activeChapterPdf = apiCh.pdfUrl;
+        if (apiCh) {
+          if (apiCh.pages && Array.isArray(apiCh.pages) && apiCh.pages.length > 0) {
+            activeChapterPages = apiCh.pages;
+          } else if (apiCh.pdfUrl) {
+            activeChapterPdf = apiCh.pdfUrl;
+          }
         }
       }
     } catch (e) {}
   }
 
-  manga.pdfData = activeChapterPdf;
+  if (activeChapterPages && activeChapterPages.length > 0) {
+    manga.customPages = activeChapterPages;
+    AppState.activeReader.totalPages = activeChapterPages.length;
+    manga.pdfData = null;
+  } else {
+    manga.pdfData = activeChapterPdf;
+  }
 
   // Check if offline chapter is stored first
   try {
@@ -34401,7 +34454,7 @@ async function openReader(mangaId, chapterNum = 1, mangadexChapterId = null) {
   }
 
   // Fetch real pages from MangaDex at-home server if we have a chapter ID
-  if (resolvedChapterId && !AppState.activeReader._offlinePages && !manga.pdfData) {
+  if (!manga.customPages && resolvedChapterId && !AppState.activeReader._offlinePages && !manga.pdfData) {
     try {
       const atHomeRes = await fetch(`https://api.mangadex.org/at-home/server/${resolvedChapterId}`);
       if (atHomeRes.ok) {
