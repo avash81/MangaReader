@@ -34227,8 +34227,9 @@ async function openReader(mangaId, chapterNum = 1, mangadexChapterId = null) {
     }
   }
 
-  // Clear previous live pages so stale images don't show for a new chapter
+  // Clear previous live pages and active chapter PDF so stale files don't persist across chapters
   manga.customPages = null;
+  manga.pdfData = null;
 
   AppState.activeReader.isOpen = true;
   AppState.activeReader.manga = manga;
@@ -34247,39 +34248,42 @@ async function openReader(mangaId, chapterNum = 1, mangadexChapterId = null) {
 
   updateReaderSEOMeta(manga, chapterNum);
 
-  // If series has chapters array with individual PDFs, resolve active chapter PDF
+  // Resolve distinct chapter PDF specifically for chapterNum (do NOT bleed between chapters)
+  let activeChapterPdf = null;
   if (manga.chapters && Array.isArray(manga.chapters)) {
     const activeChObj = manga.chapters.find(c => String(c.number) === String(chapterNum));
     if (activeChObj && activeChObj.pdfData) {
-      manga.pdfData = activeChObj.pdfData;
+      activeChapterPdf = activeChObj.pdfData;
     }
   }
 
-  // ── NEW: Try Supabase Cloud chapters first (database & storage)
-  if (!manga.pdfData) {
+  // ── Try Supabase Cloud chapters for this specific chapter number
+  if (!activeChapterPdf) {
     try {
       const sbChapters = await fetchSupabaseChapters(manga.id);
       if (sbChapters) {
         const sbCh = sbChapters.find(c => String(c.number) === String(chapterNum));
         if (sbCh?.pdfUrl) {
-          manga.pdfData = sbCh.pdfUrl;
+          activeChapterPdf = sbCh.pdfUrl;
         }
       }
     } catch (e) {}
   }
 
-  // ── NEW: Try PHP API chapters first (cPanel) — provides pdf_url for local/Archive PDF chapters
-  if (!manga.pdfData) {
+  // ── Try PHP API chapters for this specific chapter number
+  if (!activeChapterPdf) {
     try {
       const apiChapters = await fetchApiChapters(manga.id);
       if (apiChapters) {
         const apiCh = apiChapters.find(c => String(c.number) === String(chapterNum));
         if (apiCh?.pdfUrl) {
-          manga.pdfData = apiCh.pdfUrl;
+          activeChapterPdf = apiCh.pdfUrl;
         }
       }
     } catch (e) {}
   }
+
+  manga.pdfData = activeChapterPdf;
 
   // Check if offline chapter is stored first
   try {
