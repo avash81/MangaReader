@@ -185,6 +185,17 @@ function buildPageHtml(manga) {
           <div class="series-related-links" style="margin-top:12px;">
             <strong>Related ${esc(genres[0])} Series:</strong> ${related.map(r => `<a href="/manga/${encodeURIComponent(r.slug || r.id)}">${esc(r.title)}</a>`).join(' • ')}
           </div>
+          <div class="series-faq-ssr" style="margin-top:14px;">
+            <h2>Frequently Asked Questions</h2>
+            <dl>
+              <dt><strong>How many chapters does ${esc(manga.title)} have?</strong></dt>
+              <dd>${esc(manga.title)} currently lists ${totalCh > 0 ? totalCh + ' chapters' : 'all indexed chapters'} on Managaa.</dd>
+              <dt><strong>Who is the author of ${esc(manga.title)}?</strong></dt>
+              <dd>${esc(manga.title)} is written by ${esc(author)}${artist !== author ? ` and illustrated by ${esc(artist)}` : ''}.</dd>
+              <dt><strong>What genre is ${esc(manga.title)}?</strong></dt>
+              <dd>${esc(manga.title)} is a ${esc(manga.demographic || '')} ${esc(manga.type || 'Manga')} featuring ${esc(genres.join(', '))}.</dd>
+            </dl>
+          </div>
         </div>
       </div>
     </section>`;
