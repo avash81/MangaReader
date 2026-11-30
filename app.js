@@ -14162,7 +14162,7 @@ const MANGA_DATABASE = [
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30106-GgFOXeyB70xj.png",
     "coverPath": null,
-    "mangadexId": "78218ec5-b7ea-4c03-accd-df98c3d8e350",
+    "mangadexId": "e4967558-c7fa-4c48-9a4f-1e462f50fb2c",
     "anilistId": 30106,
     "trailerUrl": "W8pQIpheFSw",
     "author": "CLAMP",
@@ -16497,7 +16497,7 @@ const MANGA_DATABASE = [
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx118269-EDtI7KeGpewU.jpg",
     "coverPath": null,
-    "mangadexId": "d2ff93e0-2c15-4f92-9ea4-ca029f7b9acc",
+    "mangadexId": "04f2b88a-e167-410e-ac38-4fd4777f4e0f",
     "anilistId": 118269,
     "trailerUrl": null,
     "author": "Wenzhi Lizi",
@@ -26256,7 +26256,7 @@ const MANGA_DATABASE = [
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx149332-adkSyOFY3c5U.jpg",
     "coverPath": null,
-    "mangadexId": "3ce2d473-dc22-4b93-8ad7-8b65bb466771",
+    "mangadexId": "85a8ebda-9959-4244-ad03-a2d9f6a746a2",
     "anilistId": 149332,
     "trailerUrl": "UspJjUOFrFQ",
     "author": "Hwangje Penguin",
@@ -28915,7 +28915,7 @@ const MANGA_DATABASE = [
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx87296-4HLEXxFNZyKg.jpg",
     "coverPath": null,
-    "mangadexId": "78218ec5-b7ea-4c03-accd-df98c3d8e350",
+    "mangadexId": "e4967558-c7fa-4c48-9a4f-1e462f50fb2c",
     "anilistId": 87296,
     "trailerUrl": "nS8-sAm9M9U",
     "author": "Norio Yamakawa",
@@ -29134,7 +29134,7 @@ const MANGA_DATABASE = [
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx104030-KSBHOdns0PPV.jpg",
     "coverPath": null,
-    "mangadexId": "5b67448e-ddf3-49d2-9701-c1edd8f0e7ee",
+    "mangadexId": "3fba42cf-2ad6-4c30-a7ab-46cb8149208a",
     "anilistId": 104030,
     "trailerUrl": "6ySfGSAbNc0",
     "author": "Bungou Stray Dogs DA Seisaku Iinkai",
@@ -31043,7 +31043,7 @@ const MANGA_DATABASE = [
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx104664-SzR4e85Xjrk9.jpg",
     "coverPath": null,
-    "mangadexId": "470ac1ec-c3dd-4dc2-9e5d-0104600ed1a5",
+    "mangadexId": "a2c1d849-af05-4bbc-b2a7-866ebb10331f",
     "anilistId": 104664,
     "trailerUrl": null,
     "author": "Shou Hinata",
@@ -31760,7 +31760,7 @@ const MANGA_DATABASE = [
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx117802-CsCjUyuG4lSB.jpg",
     "coverPath": null,
-    "mangadexId": "470ac1ec-c3dd-4dc2-9e5d-0104600ed1a5",
+    "mangadexId": "a2c1d849-af05-4bbc-b2a7-866ebb10331f",
     "anilistId": 117802,
     "trailerUrl": "kpaga_3BWfQ",
     "author": "Ryou Ishiyama",
@@ -35531,10 +35531,20 @@ function renderReaderViewport() {
   const hasLivePages = (manga.customPages && manga.customPages.length > 0) || (AppState.activeReader._offlinePages && AppState.activeReader._offlinePages.length > 0);
 
   // If no live image pages are available for this specific chapter, show an Official Release Bridge Card
-  const isKodansha = /attack on titan|shingeki|vinland|fairy tail|tokyo revengers|alita|gunnm|ghost in the shell|inuyashiki|parasyte|kiseijuu|gto|great teacher onizuka|inuyasha|ushio and tora|ushio to tora/i.test(manga.title);
-  const isViz = /one-punch man|my hero academia|demon slayer|jujutsu kaisen|chainsaw man|bleach|naruto|frieren|claymore|dr\. stone|nausicaa|assassination classroom|promised neverland|jigokuraku|hell's paradise|kengan ashura|sakamoto days|dandadan|spy x family|seven deadly sins|nanatsu no taizai|black clover|ranma|blue exorcist|ao no exorcist|kaiju no\. 8|mashle/i.test(manga.title);
+  const KODANSHA_IDS = new Set(["mv-al-87395","mv-al-118371","mv-al-98263","mv-al-86569","mv-al-107237","attack-on-titan","mv-al-86099","mv-al-94490","mv-al-53390","mv-al-86355","mv-al-169272","mv-al-33575","mv-al-86399","mv-al-101311","mv-al-30401","mv-al-106130","mv-al-54692","mv-al-122063","mv-al-86279","mv-al-105332","mv-al-99757","mv-al-135083","mv-al-47904","mv-al-97830","mv-al-43897","mv-al-41243","mv-al-85199","mv-al-99346","mv-al-125116","fairy-tail","heroic-legend-of-arslan","tokyo-revengers"]);
+  const MANGAUP_IDS = new Set(["mv-al-54875","mv-al-98741","mv-al-42854","mv-al-59211","mv-al-108946","mv-al-106176","mv-al-138928","mv-al-114531","mv-al-105865","mv-al-106531","mv-al-40010"]);
+  const COMIKEY_IDS = new Set(["mv-al-126399","mv-al-86265","mv-al-105641","mv-al-85898","mv-al-45805","mv-al-85533","mv-al-159142","mv-al-99758"]);
+  const VIZ_IDS = new Set(["mv-al-30583","mv-al-87510","fushigi-yugi","ranma-half"]);
+  const TAPAS_IDS = new Set(["mv-al-131128"]);
+
+  const isKodansha = KODANSHA_IDS.has(manga.id) || /attack on titan|shingeki|vinland|fairy tail|tokyo revengers|alita|gunnm|ghost in the shell|inuyashiki|parasyte|kiseijuu|gto|great teacher onizuka|inuyasha|ushio and tora|ushio to tora|a silent voice|grand blue|witch hat atelier|blue lock|blue period|the fable/i.test(manga.title);
+  const isViz = VIZ_IDS.has(manga.id) || /one-punch man|my hero academia|demon slayer|jujutsu kaisen|chainsaw man|bleach|naruto|frieren|claymore|dr\. stone|nausicaa|assassination classroom|promised neverland|jigokuraku|hell's paradise|sakamoto days|dandadan|spy x family|seven deadly sins|nanatsu no taizai|black clover|ranma|blue exorcist|ao no exorcist|kaiju no\. 8|mashle|goodnight punpun|pluto/i.test(manga.title);
   const isDarkHorse = /mob psycho 100|berserk|gantz|hellsing|lone wolf and cub|blade of the immortal|cowboy bebop/i.test(manga.title);
-  const isYenPress = /soul eater|dungeon meshi|delicious in dungeon|to your eternity|heroic legend of arslan|arslan senki|faraway paladin|saihate no paladin/i.test(manga.title);
+  const isYenPress = /soul eater|dungeon meshi|delicious in dungeon|to your eternity|heroic legend of arslan|arslan senki|faraway paladin|saihate no paladin|pandora hearts|monogatari|rascal does not dream|umineko/i.test(manga.title);
+  const isMangaUp = MANGAUP_IDS.has(manga.id);
+  const isComikey = COMIKEY_IDS.has(manga.id) || /kengan ashura/i.test(manga.title);
+  const isTapas = TAPAS_IDS.has(manga.id);
+  const isWebtoon = !isKodansha && !isViz && !isDarkHorse && !isYenPress && !isMangaUp && !isComikey && !isTapas && /manhwa|webtoon/i.test(manga.type || "");
 
   let publisherName = "MangaPlus / Shueisha";
   let publisherUrl = `https://mangaplus.shueisha.co.jp/search/result?keyword=${encodeURIComponent(manga.title)}`;
@@ -35545,12 +35555,24 @@ function renderReaderViewport() {
   } else if (isDarkHorse) {
     publisherName = "Dark Horse Comics";
     publisherUrl = `https://www.darkhorse.com/Search/${encodeURIComponent(manga.title)}`;
+  } else if (isMangaUp) {
+    publisherName = "Square Enix / Manga UP!";
+    publisherUrl = `https://global.manga-up.com/`;
+  } else if (isComikey) {
+    publisherName = "Comikey Official";
+    publisherUrl = `https://comikey.com/search/?q=${encodeURIComponent(manga.title)}`;
+  } else if (isTapas) {
+    publisherName = "Tapas Official";
+    publisherUrl = `https://tapas.io/search?q=${encodeURIComponent(manga.title)}`;
   } else if (isYenPress) {
     publisherName = "Yen Press / Square Enix";
     publisherUrl = `https://yenpress.com/search?q=${encodeURIComponent(manga.title)}`;
   } else if (isViz) {
     publisherName = "VIZ Media / Shonen Jump";
     publisherUrl = `https://www.viz.com/search?search=${encodeURIComponent(manga.title)}`;
+  } else if (isWebtoon) {
+    publisherName = "WEBTOON / Official Manhwa";
+    publisherUrl = `https://www.webtoons.com/en/search?keyword=${encodeURIComponent(manga.title)}`;
   }
 
   const officialBridgeHtml = !hasLivePages ? `
