@@ -3877,6 +3877,106 @@ const MANGA_DATABASE = [
     "language": "ja"
   },
   {
+    "id": "gantz",
+    "title": "Gantz",
+    "altTitle": "ガンツ",
+    "type": "Manga",
+    "demographic": "Seinen",
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "Psychological",
+      "Horror",
+      "Supernatural"
+    ],
+    "rating": 4.6,
+    "totalChapters": 383,
+    "releaseDay": "Archive",
+    "latestChapter": {
+      "number": 383,
+      "title": "Chapter 383",
+      "views": "280K",
+      "dropTime": "Completed"
+    },
+    "isSimulpub": false,
+    "isFeatured": true,
+    "coverUrl": "https://uploads.mangadex.org/covers/c37d93a8-9c50-49b3-bd71-143937f4288e/c8755224-2f04-4185-876c-9520ae2009d5.jpg",
+    "coverPath": null,
+    "mangadexId": "c37d93a8-9c50-49b3-bd71-143937f4288e",
+    "anilistId": 30564,
+    "trailerUrl": null,
+    "author": "Hiroya Oku",
+    "artist": "Hiroya Oku",
+    "synopsis": "Thought your life was bad? Sometimes, death is worse. There is no salvation, peace, nor god waiting to receive you into their care. But wait, a god? Maybe you are talking about that big black sphere stuck in the room with you. Now you are thrown into a game, voting in alien green men and robot monsters for chance to survive.",
+    "language": "ja"
+  },
+  {
+    "id": "inuyashiki",
+    "title": "Inuyashiki",
+    "altTitle": "いぬやしき",
+    "type": "Manga",
+    "demographic": "Seinen",
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "Psychological",
+      "Drama"
+    ],
+    "rating": 4.4,
+    "totalChapters": 85,
+    "releaseDay": "Archive",
+    "latestChapter": {
+      "number": 85,
+      "title": "Chapter 85",
+      "views": "110K",
+      "dropTime": "Completed"
+    },
+    "isSimulpub": false,
+    "isFeatured": false,
+    "coverUrl": "https://uploads.mangadex.org/covers/80f496eb-9ab2-4f9a-8e9b-1f6bd3bc8c03/2439adad-0366-40bb-8535-614c55790a08.jpg",
+    "coverPath": null,
+    "mangadexId": "80f496eb-9ab2-4f9a-8e9b-1f6bd3bc8c03",
+    "anilistId": 85222,
+    "trailerUrl": null,
+    "author": "Hiroya Oku",
+    "artist": "Hiroya Oku",
+    "synopsis": "Ichiro Inuyashiki is down on his luck. While only 58 years old, his geriatric looks often have him written off as a pathetic old man by the world around him. Following an extraterrestrial explosion in a park, he awakens to find his body replaced by a mechanical weapon of incredible power.",
+    "language": "ja"
+  },
+  {
+    "id": "ghost-in-the-shell",
+    "title": "Ghost in the Shell",
+    "altTitle": "攻殻機動隊",
+    "type": "Manga",
+    "demographic": "Seinen",
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "Cyberpunk",
+      "Psychological"
+    ],
+    "rating": 4.7,
+    "totalChapters": 12,
+    "releaseDay": "Archive",
+    "latestChapter": {
+      "number": 12,
+      "title": "Chapter 12",
+      "views": "195K",
+      "dropTime": "Completed"
+    },
+    "isSimulpub": false,
+    "isFeatured": true,
+    "coverUrl": "https://uploads.mangadex.org/covers/c4994dc6-f2ee-4eb7-a00c-ebca63b35268/7ef52662-aa4a-49f4-9158-7cddb42181c7.jpg",
+    "coverPath": null,
+    "mangadexId": "c4994dc6-f2ee-4eb7-a00c-ebca63b35268",
+    "anilistId": 31023,
+    "trailerUrl": null,
+    "author": "Masamune Shirow",
+    "artist": "Masamune Shirow",
+    "synopsis": "Deep into the twenty-first century, the line between man and machine has been inexorably blurred as humans rely on the enhancement of mechanical implants and robots are upgraded with human tissue. Major Motoko Kusanagi and Section 9 investigate cybernetic terrorism and rogue synthetic organisms.",
+    "language": "ja"
+  },
+  {
     "id": "naruto",
     "title": "Naruto",
     "author": "Masashi Kishimoto",
@@ -34784,7 +34884,7 @@ function renderReaderViewport() {
   const hasLivePages = (manga.customPages && manga.customPages.length > 0) || (AppState.activeReader._offlinePages && AppState.activeReader._offlinePages.length > 0);
 
   // If no live image pages are available for this specific chapter, show an Official Release Bridge Card
-  const isKodansha = /attack on titan|shingeki|vinland|fairy tail|tokyo revengers|alita|gunnm/i.test(manga.title);
+  const isKodansha = /attack on titan|shingeki|vinland|fairy tail|tokyo revengers|alita|gunnm|ghost in the shell|inuyashiki|parasyte|kiseijuu/i.test(manga.title);
   const isViz = /one-punch man|my hero academia|demon slayer|jujutsu kaisen|chainsaw man|bleach|naruto|frieren|claymore/i.test(manga.title);
   const isDarkHorse = /mob psycho 100|berserk|gantz|hellsing|lone wolf and cub|blade of the immortal/i.test(manga.title);
 
