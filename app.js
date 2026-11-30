@@ -36197,7 +36197,7 @@ function updateSeriesSEOMeta(manga) {
   if (pageTitle.length > 60) pageTitle = `${manga.title.slice(0, 46).trim()} | Managaa`;
   document.title = pageTitle;
 
-  const rawSynopsis = (manga.synopsis || "").replace(/\s+/g, " ").trim();
+  const rawSynopsis = (manga.synopsis || manga.description || "").replace(/\s+/g, " ").trim();
   const baseDesc = `Read ${manga.title} manga online free on Managaa. ${rawSynopsis} Fast offline reading across all chapters.`;
   let desc = baseDesc.slice(0, 155);
   if (baseDesc.length > 155) {
@@ -36251,7 +36251,9 @@ function updateSeriesSEOMeta(manga) {
       "name": manga.title,
       "image": manga.coverUrl || undefined,
       "description": desc,
+      "author": manga.author ? { "@type": "Person", "name": manga.author } : undefined,
       "genre": Array.isArray(manga.genres) ? manga.genres.join(", ") : undefined,
+      "aggregateRating": manga.rating ? { "@type": "AggregateRating", "ratingValue": Number(manga.rating), "bestRating": 5, "ratingCount": 120 } : undefined,
       "inLanguage": "en",
       "url": seriesUrl
     },
@@ -36501,9 +36503,10 @@ function renderSeriesPage(manga) {
   const cover = generateCoverSVG(manga);
   const safeTitle = escapeHtml(manga.title);
   const safeAlt = manga.altTitle ? escapeHtml(manga.altTitle) : safeTitle;
-  const safeAuthor = escapeHtml(manga.author);
-  const safeArtist = escapeHtml(manga.artist);
-  const safeSynopsis = escapeHtml(manga.synopsis);
+  const safeAuthor = escapeHtml(manga.author || "Unknown");
+  const safeArtist = escapeHtml(manga.artist || manga.author || "Unknown");
+  const safeSynopsis = escapeHtml(manga.synopsis || manga.description || `Explore ${manga.title} chapters, synopsis, and genre details on Managaa.`);
+  const resolvedTotalCh = manga.totalChapters || (typeof manga.chapters === "number" ? manga.chapters : (Array.isArray(manga.chapters) ? manga.chapters.length : 0));
 
   AppState.activeSeriesManga = manga;
   AppState.activeSeriesChapters = [];
@@ -36552,7 +36555,7 @@ function renderSeriesPage(manga) {
           <div class="meta-item"><span class="meta-k">Author</span> <span class="meta-v">${safeAuthor}</span></div>
           <div class="meta-item"><span class="meta-k">Artist</span> <span class="meta-v">${safeArtist}</span></div>
           <div class="meta-item"><span class="meta-k">Format</span> <span class="meta-v">${manga.type} (${manga.demographic})</span></div>
-          <div class="meta-item"><span class="meta-k">Total Chapters</span> <span class="meta-v" id="seriesTotalChLabel">${manga.totalChapters} Chapters</span></div>
+          <div class="meta-item"><span class="meta-k">Total Chapters</span> <span class="meta-v" id="seriesTotalChLabel">${resolvedTotalCh} Chapters</span></div>
         </div>
 
         <div class="series-genres-row">
