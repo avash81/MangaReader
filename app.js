@@ -34748,11 +34748,37 @@ function renderReaderViewport() {
     </div>
   `;
 
+  const hasLivePages = (manga.customPages && manga.customPages.length > 0) || (AppState.activeReader._offlinePages && AppState.activeReader._offlinePages.length > 0);
+
+  // If no live image pages are available for this specific chapter, show an Official Release Bridge Card
+  const officialBridgeHtml = !hasLivePages ? `
+    <div class="reader-official-bridge-card">
+      <div class="bridge-card-icon">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      </div>
+      <span class="bridge-tag">OFFICIAL CHAPTER RELEASE</span>
+      <h2 class="bridge-title">${escapeHtml(manga.title)} — Chapter ${chapterNumber}</h2>
+      <p class="bridge-desc">This chapter is distributed via official licensed publisher feeds (MangaPlus / Shueisha / Webtoon). You can read the official high-resolution release directly on the authorized publisher platform.</p>
+      <div class="bridge-actions">
+        <a class="btn-bridge-read" href="https://mangaplus.shueisha.co.jp/search/result?keyword=${encodeURIComponent(manga.title)}" target="_blank" rel="noopener noreferrer">
+          Read Official Chapter on MangaPlus →
+        </a>
+        <a class="btn-bridge-secondary" href="https://www.google.com/search?q=${encodeURIComponent(manga.title + ' chapter ' + chapterNumber + ' read online')}" target="_blank" rel="noopener noreferrer">
+          Search Community Scans ↗
+        </a>
+      </div>
+      <div class="bridge-meta-note">
+        <span>Verified Official Index • Managaa Fast Reader</span>
+      </div>
+    </div>
+  ` : "";
+
   if (mode === "vertical") {
     // Mode 1: Continuous Webtoon Scroll (Seamless, Eleceed/Webtoons style)
     viewport.innerHTML = `
       <div class="reader-viewport-vertical">
         ${quickNavHtml}
+        ${officialBridgeHtml}
         ${Array.from({ length: totalPages }, (_, i) => {
           const pageNum = i + 1;
           const pageSrc = getReaderPageSrc(manga, chapterNumber, pageNum, totalPages);

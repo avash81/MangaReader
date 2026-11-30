@@ -5308,3 +5308,107 @@ body {
   color: #ffffff;
   transform: translateY(-2px);
 }
+
+/* ── Official Publisher Release Bridge Card ── */
+.reader-official-bridge-card {
+  max-width: 680px;
+  width: 90%;
+  margin: 24px auto 32px;
+  background: #ffffff;
+  border: 1.5px solid #e4e4e7;
+  border-radius: 16px;
+  padding: 36px 28px 28px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.bridge-card-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: rgba(194, 65, 12, 0.1);
+  color: #c2410c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+}
+
+.bridge-tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #c2410c;
+  background: rgba(194, 65, 12, 0.08);
+  padding: 4px 10px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+.bridge-title {
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: #18181b;
+  margin: 0 0 10px;
+}
+
+.bridge-desc {
+  font-size: 0.95rem;
+  color: #52525b;
+  line-height: 1.6;
+  margin: 0 auto 24px;
+  max-width: 540px;
+}
+
+.bridge-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.btn-bridge-read {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #c2410c;
+  color: #ffffff !important;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.btn-bridge-read:hover {
+  background: #9a3412;
+  transform: translateY(-1px);
+}
+
+.btn-bridge-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #f4f4f5;
+  color: #27272a !important;
+  border: 1px solid #d4d4d8;
+  font-weight: 600;
+  font-size: 0.92rem;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.15s ease;
+}
+
+.btn-bridge-secondary:hover {
+  background: #e4e4e7;
+}
+
+.bridge-meta-note {
+  font-size: 0.78rem;
+  color: #a1a1aa;
+  margin-top: 8px;
+}
