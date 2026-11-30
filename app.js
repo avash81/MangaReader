@@ -1334,7 +1334,7 @@ const MANGA_DATABASE = [
   {
     "id": "mv-al-118586",
     "anilistId": 118586,
-    "mangadexId": "1d55e985-8379-41bc-aeca-acd069bcadd0",
+    "mangadexId": "b0b721ff-c388-4486-aa0f-c2b0bb321512",
     "title": "Frieren: Beyond Journey’s End",
     "altTitle": "葬送のフリーレン",
     "type": "Manga",
@@ -1696,7 +1696,7 @@ const MANGA_DATABASE = [
   {
     "id": "mv-al-86559",
     "anilistId": 86559,
-    "mangadexId": "8847f905-550d-4fe6-bcda-ac2b896789c7",
+    "mangadexId": "738c875c-1a67-4365-862f-50ade14f8133",
     "title": "Golden Kamuy",
     "altTitle": "ゴールデンカムイ",
     "type": "Manga",
@@ -2927,7 +2927,7 @@ const MANGA_DATABASE = [
   {
     "id": "mv-al-86551",
     "anilistId": 86551,
-    "mangadexId": "fe1c6cb0-bfc5-4809-b261-1238876d97b6",
+    "mangadexId": "80422e14-b9ad-4fda-970f-de370d5fa4e5",
     "title": "Made in Abyss",
     "altTitle": "メイドインアビス",
     "type": "Manga",
@@ -11734,7 +11734,7 @@ const MANGA_DATABASE = [
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30022-jxTlViun1o10.jpg",
     "coverPath": null,
-    "mangadexId": "8311ab2d-f034-4e7a-8635-4dce27bf6027",
+    "mangadexId": "d89dec94-7772-4b1a-b65d-c4bb01e72fd7",
     "anilistId": 30022,
     "trailerUrl": "Y_Ld48VSU0k",
     "author": "Nobuhiro Watsuki",
@@ -16589,7 +16589,7 @@ const MANGA_DATABASE = [
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30768-CQ5ITQ2YAX7R.jpg",
     "coverPath": null,
-    "mangadexId": "eb0ac32a-452a-44f4-8df2-1aad97eaaa9c",
+    "mangadexId": "f64f7752-f0b5-4a21-913c-e8b077e0b8b2",
     "anilistId": 30768,
     "trailerUrl": null,
     "author": "Yukito Kishiro",
@@ -25519,7 +25519,7 @@ const MANGA_DATABASE = [
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx31149-TOwqxOlY1Zs0.jpg",
     "coverPath": null,
-    "mangadexId": "8be4e41b-6dc6-4840-ae4a-bbe74d75086b",
+    "mangadexId": "75251a47-952c-4e38-b1c6-3572b9bfd481",
     "anilistId": 31149,
     "trailerUrl": "Gux_dYHDMK4",
     "author": "Yoshiyuki Okamura",
@@ -34784,8 +34784,8 @@ function renderReaderViewport() {
   const hasLivePages = (manga.customPages && manga.customPages.length > 0) || (AppState.activeReader._offlinePages && AppState.activeReader._offlinePages.length > 0);
 
   // If no live image pages are available for this specific chapter, show an Official Release Bridge Card
-  const isKodansha = /attack on titan|shingeki|vinland|fairy tail|tokyo revengers/i.test(manga.title);
-  const isViz = /one-punch man|my hero academia|demon slayer|jujutsu kaisen|chainsaw man|bleach|naruto/i.test(manga.title);
+  const isKodansha = /attack on titan|shingeki|vinland|fairy tail|tokyo revengers|alita|gunnm/i.test(manga.title);
+  const isViz = /one-punch man|my hero academia|demon slayer|jujutsu kaisen|chainsaw man|bleach|naruto|frieren|claymore/i.test(manga.title);
   const isDarkHorse = /mob psycho 100|berserk|gantz|hellsing|lone wolf and cub|blade of the immortal/i.test(manga.title);
 
   let publisherName = "MangaPlus / Shueisha";
