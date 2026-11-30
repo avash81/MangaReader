@@ -249,7 +249,7 @@ const MANGA_DATABASE = [
   {
     "id": "mv-al-30013",
     "anilistId": 30013,
-    "mangadexId": "a1c7c817-4e59-43b7-9365-09675a149a6f",
+    "mangadexId": "a2c1d849-af05-4bbc-b2a7-866ebb10331f",
     "title": "One Piece",
     "altTitle": "ONE PIECE",
     "type": "Manga",
@@ -34416,11 +34416,13 @@ async function openReader(mangaId, chapterNum = 1, mangadexChapterId = null) {
 
   if (!resolvedChapterId && manga.mangadexId) {
     try {
-      const directRes = await fetch(`https://api.mangadex.org/chapter?manga=${manga.mangadexId}&chapter=${encodeURIComponent(chapterNum)}&translatedLanguage[]=en&limit=1`);
+      const directRes = await fetch(`https://api.mangadex.org/chapter?manga=${manga.mangadexId}&chapter=${encodeURIComponent(chapterNum)}&translatedLanguage[]=en&limit=10`);
       if (directRes.ok) {
         const directJson = await directRes.json();
         if (directJson.data && directJson.data.length > 0) {
-          const directCh = directJson.data[0];
+          // Find chapter with real pages first
+          const internalCh = directJson.data.find(c => !c.attributes?.externalUrl && (c.attributes?.pages > 0));
+          const directCh = internalCh || directJson.data[0];
           if (directCh.attributes?.externalUrl) {
             window.open(directCh.attributes.externalUrl, "_blank", "noopener,noreferrer");
             return;
@@ -35897,6 +35899,13 @@ async function _fetchAndRenderSeriesChapters(manga) {
     const seenNumbers = new Set();
     const chapterMap = {};
     const externalMap = {};
+
+    // Sort chapters so non-external chapters with real pages come first!
+    allChapters.sort((a, b) => {
+      const aHasPages = (!a.attributes.externalUrl && (a.attributes.pages > 0)) ? 1 : 0;
+      const bHasPages = (!b.attributes.externalUrl && (b.attributes.pages > 0)) ? 1 : 0;
+      return bHasPages - aHasPages;
+    });
 
     allChapters.forEach(ch => {
       const num = ch.attributes.chapter;
