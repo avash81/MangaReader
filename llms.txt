@@ -1,0 +1,14 @@
+# Managaa
+
+> Online Manga, Manhwa & Webtoon Directory & Reader (https://www.managaa.website/)
+
+Managaa indexes 1,061 curated Manga (Japan), Manhwa (Korea), and Manhua (China) series across Shonen, Seinen, Shojo, and Josei demographics, with verified AniList and MangaDex metadata, official publisher bridges (MangaPlus, VIZ Media, Kodansha K-Manga, Dark Horse, Yen Press, Square Enix Manga UP!, Comikey, WEBTOON), and offline IndexedDB reading.
+
+## Core Pages
+- Homepage & Directory: https://www.managaa.website/
+- About & Editorial Standards: https://www.managaa.website/about
+- Contact & Title Requests: https://www.managaa.website/contact
+- Privacy Policy: https://www.managaa.website/privacy
+- Terms of Service: https://www.managaa.website/terms
+- DMCA Copyright Policy: https://www.managaa.website/dmca
+- Full XML Sitemap (1,067 URLs): https://www.managaa.website/sitemap.xml
