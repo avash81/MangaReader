@@ -1,7 +1,7 @@
 {
-  "name": "mangaverse",
-  "version": "2.4.0",
-  "description": "MangaVerse - Free Online Manga, Manhwa & Manhua Reader with Live Simulpub & Power Catalog",
+  "name": "managaa",
+  "version": "2.5.0",
+  "description": "Managaa — Free Online Manga, Manhwa & Manhua Reader with Live Simulpub & Power Catalog",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
@@ -13,7 +13,8 @@
     "test:perf": "node scripts/verify-enhancements.js",
     "audit": "node audit-runner.js",
     "ingest": "node scripts/category-ingestor.js",
-    "sync-real": "node scripts/sync-real-manga.js"
+    "sync-real": "node scripts/sync-real-manga.js",
+    "indexnow": "node scripts/submit-indexnow.js"
   },
   "keywords": [
     "manga",
@@ -22,8 +23,9 @@
     "webtoon",
     "reader",
     "pwa",
-    "simulpub"
+    "simulpub",
+    "managaa"
   ],
-  "author": "MangaVerse Team",
+  "author": "Managaa Team",
   "license": "MIT"
 }
