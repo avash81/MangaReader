@@ -4332,7 +4332,7 @@ const MANGA_DATABASE = [
       "Psychological"
     ],
     "rating": 4.4,
-    "totalChapters": 0,
+    "totalChapters": 11,
     "releaseDay": "Mon",
     "latestChapter": {
       "number": 1,
@@ -4366,7 +4366,7 @@ const MANGA_DATABASE = [
       "Sci-Fi"
     ],
     "rating": 4.4,
-    "totalChapters": 0,
+    "totalChapters": 5,
     "releaseDay": "Mon",
     "latestChapter": {
       "number": 1,
@@ -4563,7 +4563,7 @@ const MANGA_DATABASE = [
       "Mystery"
     ],
     "rating": 4.4,
-    "totalChapters": 0,
+    "totalChapters": 80,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -4660,7 +4660,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.35,
-    "totalChapters": 0,
+    "totalChapters": 19,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -4728,7 +4728,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.35,
-    "totalChapters": 0,
+    "totalChapters": 6,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -5320,7 +5320,7 @@ const MANGA_DATABASE = [
       "Sci-Fi"
     ],
     "rating": 4.25,
-    "totalChapters": 0,
+    "totalChapters": 66,
     "releaseDay": "Mon",
     "latestChapter": {
       "number": 1,
@@ -5386,7 +5386,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.25,
-    "totalChapters": 0,
+    "totalChapters": 23,
     "releaseDay": "Wed",
     "latestChapter": {
       "number": 1,
@@ -5517,7 +5517,7 @@ const MANGA_DATABASE = [
       "Sci-Fi"
     ],
     "rating": 4.25,
-    "totalChapters": 0,
+    "totalChapters": 29,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -5548,7 +5548,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.25,
-    "totalChapters": 0,
+    "totalChapters": 81,
     "releaseDay": "Wed",
     "latestChapter": {
       "number": 1,
@@ -5718,7 +5718,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.25,
-    "totalChapters": 0,
+    "totalChapters": 15,
     "releaseDay": "Tue",
     "latestChapter": {
       "number": 1,
@@ -5884,7 +5884,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.2,
-    "totalChapters": 0,
+    "totalChapters": 474,
     "releaseDay": "Tue",
     "latestChapter": {
       "number": 1,
@@ -6214,7 +6214,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.2,
-    "totalChapters": 0,
+    "totalChapters": 11,
     "releaseDay": "Sun",
     "latestChapter": {
       "number": 1,
@@ -6247,7 +6247,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.2,
-    "totalChapters": 0,
+    "totalChapters": 64,
     "releaseDay": "Wed",
     "latestChapter": {
       "number": 1,
@@ -6413,7 +6413,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.2,
-    "totalChapters": 0,
+    "totalChapters": 10,
     "releaseDay": "Sun",
     "latestChapter": {
       "number": 1,
@@ -6478,7 +6478,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.2,
-    "totalChapters": 0,
+    "totalChapters": 18,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -6867,7 +6867,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.2,
-    "totalChapters": 0,
+    "totalChapters": 63,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -6966,7 +6966,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.2,
-    "totalChapters": 0,
+    "totalChapters": 23,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -7158,7 +7158,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.2,
-    "totalChapters": 0,
+    "totalChapters": 99,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -7222,7 +7222,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.2,
-    "totalChapters": 0,
+    "totalChapters": 247,
     "releaseDay": "Sun",
     "latestChapter": {
       "number": 1,
@@ -7253,7 +7253,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.2,
-    "totalChapters": 0,
+    "totalChapters": 150,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -7285,7 +7285,7 @@ const MANGA_DATABASE = [
       "Thriller"
     ],
     "rating": 4.2,
-    "totalChapters": 0,
+    "totalChapters": 13,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -7446,7 +7446,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.2,
-    "totalChapters": 0,
+    "totalChapters": 61,
     "releaseDay": "Wed",
     "latestChapter": {
       "number": 1,
@@ -7638,7 +7638,7 @@ const MANGA_DATABASE = [
       "Music"
     ],
     "rating": 4.15,
-    "totalChapters": 0,
+    "totalChapters": 85,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -7669,7 +7669,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.15,
-    "totalChapters": 0,
+    "totalChapters": 568,
     "releaseDay": "Mon",
     "latestChapter": {
       "number": 1,
@@ -7732,7 +7732,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.15,
-    "totalChapters": 0,
+    "totalChapters": 73,
     "releaseDay": "Mon",
     "latestChapter": {
       "number": 1,
@@ -7767,7 +7767,7 @@ const MANGA_DATABASE = [
       "Thriller"
     ],
     "rating": 4.15,
-    "totalChapters": 0,
+    "totalChapters": 14,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -7868,7 +7868,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.15,
-    "totalChapters": 0,
+    "totalChapters": 203,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -7966,7 +7966,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.15,
-    "totalChapters": 0,
+    "totalChapters": 110,
     "releaseDay": "Mon",
     "latestChapter": {
       "number": 1,
@@ -7997,7 +7997,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.15,
-    "totalChapters": 0,
+    "totalChapters": 58,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -8222,7 +8222,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.15,
-    "totalChapters": 0,
+    "totalChapters": 29,
     "releaseDay": "Sun",
     "latestChapter": {
       "number": 1,
@@ -8417,7 +8417,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.15,
-    "totalChapters": 0,
+    "totalChapters": 58,
     "releaseDay": "Mon",
     "latestChapter": {
       "number": 1,
@@ -8552,7 +8552,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.15,
-    "totalChapters": 0,
+    "totalChapters": 2,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -8619,7 +8619,7 @@ const MANGA_DATABASE = [
       "Thriller"
     ],
     "rating": 4.15,
-    "totalChapters": 0,
+    "totalChapters": 80,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -8651,7 +8651,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.15,
-    "totalChapters": 0,
+    "totalChapters": 94,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -8714,7 +8714,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.15,
-    "totalChapters": 0,
+    "totalChapters": 49,
     "releaseDay": "Mon",
     "latestChapter": {
       "number": 1,
@@ -8748,7 +8748,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.15,
-    "totalChapters": 0,
+    "totalChapters": 50,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -8779,7 +8779,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.15,
-    "totalChapters": 0,
+    "totalChapters": 2,
     "releaseDay": "Tue",
     "latestChapter": {
       "number": 1,
@@ -8936,7 +8936,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.15,
-    "totalChapters": 0,
+    "totalChapters": 100,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -8968,7 +8968,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.15,
-    "totalChapters": 0,
+    "totalChapters": 161,
     "releaseDay": "Tue",
     "latestChapter": {
       "number": 1,
@@ -9161,7 +9161,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.15,
-    "totalChapters": 0,
+    "totalChapters": 144,
     "releaseDay": "Sun",
     "latestChapter": {
       "number": 1,
@@ -9289,7 +9289,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.15,
-    "totalChapters": 0,
+    "totalChapters": 1560,
     "releaseDay": "Tue",
     "latestChapter": {
       "number": 1,
@@ -9604,7 +9604,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.15,
-    "totalChapters": 0,
+    "totalChapters": 3,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -9897,7 +9897,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.15,
-    "totalChapters": 0,
+    "totalChapters": 91,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -10281,7 +10281,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.1,
-    "totalChapters": 0,
+    "totalChapters": 135,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -10444,7 +10444,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.1,
-    "totalChapters": 0,
+    "totalChapters": 34,
     "releaseDay": "Mon",
     "latestChapter": {
       "number": 1,
@@ -10605,7 +10605,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.1,
-    "totalChapters": 0,
+    "totalChapters": 140,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -10701,7 +10701,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.1,
-    "totalChapters": 0,
+    "totalChapters": 183,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -10733,7 +10733,7 @@ const MANGA_DATABASE = [
       "Psychological"
     ],
     "rating": 4.1,
-    "totalChapters": 0,
+    "totalChapters": 46,
     "releaseDay": "Mon",
     "latestChapter": {
       "number": 1,
@@ -10860,7 +10860,7 @@ const MANGA_DATABASE = [
       "Sports"
     ],
     "rating": 4.1,
-    "totalChapters": 0,
+    "totalChapters": 7,
     "releaseDay": "Wed",
     "latestChapter": {
       "number": 1,
@@ -10892,7 +10892,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.1,
-    "totalChapters": 0,
+    "totalChapters": 264,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -11025,7 +11025,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.1,
-    "totalChapters": 0,
+    "totalChapters": 258,
     "releaseDay": "Mon",
     "latestChapter": {
       "number": 1,
@@ -11182,7 +11182,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.1,
-    "totalChapters": 0,
+    "totalChapters": 61,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -11311,7 +11311,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.1,
-    "totalChapters": 0,
+    "totalChapters": 129,
     "releaseDay": "Wed",
     "latestChapter": {
       "number": 1,
@@ -11375,7 +11375,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.1,
-    "totalChapters": 0,
+    "totalChapters": 86,
     "releaseDay": "Sun",
     "latestChapter": {
       "number": 1,
@@ -11440,7 +11440,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.1,
-    "totalChapters": 0,
+    "totalChapters": 78,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -11662,7 +11662,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.1,
-    "totalChapters": 0,
+    "totalChapters": 71,
     "releaseDay": "Sun",
     "latestChapter": {
       "number": 1,
@@ -11694,7 +11694,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.1,
-    "totalChapters": 0,
+    "totalChapters": 46,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -11790,7 +11790,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.1,
-    "totalChapters": 0,
+    "totalChapters": 72,
     "releaseDay": "Mon",
     "latestChapter": {
       "number": 1,
@@ -12054,7 +12054,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.1,
-    "totalChapters": 0,
+    "totalChapters": 102,
     "releaseDay": "Archive",
     "latestChapter": {
       "number": 1,
@@ -12182,7 +12182,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.1,
-    "totalChapters": 0,
+    "totalChapters": 133,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -12309,7 +12309,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.1,
-    "totalChapters": 0,
+    "totalChapters": 35,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -12503,7 +12503,7 @@ const MANGA_DATABASE = [
       "Sports"
     ],
     "rating": 4.1,
-    "totalChapters": 0,
+    "totalChapters": 177,
     "releaseDay": "Wed",
     "latestChapter": {
       "number": 1,
@@ -12566,7 +12566,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.1,
-    "totalChapters": 0,
+    "totalChapters": 701,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -12596,7 +12596,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.1,
-    "totalChapters": 0,
+    "totalChapters": 28,
     "releaseDay": "Wed",
     "latestChapter": {
       "number": 1,
@@ -12794,7 +12794,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.1,
-    "totalChapters": 0,
+    "totalChapters": 24,
     "releaseDay": "Sun",
     "latestChapter": {
       "number": 1,
@@ -12923,7 +12923,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.1,
-    "totalChapters": 0,
+    "totalChapters": 41,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -13110,7 +13110,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.1,
-    "totalChapters": 0,
+    "totalChapters": 129,
     "releaseDay": "Sun",
     "latestChapter": {
       "number": 1,
@@ -13244,7 +13244,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.1,
-    "totalChapters": 0,
+    "totalChapters": 254,
     "releaseDay": "Tue",
     "latestChapter": {
       "number": 1,
@@ -13309,7 +13309,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.1,
-    "totalChapters": 0,
+    "totalChapters": 214,
     "releaseDay": "Wed",
     "latestChapter": {
       "number": 1,
@@ -13402,7 +13402,7 @@ const MANGA_DATABASE = [
       "Comedy"
     ],
     "rating": 4.1,
-    "totalChapters": 0,
+    "totalChapters": 86,
     "releaseDay": "Wed",
     "latestChapter": {
       "number": 1,
@@ -13466,7 +13466,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 259,
     "releaseDay": "Mon",
     "latestChapter": {
       "number": 1,
@@ -13531,7 +13531,7 @@ const MANGA_DATABASE = [
       "Drama"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 17,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -13727,7 +13727,7 @@ const MANGA_DATABASE = [
       "Sci-Fi"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 35,
     "releaseDay": "Mon",
     "latestChapter": {
       "number": 1,
@@ -13793,7 +13793,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 10,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -13891,7 +13891,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 5,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -14019,7 +14019,7 @@ const MANGA_DATABASE = [
       "Sci-Fi"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 178,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -14052,7 +14052,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 146,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -14083,7 +14083,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 55,
     "releaseDay": "Tue",
     "latestChapter": {
       "number": 1,
@@ -14182,7 +14182,7 @@ const MANGA_DATABASE = [
       "Drama"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 23,
     "releaseDay": "Tue",
     "latestChapter": {
       "number": 1,
@@ -14311,7 +14311,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 192,
     "releaseDay": "Mon",
     "latestChapter": {
       "number": 1,
@@ -14345,7 +14345,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 310,
     "releaseDay": "Sun",
     "latestChapter": {
       "number": 1,
@@ -14742,7 +14742,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 30,
     "releaseDay": "Sun",
     "latestChapter": {
       "number": 1,
@@ -15001,7 +15001,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 12,
     "releaseDay": "Tue",
     "latestChapter": {
       "number": 1,
@@ -15131,7 +15131,7 @@ const MANGA_DATABASE = [
       "Mahou Shoujo"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 124,
     "releaseDay": "Tue",
     "latestChapter": {
       "number": 1,
@@ -15452,7 +15452,7 @@ const MANGA_DATABASE = [
       "Drama"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 232,
     "releaseDay": "Mon",
     "latestChapter": {
       "number": 1,
@@ -15484,7 +15484,7 @@ const MANGA_DATABASE = [
       "Music"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 78,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -15518,7 +15518,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 41,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -15551,7 +15551,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 37,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -15712,7 +15712,7 @@ const MANGA_DATABASE = [
       "Drama"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 87,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -15872,7 +15872,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 176,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -16065,7 +16065,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 56,
     "releaseDay": "Wed",
     "latestChapter": {
       "number": 1,
@@ -16128,7 +16128,7 @@ const MANGA_DATABASE = [
       "Psychological"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 30,
     "releaseDay": "Wed",
     "latestChapter": {
       "number": 1,
@@ -16226,7 +16226,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 50,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -16388,7 +16388,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 4,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -16582,7 +16582,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 193,
     "releaseDay": "Tue",
     "latestChapter": {
       "number": 1,
@@ -16773,7 +16773,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 349,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -16934,7 +16934,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 54,
     "releaseDay": "Tue",
     "latestChapter": {
       "number": 1,
@@ -17067,7 +17067,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 228,
     "releaseDay": "Tue",
     "latestChapter": {
       "number": 1,
@@ -17292,7 +17292,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 310,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -17325,7 +17325,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 195,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -17390,7 +17390,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 26,
     "releaseDay": "Sun",
     "latestChapter": {
       "number": 1,
@@ -17547,7 +17547,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 126,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -17609,7 +17609,7 @@ const MANGA_DATABASE = [
       "Comedy"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 1244,
     "releaseDay": "Mon",
     "latestChapter": {
       "number": 1,
@@ -18037,7 +18037,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 99,
     "releaseDay": "Sun",
     "latestChapter": {
       "number": 1,
@@ -18072,7 +18072,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 72,
     "releaseDay": "Mon",
     "latestChapter": {
       "number": 1,
@@ -18137,7 +18137,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 181,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -18167,7 +18167,7 @@ const MANGA_DATABASE = [
       "Sports"
     ],
     "rating": 4.05,
-    "totalChapters": 0,
+    "totalChapters": 80,
     "releaseDay": "Wed",
     "latestChapter": {
       "number": 1,
@@ -18456,7 +18456,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4,
-    "totalChapters": 0,
+    "totalChapters": 120,
     "releaseDay": "Sun",
     "latestChapter": {
       "number": 1,
@@ -18712,7 +18712,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4,
-    "totalChapters": 0,
+    "totalChapters": 2,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -19063,7 +19063,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4,
-    "totalChapters": 0,
+    "totalChapters": 271,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -19160,7 +19160,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4,
-    "totalChapters": 0,
+    "totalChapters": 100,
     "releaseDay": "Mon",
     "latestChapter": {
       "number": 1,
@@ -19191,7 +19191,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4,
-    "totalChapters": 0,
+    "totalChapters": 107,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -19452,7 +19452,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4,
-    "totalChapters": 0,
+    "totalChapters": 58,
     "releaseDay": "Wed",
     "latestChapter": {
       "number": 1,
@@ -19483,7 +19483,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4,
-    "totalChapters": 0,
+    "totalChapters": 24,
     "releaseDay": "Sun",
     "latestChapter": {
       "number": 1,
@@ -19544,7 +19544,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4,
-    "totalChapters": 0,
+    "totalChapters": 80,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -19605,7 +19605,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4,
-    "totalChapters": 0,
+    "totalChapters": 6,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -19636,7 +19636,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4,
-    "totalChapters": 0,
+    "totalChapters": 75,
     "releaseDay": "Sun",
     "latestChapter": {
       "number": 1,
@@ -19898,7 +19898,7 @@ const MANGA_DATABASE = [
       "Mystery"
     ],
     "rating": 4,
-    "totalChapters": 0,
+    "totalChapters": 17,
     "releaseDay": "Sun",
     "latestChapter": {
       "number": 1,
@@ -20027,7 +20027,7 @@ const MANGA_DATABASE = [
       "Mystery"
     ],
     "rating": 4,
-    "totalChapters": 0,
+    "totalChapters": 86,
     "releaseDay": "Mon",
     "latestChapter": {
       "number": 1,
@@ -20094,7 +20094,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4,
-    "totalChapters": 0,
+    "totalChapters": 91,
     "releaseDay": "Wed",
     "latestChapter": {
       "number": 1,
@@ -20484,7 +20484,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4,
-    "totalChapters": 0,
+    "totalChapters": 58,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -20708,7 +20708,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4,
-    "totalChapters": 0,
+    "totalChapters": 6,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -20837,7 +20837,7 @@ const MANGA_DATABASE = [
       "Drama"
     ],
     "rating": 4,
-    "totalChapters": 0,
+    "totalChapters": 227,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -20868,7 +20868,7 @@ const MANGA_DATABASE = [
       "Drama"
     ],
     "rating": 4,
-    "totalChapters": 0,
+    "totalChapters": 50,
     "releaseDay": "Wed",
     "latestChapter": {
       "number": 1,
@@ -21188,7 +21188,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 4,
-    "totalChapters": 0,
+    "totalChapters": 231,
     "releaseDay": "Sun",
     "latestChapter": {
       "number": 1,
@@ -21316,7 +21316,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4,
-    "totalChapters": 0,
+    "totalChapters": 126,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -21379,7 +21379,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4,
-    "totalChapters": 0,
+    "totalChapters": 32,
     "releaseDay": "Archive",
     "latestChapter": {
       "number": 1,
@@ -21476,7 +21476,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4,
-    "totalChapters": 0,
+    "totalChapters": 221,
     "releaseDay": "Sun",
     "latestChapter": {
       "number": 1,
@@ -21735,7 +21735,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 4,
-    "totalChapters": 0,
+    "totalChapters": 57,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -21798,7 +21798,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4,
-    "totalChapters": 0,
+    "totalChapters": 12,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -21958,7 +21958,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4,
-    "totalChapters": 0,
+    "totalChapters": 6,
     "releaseDay": "Sun",
     "latestChapter": {
       "number": 1,
@@ -22341,7 +22341,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4,
-    "totalChapters": 0,
+    "totalChapters": 51,
     "releaseDay": "Sun",
     "latestChapter": {
       "number": 1,
@@ -22372,7 +22372,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4,
-    "totalChapters": 0,
+    "totalChapters": 46,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -22435,7 +22435,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 171,
     "releaseDay": "Tue",
     "latestChapter": {
       "number": 1,
@@ -22529,7 +22529,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 94,
     "releaseDay": "Sun",
     "latestChapter": {
       "number": 1,
@@ -22594,7 +22594,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 2,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -22754,7 +22754,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 84,
     "releaseDay": "Wed",
     "latestChapter": {
       "number": 1,
@@ -22786,7 +22786,7 @@ const MANGA_DATABASE = [
       "Thriller"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 66,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -22849,7 +22849,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 12,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -22881,7 +22881,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 14,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -22912,7 +22912,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 36,
     "releaseDay": "Sun",
     "latestChapter": {
       "number": 1,
@@ -22943,7 +22943,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 56,
     "releaseDay": "Tue",
     "latestChapter": {
       "number": 1,
@@ -23137,7 +23137,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 211,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -23202,7 +23202,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 141,
     "releaseDay": "Mon",
     "latestChapter": {
       "number": 1,
@@ -23364,7 +23364,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 67,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -23557,7 +23557,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 141,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -23588,7 +23588,7 @@ const MANGA_DATABASE = [
       "Psychological"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 31,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -23683,7 +23683,7 @@ const MANGA_DATABASE = [
       "Sports"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 179,
     "releaseDay": "Sun",
     "latestChapter": {
       "number": 1,
@@ -23847,7 +23847,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 71,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -24070,7 +24070,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 247,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -24133,7 +24133,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 38,
     "releaseDay": "Tue",
     "latestChapter": {
       "number": 1,
@@ -24227,7 +24227,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 85,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -24258,7 +24258,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 129,
     "releaseDay": "Wed",
     "latestChapter": {
       "number": 1,
@@ -24354,7 +24354,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 473,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -24455,7 +24455,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 3,
     "releaseDay": "Tue",
     "latestChapter": {
       "number": 1,
@@ -24680,7 +24680,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 81,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -24872,7 +24872,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 47,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -24999,7 +24999,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 108,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -25030,7 +25030,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 117,
     "releaseDay": "Tue",
     "latestChapter": {
       "number": 1,
@@ -25062,7 +25062,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 179,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -25318,7 +25318,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 23,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -25380,7 +25380,7 @@ const MANGA_DATABASE = [
       "Drama"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 280,
     "releaseDay": "Wed",
     "latestChapter": {
       "number": 1,
@@ -25446,7 +25446,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 241,
     "releaseDay": "Tue",
     "latestChapter": {
       "number": 1,
@@ -25478,7 +25478,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 285,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -25542,7 +25542,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 18,
     "releaseDay": "Tue",
     "latestChapter": {
       "number": 1,
@@ -25641,7 +25641,7 @@ const MANGA_DATABASE = [
       "Psychological"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 38,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -26053,7 +26053,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 87,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -26116,7 +26116,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 80,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -26244,7 +26244,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 157,
     "releaseDay": "Mon",
     "latestChapter": {
       "number": 1,
@@ -26276,7 +26276,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 11,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -26699,7 +26699,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 27,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -26792,7 +26792,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 22,
     "releaseDay": "Sun",
     "latestChapter": {
       "number": 1,
@@ -26922,7 +26922,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 3,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -27145,7 +27145,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 57,
     "releaseDay": "Sun",
     "latestChapter": {
       "number": 1,
@@ -27304,7 +27304,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 7,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -27666,7 +27666,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 52,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -27764,7 +27764,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 68,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -27920,7 +27920,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 99,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -28013,7 +28013,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 35,
     "releaseDay": "Mon",
     "latestChapter": {
       "number": 1,
@@ -28075,7 +28075,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 84,
     "releaseDay": "Tue",
     "latestChapter": {
       "number": 1,
@@ -28170,7 +28170,7 @@ const MANGA_DATABASE = [
       "Drama"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 3,
     "releaseDay": "Tue",
     "latestChapter": {
       "number": 1,
@@ -28264,7 +28264,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 12,
     "releaseDay": "Wed",
     "latestChapter": {
       "number": 1,
@@ -28548,7 +28548,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 48,
     "releaseDay": "Tue",
     "latestChapter": {
       "number": 1,
@@ -28836,7 +28836,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 18,
     "releaseDay": "Tue",
     "latestChapter": {
       "number": 1,
@@ -28964,7 +28964,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 123,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -28995,7 +28995,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 59,
     "releaseDay": "Sun",
     "latestChapter": {
       "number": 1,
@@ -29027,7 +29027,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 88,
     "releaseDay": "Archive",
     "latestChapter": {
       "number": 1,
@@ -29153,7 +29153,7 @@ const MANGA_DATABASE = [
       "Psychological"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 1,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -29184,7 +29184,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 51,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -29282,7 +29282,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 81,
     "releaseDay": "Mon",
     "latestChapter": {
       "number": 1,
@@ -29315,7 +29315,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 1,
     "releaseDay": "Mon",
     "latestChapter": {
       "number": 1,
@@ -29504,7 +29504,7 @@ const MANGA_DATABASE = [
       "Thriller"
     ],
     "rating": 3.95,
-    "totalChapters": 0,
+    "totalChapters": 31,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -29534,7 +29534,7 @@ const MANGA_DATABASE = [
       "Comedy"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 104,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -29566,7 +29566,7 @@ const MANGA_DATABASE = [
       "Sports"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 750,
     "releaseDay": "Sun",
     "latestChapter": {
       "number": 1,
@@ -29597,7 +29597,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 28,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -29628,7 +29628,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 22,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -29786,7 +29786,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 233,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -29818,7 +29818,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 96,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -29849,7 +29849,7 @@ const MANGA_DATABASE = [
       "Sports"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 74,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -29913,7 +29913,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 69,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -30008,7 +30008,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 23,
     "releaseDay": "Sun",
     "latestChapter": {
       "number": 1,
@@ -30135,7 +30135,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 46,
     "releaseDay": "Tue",
     "latestChapter": {
       "number": 1,
@@ -30167,7 +30167,7 @@ const MANGA_DATABASE = [
       "Mystery"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 28,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -30199,7 +30199,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 71,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -30231,7 +30231,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 116,
     "releaseDay": "Sun",
     "latestChapter": {
       "number": 1,
@@ -30293,7 +30293,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 42,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -30457,7 +30457,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 17,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -30741,7 +30741,7 @@ const MANGA_DATABASE = [
       "Sci-Fi"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 50,
     "releaseDay": "Mon",
     "latestChapter": {
       "number": 1,
@@ -30772,7 +30772,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 744,
     "releaseDay": "Wed",
     "latestChapter": {
       "number": 1,
@@ -30868,7 +30868,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 91,
     "releaseDay": "Mon",
     "latestChapter": {
       "number": 1,
@@ -30965,7 +30965,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 124,
     "releaseDay": "Wed",
     "latestChapter": {
       "number": 1,
@@ -31062,7 +31062,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 7,
     "releaseDay": "Sun",
     "latestChapter": {
       "number": 1,
@@ -31158,7 +31158,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 26,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
@@ -31552,7 +31552,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 612,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -31617,7 +31617,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 363,
     "releaseDay": "Wed",
     "latestChapter": {
       "number": 1,
@@ -31682,7 +31682,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 85,
     "releaseDay": "Tue",
     "latestChapter": {
       "number": 1,
@@ -31841,7 +31841,7 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 31,
     "releaseDay": "Tue",
     "latestChapter": {
       "number": 1,
@@ -31872,7 +31872,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 146,
     "releaseDay": "Sun",
     "latestChapter": {
       "number": 1,
@@ -31999,7 +31999,7 @@ const MANGA_DATABASE = [
       "Slice of Life"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 23,
     "releaseDay": "Sat",
     "latestChapter": {
       "number": 1,
@@ -32124,7 +32124,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 32,
     "releaseDay": "Tue",
     "latestChapter": {
       "number": 1,
@@ -32413,7 +32413,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 35,
     "releaseDay": "Fri",
     "latestChapter": {
       "number": 1,
@@ -32730,7 +32730,7 @@ const MANGA_DATABASE = [
       "Supernatural"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 43,
     "releaseDay": "Mon",
     "latestChapter": {
       "number": 1,
@@ -33045,7 +33045,7 @@ const MANGA_DATABASE = [
       "Drama"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 58,
     "releaseDay": "Tue",
     "latestChapter": {
       "number": 1,
@@ -33113,7 +33113,7 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 3.9,
-    "totalChapters": 0,
+    "totalChapters": 248,
     "releaseDay": "Thu",
     "latestChapter": {
       "number": 1,
