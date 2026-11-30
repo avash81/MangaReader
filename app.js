@@ -521,7 +521,7 @@ const MANGA_DATABASE = [
   {
     "id": "mv-al-30025",
     "anilistId": 30025,
-    "mangadexId": "f9c9614d-0657-44c6-9c33-47fd58cd51b3",
+    "mangadexId": "dd8a907a-3850-4f95-ba03-ba201a8399e3",
     "title": "Fullmetal Alchemist",
     "altTitle": "鋼の錬金術師",
     "type": "Manga",
@@ -3756,7 +3756,7 @@ const MANGA_DATABASE = [
     "anilistId": 53390,
     "totalChapters": 139,
     "trailerUrl": "MGRm4IzK1SQ",
-    "mangadexId": "b76d94b5-c787-46ff-9925-f4f729b1ed39",
+    "mangadexId": "304ceac3-8cdb-4fe7-acf7-2b6ff7a60613",
     "latestChapter": {
       "number": 139,
       "title": "Chapter 139",
@@ -6060,7 +6060,7 @@ const MANGA_DATABASE = [
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx53390-1RsuABC34P9D.jpg",
     "coverPath": null,
-    "mangadexId": "b76d94b5-c787-46ff-9925-f4f729b1ed39",
+    "mangadexId": "304ceac3-8cdb-4fe7-acf7-2b6ff7a60613",
     "anilistId": 53390,
     "trailerUrl": "LHtdKWJdif4\t",
     "author": "Hajime Isayama",
@@ -6680,7 +6680,7 @@ const MANGA_DATABASE = [
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30042-4SetGiEbGc9x.jpg",
     "coverPath": null,
-    "mangadexId": "f486a183-6660-492b-b94b-aa80960d8326",
+    "mangadexId": "af0527c1-8734-4498-b128-7090340bc10d",
     "anilistId": 30042,
     "trailerUrl": "JXVcOKppJZE",
     "author": "Akira Toriyama",
@@ -25707,7 +25707,7 @@ const MANGA_DATABASE = [
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx85199-IzuYa59zXTBN.jpg",
     "coverPath": null,
-    "mangadexId": "b76d94b5-c787-46ff-9925-f4f729b1ed39",
+    "mangadexId": "304ceac3-8cdb-4fe7-acf7-2b6ff7a60613",
     "anilistId": 85199,
     "trailerUrl": null,
     "author": "Konkichi",
@@ -34751,6 +34751,12 @@ function renderReaderViewport() {
   const hasLivePages = (manga.customPages && manga.customPages.length > 0) || (AppState.activeReader._offlinePages && AppState.activeReader._offlinePages.length > 0);
 
   // If no live image pages are available for this specific chapter, show an Official Release Bridge Card
+  const isKodansha = /attack on titan|shingeki|vinland|fairy tail|tokyo revengers/i.test(manga.title);
+  const publisherName = isKodansha ? "Kodansha / K-Manga" : "MangaPlus / Shueisha";
+  const publisherUrl = isKodansha
+    ? `https://kodansha.us/series/${encodeURIComponent(manga.title.toLowerCase().replace(/[^a-z0-9]+/g, '-'))}/`
+    : `https://mangaplus.shueisha.co.jp/search/result?keyword=${encodeURIComponent(manga.title)}`;
+
   const officialBridgeHtml = !hasLivePages ? `
     <div class="reader-official-bridge-card">
       <div class="bridge-card-icon">
@@ -34758,10 +34764,10 @@ function renderReaderViewport() {
       </div>
       <span class="bridge-tag">OFFICIAL CHAPTER RELEASE</span>
       <h2 class="bridge-title">${escapeHtml(manga.title)} — Chapter ${chapterNumber}</h2>
-      <p class="bridge-desc">This chapter is distributed via official licensed publisher feeds (MangaPlus / Shueisha / Webtoon). You can read the official high-resolution release directly on the authorized publisher platform.</p>
+      <p class="bridge-desc">This chapter is distributed via official licensed publisher feeds (${publisherName}). You can read the official high-resolution release directly on the authorized publisher platform.</p>
       <div class="bridge-actions">
-        <a class="btn-bridge-read" href="https://mangaplus.shueisha.co.jp/search/result?keyword=${encodeURIComponent(manga.title)}" target="_blank" rel="noopener noreferrer">
-          Read Official Chapter on MangaPlus →
+        <a class="btn-bridge-read" href="${publisherUrl}" target="_blank" rel="noopener noreferrer">
+          Read Official Chapter on ${publisherName} →
         </a>
         <a class="btn-bridge-secondary" href="https://www.google.com/search?q=${encodeURIComponent(manga.title + ' chapter ' + chapterNumber + ' read online')}" target="_blank" rel="noopener noreferrer">
           Search Community Scans ↗
