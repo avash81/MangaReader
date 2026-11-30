@@ -373,7 +373,7 @@ test('F14: toggleTheme() - Toggles data-theme attribute', () => {
 // -------------------------------------------------------------
 test('F15: Service Worker & PWA Manifest - Configuration & Assets', () => {
   const swCode = fs.readFileSync(path.join(__dirname, 'sw.js'), 'utf8');
-  expect(swCode).toContain('mangaverse-v2');
+  expect(swCode).toContain('managaa-v2');
   expect(swCode.toLowerCase()).toContain('cache');
 
   const manifest = JSON.parse(fs.readFileSync(path.join(__dirname, 'manifest.json'), 'utf8'));

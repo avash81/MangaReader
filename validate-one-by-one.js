@@ -266,7 +266,7 @@ runValidationStep('V13', 'IndexedDB Storage Engine & 5 Object Stores', () => {
 // ------------------------------------------------------------------------
 runValidationStep('V14', 'Service Worker Cache Strategy & PWA Manifest', () => {
   const swJs = fs.readFileSync('E:/Manga/sw.js', 'utf8');
-  if (!swJs.includes('mangaverse-v2')) throw new Error('Missing cache versioning in sw.js');
+  if (!swJs.includes('managaa-v2')) throw new Error('Missing cache versioning in sw.js');
   if (!swJs.toLowerCase().includes('cache')) throw new Error('Missing caching pattern');
 
   const manifest = JSON.parse(fs.readFileSync('E:/Manga/manifest.json', 'utf8'));

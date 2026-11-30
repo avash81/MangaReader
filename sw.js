@@ -1,9 +1,9 @@
 /**
- * MangaVerse Service Worker - High-Performance Edge Offline & Cache Engine
+ * Managaa Service Worker - High-Performance Edge Offline & Cache Engine
  * Enables sub-100ms load times and offline reading for millions of concurrent users.
  */
 
-const CACHE_NAME = 'mangaverse-v2.5';
+const CACHE_NAME = 'managaa-v2.6';
 const CORE_ASSETS = [
   './',
   './index.html',
