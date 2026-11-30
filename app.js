@@ -2405,7 +2405,7 @@ const MANGA_DATABASE = [
   {
     "id": "mv-al-85189",
     "anilistId": 85189,
-    "mangadexId": "6e2d91b9-81b4-448c-8ace-fb17d4a99d44",
+    "mangadexId": "736a2bf0-f875-4b52-a7b4-e8c40505b68a",
     "title": "Mob Psycho 100",
     "altTitle": "モブサイコ100",
     "type": "Manga",
@@ -3114,7 +3114,7 @@ const MANGA_DATABASE = [
   {
     "id": "mv-al-74347",
     "anilistId": 74347,
-    "mangadexId": "29c42e49-d6f5-4084-9cec-771f5660c90f",
+    "mangadexId": "d8a959f7-648e-4c8d-8f23-f1f3f8e129f3",
     "title": "One-Punch Man",
     "altTitle": "ワンパンマン",
     "type": "Manga",
@@ -3842,6 +3842,39 @@ const MANGA_DATABASE = [
       "views": "250K",
       "dropTime": "Archive Drop"
     }
+  },
+  {
+    "id": "my-hero-academia",
+    "title": "My Hero Academia",
+    "altTitle": "僕のヒーローアカデミア",
+    "type": "Manga",
+    "demographic": "Shōnen",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Supernatural",
+      "School"
+    ],
+    "rating": 4.8,
+    "totalChapters": 430,
+    "releaseDay": "Sunday",
+    "latestChapter": {
+      "number": 430,
+      "title": "Chapter 430",
+      "views": "395K",
+      "dropTime": "Completed"
+    },
+    "isSimulpub": false,
+    "isFeatured": true,
+    "coverUrl": "https://uploads.mangadex.org/covers/4f3bcae4-2d96-4c9d-932c-90181d9c873e/c7a7101a-8e22-442b-a1db-55ba9ef5b1ab.jpg",
+    "coverPath": null,
+    "mangadexId": "4f3bcae4-2d96-4c9d-932c-90181d9c873e",
+    "anilistId": 85486,
+    "trailerUrl": "Q73uhwXj6f0",
+    "author": "Kohei Horikoshi",
+    "artist": "Kohei Horikoshi",
+    "synopsis": "What would the world be like if 80 percent of the population manifested superpowers called Quirks? Heroes and villains would be battling it out everywhere! Being a hero would mean learning to use your power, but where would you go to study? The Hero Academy of course! But what would you do if you were one of the 20 percent who were born Quirkless?",
+    "language": "ja"
   },
   {
     "id": "naruto",
@@ -5895,7 +5928,7 @@ const MANGA_DATABASE = [
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx105778-euxXZEIfDY2u.png",
     "coverPath": null,
-    "mangadexId": "e896c48c-3150-437d-ba57-d8567eb399ae",
+    "mangadexId": "a77742b1-befd-49a4-bff5-1ad4e6b0ef7b",
     "anilistId": 105778,
     "trailerUrl": "VPB_J6Egi28",
     "author": "Tatsuki Fujimoto",
@@ -19874,7 +19907,7 @@ const MANGA_DATABASE = [
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx101517-H3TdM3g5ZUe9.jpg",
     "coverPath": null,
-    "mangadexId": "8b58f452-4d8a-4aad-a050-349e83fecccb",
+    "mangadexId": "c52b2ce3-7f95-469c-96b0-479524fb7a1a",
     "anilistId": 101517,
     "trailerUrl": "R60IExw7v8A",
     "author": "Gege Akutami",
@@ -34752,10 +34785,22 @@ function renderReaderViewport() {
 
   // If no live image pages are available for this specific chapter, show an Official Release Bridge Card
   const isKodansha = /attack on titan|shingeki|vinland|fairy tail|tokyo revengers/i.test(manga.title);
-  const publisherName = isKodansha ? "Kodansha / K-Manga" : "MangaPlus / Shueisha";
-  const publisherUrl = isKodansha
-    ? `https://kodansha.us/series/${encodeURIComponent(manga.title.toLowerCase().replace(/[^a-z0-9]+/g, '-'))}/`
-    : `https://mangaplus.shueisha.co.jp/search/result?keyword=${encodeURIComponent(manga.title)}`;
+  const isViz = /one-punch man|my hero academia|demon slayer|jujutsu kaisen|chainsaw man|bleach|naruto/i.test(manga.title);
+  const isDarkHorse = /mob psycho 100|berserk|gantz|hellsing|lone wolf and cub|blade of the immortal/i.test(manga.title);
+
+  let publisherName = "MangaPlus / Shueisha";
+  let publisherUrl = `https://mangaplus.shueisha.co.jp/search/result?keyword=${encodeURIComponent(manga.title)}`;
+
+  if (isKodansha) {
+    publisherName = "Kodansha / K-Manga";
+    publisherUrl = `https://kodansha.us/series/${encodeURIComponent(manga.title.toLowerCase().replace(/[^a-z0-9]+/g, '-'))}/`;
+  } else if (isDarkHorse) {
+    publisherName = "Dark Horse Comics";
+    publisherUrl = `https://www.darkhorse.com/Search/${encodeURIComponent(manga.title)}`;
+  } else if (isViz) {
+    publisherName = "VIZ Media / Shonen Jump";
+    publisherUrl = `https://www.viz.com/search?search=${encodeURIComponent(manga.title)}`;
+  }
 
   const officialBridgeHtml = !hasLivePages ? `
     <div class="reader-official-bridge-card">
