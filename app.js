@@ -16882,7 +16882,7 @@ const MANGA_DATABASE = [
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b98416-L44f4idEGMAX.jpg",
     "coverPath": null,
-    "mangadexId": "869ad120-7341-4ea9-a980-f3545bc0503c",
+    "mangadexId": "cfc3d743-bd89-48e2-991f-63e680cc4edf",
     "anilistId": 98416,
     "trailerUrl": "Y2ry4tqDDjY",
     "author": "Riichirou Inagaki",
@@ -34884,9 +34884,10 @@ function renderReaderViewport() {
   const hasLivePages = (manga.customPages && manga.customPages.length > 0) || (AppState.activeReader._offlinePages && AppState.activeReader._offlinePages.length > 0);
 
   // If no live image pages are available for this specific chapter, show an Official Release Bridge Card
-  const isKodansha = /attack on titan|shingeki|vinland|fairy tail|tokyo revengers|alita|gunnm|ghost in the shell|inuyashiki|parasyte|kiseijuu/i.test(manga.title);
-  const isViz = /one-punch man|my hero academia|demon slayer|jujutsu kaisen|chainsaw man|bleach|naruto|frieren|claymore/i.test(manga.title);
+  const isKodansha = /attack on titan|shingeki|vinland|fairy tail|tokyo revengers|alita|gunnm|ghost in the shell|inuyashiki|parasyte|kiseijuu|gto|great teacher onizuka/i.test(manga.title);
+  const isViz = /one-punch man|my hero academia|demon slayer|jujutsu kaisen|chainsaw man|bleach|naruto|frieren|claymore|dr\. stone|nausicaa|assassination classroom|promised neverland|jigokuraku|hell's paradise|kengan ashura|sakamoto days|dandadan|spy x family/i.test(manga.title);
   const isDarkHorse = /mob psycho 100|berserk|gantz|hellsing|lone wolf and cub|blade of the immortal/i.test(manga.title);
+  const isYenPress = /soul eater|dungeon meshi|delicious in dungeon|to your eternity/i.test(manga.title);
 
   let publisherName = "MangaPlus / Shueisha";
   let publisherUrl = `https://mangaplus.shueisha.co.jp/search/result?keyword=${encodeURIComponent(manga.title)}`;
@@ -34897,6 +34898,9 @@ function renderReaderViewport() {
   } else if (isDarkHorse) {
     publisherName = "Dark Horse Comics";
     publisherUrl = `https://www.darkhorse.com/Search/${encodeURIComponent(manga.title)}`;
+  } else if (isYenPress) {
+    publisherName = "Yen Press / Square Enix";
+    publisherUrl = `https://yenpress.com/search?q=${encodeURIComponent(manga.title)}`;
   } else if (isViz) {
     publisherName = "VIZ Media / Shonen Jump";
     publisherUrl = `https://www.viz.com/search?search=${encodeURIComponent(manga.title)}`;
