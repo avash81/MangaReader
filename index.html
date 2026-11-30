@@ -83,7 +83,38 @@
         "@type": "Organization",
         "@id": "https://www.managaa.website/#organization",
         "name": "Managaa",
-        "url": "https://www.managaa.website/"
+        "url": "https://www.managaa.website/",
+        "logo": "https://www.managaa.website/favicon-512x512.png"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.managaa.website/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is Managaa and how many manga titles are available?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Managaa is a fast, ad-light online manga, manhwa, and webtoon directory and reader indexing 1,061 curated series across Shonen, Seinen, Shojo, and Josei demographics."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I read manga offline on Managaa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Managaa is a Progressive Web App with IndexedDB browser storage, allowing readers to save chapters locally for instant zero-latency offline reading."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does Managaa handle licensed manga publishers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Licensed series from Shueisha MangaPlus, VIZ Media, Kodansha K-Manga, Dark Horse, Yen Press, Comikey, and WEBTOON are clearly linked to their official authorized platforms."
+            }
+          }
+        ]
       },
       {
         "@type": "ItemList",
@@ -122,7 +153,7 @@
     <div class="container header-container">
       
       <!-- Brand Logo -->
-      <a href="javascript:void(0)" onclick="navigateToHome()" class="brand-wrapper" aria-label="Managaa Home" title="Managaa Home">
+      <a href="/" onclick="navigateToHome(); return false;" class="brand-wrapper" aria-label="Managaa Home" title="Managaa Home">
         <svg class="brand-icon-svg" viewBox="0 0 100 100">
           <rect width="100" height="100" rx="20" fill="#c2410c"/>
           <path d="M26 74 V28 L50 54 L74 28 V74" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
@@ -303,7 +334,7 @@
       <!-- Catalog Results Head Bar -->
       <div class="catalog-head-bar">
         <div class="catalog-counter">
-          Showing <b id="catalogResultsCount">1,029</b> titles in catalog
+          Showing <b id="catalogResultsCount">1,061</b> titles in catalog
         </div>
       </div>
 
@@ -326,7 +357,23 @@
       <article id="seoContentGuide" class="series-seo-guide home-seo-guide" aria-label="About Managaa">
         <h2>Why Read Manga Online Free on Managaa?</h2>
         <p>
-          Managaa is built for fans who want to <strong>read manga online free</strong> without slow page loads, cluttered pop-ups, or broken chapter links. With over 1,029 curated manga, manhwa, and webtoon series, our directory pairs instant client-side search with Tokyo-synchronized simulpub schedules and offline browser storage.
+          Managaa is built for fans who want to <strong>read manga online free</strong> without slow page loads, cluttered pop-ups, or broken chapter links. With <strong>1,061 curated manga, manhwa, and webtoon series</strong>, our directory pairs instant client-side search with Tokyo-synchronized simulpub schedules and offline browser storage.
+        </p>
+
+        <h3>Popular Series Directory</h3>
+        <p class="popular-links-row" style="line-height:1.8;">
+          <a href="/manga/berserk">Berserk</a> •
+          <a href="/manga/one-piece">One Piece</a> •
+          <a href="/manga/solo-leveling">Solo Leveling</a> •
+          <a href="/manga/vagabond">Vagabond</a> •
+          <a href="/manga/vinland-saga">Vinland Saga</a> •
+          <a href="/manga/jujutsu-kaisen">Jujutsu Kaisen</a> •
+          <a href="/manga/chainsaw-man">Chainsaw Man</a> •
+          <a href="/manga/attack-on-titan">Attack on Titan</a> •
+          <a href="/manga/fullmetal-alchemist">Fullmetal Alchemist</a> •
+          <a href="/manga/hunter-x-hunter">Hunter x Hunter</a> •
+          <a href="/manga/kingdom">Kingdom</a> •
+          <a href="/manga/frieren-beyond-journeys-end">Frieren</a>
         </p>
 
         <h3>Key Features for Manga, Manhwa &amp; Webtoon Readers</h3>
@@ -349,10 +396,20 @@
           Whether you are catching up on weekly simulpub drops or discovering completed classics, Managaa keeps every chapter organized, accessible, and fast across desktop and mobile.
         </p>
         <div class="series-cta-row" style="margin-top:12px;">
-          <button type="button" class="btn-primary-glow" onclick="window.scrollTo({top:0,behavior:'smooth'})">Browse All 1,029 Titles</button>
+          <button type="button" class="btn-primary-glow" onclick="window.scrollTo({top:0,behavior:'smooth'})">Browse All 1,061 Titles</button>
           <button type="button" class="btn-shelf-trigger" onclick="openLibraryModal()">Open My Library</button>
-          <button type="button" class="btn-shelf-trigger" onclick="openContactModal()">Request a Manga</button>
+          <a href="/contact" class="btn-shelf-trigger" style="text-decoration:none;">Request a Manga</a>
         </div>
+
+        <h3>Frequently Asked Questions</h3>
+        <dl class="faq-list">
+          <dt><strong>What is Managaa and how many manga titles are available?</strong></dt>
+          <dd>Managaa indexes 1,061 curated manga, manhwa, and webtoon series across Shōnen, Seinen, Shōjo, and Josei demographics with full chapter metadata.</dd>
+          <dt><strong>Can I read manga offline on Managaa?</strong></dt>
+          <dd>Yes. Chapters can be cached locally via IndexedDB for instant offline reading across desktop and mobile.</dd>
+          <dt><strong>How does Managaa support official manga publishers?</strong></dt>
+          <dd>Licensed series from MangaPlus, VIZ Media, Kodansha K-Manga, Dark Horse, Yen Press, Comikey, and WEBTOON link directly to their official platforms.</dd>
+        </dl>
       </article>
     </section>
 
@@ -755,13 +812,15 @@
         <b>Managaa</b> • Online Manga &amp; Webtoon Reader
       </div>
       <div class="footer-legal-links">
-        <button type="button" class="footer-legal-btn" onclick="openContactModal()">Contact &amp; Requests</button>
+        <a href="/about" class="footer-legal-btn">About Us</a>
         <span>•</span>
-        <button type="button" class="footer-legal-btn" onclick="openLegalModal('privacy')">Privacy Policy</button>
+        <a href="/contact" class="footer-legal-btn">Contact &amp; Requests</a>
         <span>•</span>
-        <button type="button" class="footer-legal-btn" onclick="openLegalModal('terms')">Terms of Service</button>
+        <a href="/privacy" class="footer-legal-btn">Privacy Policy</a>
         <span>•</span>
-        <button type="button" class="footer-legal-btn" onclick="openLegalModal('dmca')">DMCA Takedown</button>
+        <a href="/terms" class="footer-legal-btn">Terms of Service</a>
+        <span>•</span>
+        <a href="/dmca" class="footer-legal-btn">DMCA Takedown</a>
         <span>•</span>
         <button type="button" class="footer-legal-btn" onclick="showCookieConsentBanner(true)">Cookie Settings</button>
       </div>

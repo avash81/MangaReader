@@ -4,4 +4,13 @@ Disallow: /scripts/
 Disallow: /api/
 Allow: /
 
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
 Sitemap: https://www.managaa.website/sitemap.xml

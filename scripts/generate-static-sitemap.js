@@ -52,13 +52,22 @@ const xml = [];
 xml.push('<?xml version="1.0" encoding="UTF-8"?>');
 xml.push('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">');
 
-// Homepage
+// Homepage & Trust/AdSense Static Pages
 xml.push('  <url>');
 xml.push(`    <loc>${baseUrl}/</loc>`);
 xml.push(`    <lastmod>${today}</lastmod>`);
 xml.push('    <changefreq>daily</changefreq>');
 xml.push('    <priority>1.0</priority>');
 xml.push('  </url>');
+
+for (const staticPath of ['/about', '/contact', '/privacy', '/terms', '/dmca']) {
+  xml.push('  <url>');
+  xml.push(`    <loc>${baseUrl}${staticPath}</loc>`);
+  xml.push(`    <lastmod>${today}</lastmod>`);
+  xml.push('    <changefreq>monthly</changefreq>');
+  xml.push('    <priority>0.5</priority>');
+  xml.push('  </url>');
+}
 
 // Real individual manga series canonical URLs
 for (const manga of db) {
