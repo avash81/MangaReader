@@ -377,7 +377,7 @@ test('F15: Service Worker & PWA Manifest - Configuration & Assets', () => {
   expect(swCode.toLowerCase()).toContain('cache');
 
   const manifest = JSON.parse(fs.readFileSync(path.join(__dirname, 'manifest.json'), 'utf8'));
-  expect(manifest.name).toBe('MangaVerse - The Infinite Manga Universe');
+  expect(manifest.name).toBe('Managaa - The Infinite Manga Universe');
   expect(manifest.start_url).toBe('./index.html');
   expect(manifest.display).toBe('standalone');
 });

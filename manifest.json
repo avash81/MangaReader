@@ -1,7 +1,7 @@
 {
-  "id": "com.mangaverse.app",
-  "name": "MangaVerse - The Infinite Manga Universe",
-  "short_name": "MangaVerse",
+  "id": "com.managaa.app",
+  "name": "Managaa - The Infinite Manga Universe",
+  "short_name": "Managaa",
   "description": "Next-generation manga reader combining real-time Tokyo simulpubs, seasonal quest events, and power-tag filtering with offline reading capabilities.",
   "start_url": "./index.html",
   "scope": "/",

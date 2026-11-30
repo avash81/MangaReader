@@ -945,7 +945,7 @@ main#mainContent {
   width: 100vw;
   height: 100vh;
   z-index: 99999;
-  background: #000;
+  background: #ffffff;
   display: none;
   flex-direction: column;
 }
@@ -1132,7 +1132,7 @@ main#mainContent {
   flex-direction: column;
   align-items: center;
   justify-content: flex-start;
-  background: #000;
+  background: #ffffff;
 }
 
 /* Reader Color Themes */
@@ -1167,7 +1167,7 @@ main#mainContent {
 
 .reader-modal.reader-theme-white,
 .reader-viewport-container.reader-theme-white {
-  background: #f4f4f5 !important;
+  background: #ffffff !important;
   color: #18181b !important;
 }
 .reader-modal.reader-theme-white .reader-top-bar,
@@ -1217,6 +1217,23 @@ main#mainContent {
   background: #f4f4f5 !important;
   border-color: #e4e4e7 !important;
   color: #18181b !important;
+}
+
+/* White Theme Milestone Card (Match User Image Clean Light Aesthetic) */
+.reader-modal.reader-theme-white .reader-milestone-card,
+.reader-viewport-container.reader-theme-white .reader-milestone-card {
+  background: #ffffff !important;
+  border: 1px solid #e4e4e7 !important;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.08) !important;
+  color: #18181b !important;
+}
+.reader-modal.reader-theme-white .milestone-title,
+.reader-viewport-container.reader-theme-white .milestone-title {
+  color: #18181b !important;
+}
+.reader-modal.reader-theme-white .milestone-desc,
+.reader-viewport-container.reader-theme-white .milestone-desc {
+  color: #52525b !important;
 }
 .reader-modal.reader-theme-white .comment-author-name {
   color: #18181b !important;

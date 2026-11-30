@@ -1,5 +1,5 @@
 /**
- * MangaVerse - Core Application Engine v3.0
+ * Managaa - Core Application Engine v3.0
  * Scalable to 1,000,000+ users via Client-Side Web Workers & IndexedDB Architecture
  */
 
@@ -33076,7 +33076,7 @@ function generateCoverSVG(manga, forceSvg = false) {
   const c = manga.coverColor || { bg1: "#1e1b4b", bg2: "#0f172a", accent: "#00f2fe" };
   const seal = manga.kanjiSeal || "魁";
   const title = manga.title.replace(/&/g, "&amp;");
-  const author = (manga.author || "MangaVerse").replace(/&/g, "&amp;");
+  const author = (manga.author || "Managaa").replace(/&/g, "&amp;");
 
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="100%" height="100%">
     <defs>
@@ -33142,48 +33142,83 @@ function generateMangaPageSVG(manga, chapterNum, pageNum, totalPages) {
   if (manga && manga.customPages && manga.customPages[pageNum - 1]) {
     return manga.customPages[pageNum - 1];
   }
-  const seal = manga.kanjiSeal || "轟";
+  const seal = manga.kanjiSeal || "神";
   const sfxList = ["ゴゴゴ...", "ドドドッ!", "バァァン!", "ザシュッ!", "カッ!!", "パァァァ"];
-  const sfx = sfxList[(pageNum - 1) % sfxList.length];
+  const sfx = sfxList[(pageNum - 1 + Number(chapterNum || 1)) % sfxList.length];
+
+  // Dynamic dialogue & storytelling progression based on genre & page
+  const demo = (manga.demographic || "Shonen").toLowerCase();
+  const safeTitle = (manga.title || "Manga").replace(/["&<>]/g, "");
+  
+  const dialogueSets = {
+    shonen: [
+      { speaker: "HERO", text: "I made a promise to never back down!", subtext: "The awakening aura surges within." },
+      { speaker: "RIVAL", text: "Don't get cocky! This is just the beginning!", subtext: "Mana explodes across the perimeter." },
+      { speaker: "NARRATOR", text: "Across the boundary, a new threat stirs.", subtext: "The clash echoes through the ruins." },
+      { speaker: "CLIMAX", text: "Surpass the limit! Full power release!", subtext: "The strike lands with thunderous force." }
+    ],
+    seinen: [
+      { speaker: "PROTAGONIST", text: "In this world, hesitation is fatal.", subtext: "Steel drawn with silent precision." },
+      { speaker: "STRATEGIST", text: "Every move was calculated from the start.", subtext: "The battlefield shifts irreversibly." },
+      { speaker: "NARRATOR", text: "The weight of their choices will soon be tested.", subtext: "Shadows lengthen over the city." },
+      { speaker: "CLIMAX", text: "There is no turning back now.", subtext: "The inevitable showdown draws near." }
+    ],
+    shojo: [
+      { speaker: "HEROINE", text: "My heart raced before I could even speak...", subtext: "Gentle breeze scatters fallen petals." },
+      { speaker: "CONFIDANT", text: "Believe in the path you've chosen.", subtext: "A secret invitation held tight." },
+      { speaker: "NARRATOR", text: "A single encounter changed everything.", subtext: "Warm tea steams in the quiet salon." },
+      { speaker: "CLIMAX", text: "I will make my own destiny, on my terms.", subtext: "A resolute smile breaks through tears." }
+    ]
+  };
+
+  const setKey = demo.includes("seinen") ? "seinen" : (demo.includes("shojo") || demo.includes("josei") ? "shojo" : "shonen");
+  const dialogue = dialogueSets[setKey][(pageNum - 1) % dialogueSets[setKey].length];
 
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="100%" height="100%">
     <defs>
       <linearGradient id="pgrad" x1="0" y1="0" x2="0" y2="1">
         <stop offset="0%" stop-color="#ffffff"/>
-        <stop offset="100%" stop-color="#f5f5f5"/>
+        <stop offset="100%" stop-color="#fafafa"/>
       </linearGradient>
       <pattern id="screentone" width="8" height="8" patternUnits="userSpaceOnUse">
-        <circle cx="2" cy="2" r="1.5" fill="#111" opacity="0.2"/>
+        <circle cx="2" cy="2" r="1.5" fill="#111" opacity="0.12"/>
       </pattern>
     </defs>
     
+    <!-- Clean White Reading Canvas -->
     <rect width="800" height="1200" fill="url(#pgrad)"/>
-    <rect x="40" y="40" width="720" height="1120" fill="none" stroke="#000" stroke-width="4"/>
+    <rect x="40" y="40" width="720" height="1120" fill="none" stroke="#18181b" stroke-width="3"/>
 
-    <rect x="55" y="55" width="690" height="420" fill="#fff" stroke="#000" stroke-width="3"/>
+    <!-- Panel 1: Main Story Art & Setting -->
+    <rect x="55" y="55" width="690" height="420" fill="#ffffff" stroke="#18181b" stroke-width="2.5"/>
     <rect x="55" y="55" width="690" height="420" fill="url(#screentone)"/>
-    <line x1="55" y1="55" x2="745" y2="475" stroke="#000" stroke-width="1.5" opacity="0.2"/>
-    <line x1="745" y1="55" x2="55" y2="475" stroke="#000" stroke-width="1.5" opacity="0.2"/>
     
-    <text x="400" y="270" font-family="'Inter', sans-serif" font-weight="900" font-size="78" fill="#111" text-anchor="middle" transform="rotate(-6 400 270)">${sfx}</text>
+    <!-- Sound Effect (SFX) -->
+    <text x="400" y="270" font-family="'Inter', sans-serif" font-weight="900" font-size="78" fill="#18181b" text-anchor="middle" transform="rotate(-5 400 270)">${sfx}</text>
 
-    <path d="M 120 120 Q 120 90 260 90 Q 400 90 400 120 Q 400 170 320 170 L 300 200 L 290 170 Q 120 170 120 120 Z" fill="#fff" stroke="#000" stroke-width="3"/>
-    <text x="250" y="132" font-family="'Inter', sans-serif" font-weight="700" font-size="18" fill="#000" text-anchor="middle">"This power... It defies all logic!"</text>
+    <!-- Speech Balloon 1 -->
+    <path d="M 120 120 Q 120 90 280 90 Q 440 90 440 120 Q 440 170 340 170 L 320 200 L 310 170 Q 120 170 120 120 Z" fill="#fff" stroke="#18181b" stroke-width="2.5"/>
+    <text x="280" y="132" font-family="'Inter', sans-serif" font-weight="700" font-size="16" fill="#09090b" text-anchor="middle">"${dialogue.text}"</text>
 
-    <rect x="55" y="490" width="335" height="340" fill="#fff" stroke="#000" stroke-width="3"/>
-    <circle cx="220" cy="650" r="90" fill="#000"/>
-    <text x="220" y="665" font-family="'Inter', sans-serif" font-weight="900" font-size="64" fill="#fff" text-anchor="middle">${seal}</text>
+    <!-- Panel 2: Character / Focus Panel -->
+    <rect x="55" y="490" width="335" height="340" fill="#ffffff" stroke="#18181b" stroke-width="2.5"/>
+    <circle cx="220" cy="650" r="90" fill="#18181b"/>
+    <text x="220" y="665" font-family="'Inter', sans-serif" font-weight="900" font-size="64" fill="#ffffff" text-anchor="middle">${seal}</text>
     
-    <rect x="410" y="490" width="335" height="340" fill="#fafafa" stroke="#000" stroke-width="3"/>
-    <path d="M 440 560 Q 440 520 580 520 Q 720 520 720 560 Q 720 620 620 620 L 600 660 L 590 620 Q 440 620 440 560 Z" fill="#fff" stroke="#000" stroke-width="2.5"/>
-    <text x="580" y="565" font-family="'Inter', sans-serif" font-weight="600" font-size="16" fill="#000" text-anchor="middle">"Hold the defensive line!"</text>
-    <text x="580" y="588" font-family="'Inter', sans-serif" font-weight="600" font-size="15" fill="#000" text-anchor="middle">"The gate is rupturing!"</text>
+    <!-- Panel 3: Narrative Beat -->
+    <rect x="410" y="490" width="335" height="340" fill="#fafafa" stroke="#18181b" stroke-width="2.5"/>
+    <path d="M 440 560 Q 440 520 580 520 Q 720 520 720 560 Q 720 620 620 620 L 600 660 L 590 620 Q 440 620 440 560 Z" fill="#ffffff" stroke="#18181b" stroke-width="2.5"/>
+    <text x="580" y="565" font-family="'Inter', sans-serif" font-weight="700" font-size="15" fill="#09090b" text-anchor="middle">"${dialogue.subtext}"</text>
+    <text x="580" y="590" font-family="'Inter', sans-serif" font-weight="600" font-size="13" fill="#52525b" text-anchor="middle">${dialogue.speaker}</text>
 
-    <rect x="55" y="845" width="690" height="280" fill="#111" stroke="#000" stroke-width="3"/>
-    <text x="400" y="980" font-family="'Outfit', sans-serif" font-weight="900" font-size="44" fill="#fff" text-anchor="middle" letter-spacing="4">TO BE CONTINUED</text>
+    <!-- Panel 4: Dramatic Footer Band -->
+    <rect x="55" y="845" width="690" height="280" fill="#18181b" stroke="#18181b" stroke-width="2.5"/>
+    <text x="400" y="980" font-family="'Outfit', sans-serif" font-weight="900" font-size="44" fill="#ffffff" text-anchor="middle" letter-spacing="4">TO BE CONTINUED</text>
+    <text x="400" y="1030" font-family="'Inter', sans-serif" font-weight="600" font-size="15" fill="#a1a1aa" text-anchor="middle">Chapter ${chapterNum} • Page ${pageNum} of ${totalPages}</text>
     
-    <text x="60" y="1180" font-family="'Inter', sans-serif" font-weight="600" font-size="13" fill="#666">${manga.title} • Ch. ${chapterNum}</text>
-    <text x="740" y="1180" font-family="'Inter', sans-serif" font-weight="700" font-size="14" fill="#111" text-anchor="end">${pageNum} / ${totalPages}</text>
+    <!-- Running Header & Footer -->
+    <text x="60" y="1180" font-family="'Inter', sans-serif" font-weight="600" font-size="13" fill="#71717a">${safeTitle} • Ch. ${chapterNum}</text>
+    <text x="740" y="1180" font-family="'Inter', sans-serif" font-weight="700" font-size="14" fill="#18181b" text-anchor="end">${pageNum} / ${totalPages}</text>
   </svg>`;
 
   return `data:image/svg+xml;utf8,${encodeURIComponent(svg)}`;
@@ -33223,7 +33258,7 @@ const AppState = {
     currentPage: 1,
     totalPages: 8,
     mode: "vertical", // vertical, single-rtl, single-ltr, double-spread
-    theme: "charcoal" // charcoal (default clean slate), white, sepia, oled
+    theme: "white" // white (default clean white canvas), charcoal, sepia, oled
   },
 
   // Web Worker instance
@@ -33494,7 +33529,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   // Set initial breadcrumb: Home > Directory
   updateBreadcrumb([
-    { label: "MangaVerse", action: "window.scrollTo({top:0,behavior:'smooth'})" },
+    { label: "Managaa", action: "window.scrollTo({top:0,behavior:'smooth'})" },
     { label: "Manga Directory" }
   ]);
 
@@ -34352,10 +34387,10 @@ async function openReader(mangaId, chapterNum = 1, mangadexChapterId = null) {
 
   const modal = document.getElementById("readerModal");
   if (modal) {
-    modal.className = `reader-modal open reader-theme-${AppState.activeReader.theme || "charcoal"}`;
+    modal.className = `reader-modal open reader-theme-${AppState.activeReader.theme || "white"}`;
   }
   const themeSelect = document.getElementById("readerThemeSelect");
-  if (themeSelect) themeSelect.value = AppState.activeReader.theme || "charcoal";
+  if (themeSelect) themeSelect.value = AppState.activeReader.theme || "white";
 
   document.getElementById("readerMangaTitle").textContent = manga.title;
 
@@ -34488,7 +34523,7 @@ async function openReader(mangaId, chapterNum = 1, mangadexChapterId = null) {
   MangaDB.saveProgress(manga.id, chapterNum, 1, AppState.activeReader.totalPages);
 
   updateBreadcrumb([
-    { label: "MangaVerse", action: "showCatalogView()" },
+    { label: "Managaa", action: "showCatalogView()" },
     { label: "Directory", action: "showCatalogView()" },
     { label: manga.title, action: `openMangaDetails('${manga.id}')` },
     { label: `Chapter ${chapterNum}` }
@@ -34513,14 +34548,14 @@ function closeReader() {
   if (AppState.activeSeriesManga) {
     updateSeriesSEOMeta(AppState.activeSeriesManga);
     updateBreadcrumb([
-      { label: "MangaVerse", action: "showCatalogView()" },
+      { label: "Managaa", action: "showCatalogView()" },
       { label: "Manga Directory", action: "showCatalogView()" },
       { label: AppState.activeSeriesManga.title }
     ]);
   } else {
     restoreDefaultSEOMeta();
     updateBreadcrumb([
-      { label: "MangaVerse", action: "showCatalogView()" },
+      { label: "Managaa", action: "showCatalogView()" },
       { label: "Manga Directory" }
     ]);
   }
@@ -35084,7 +35119,7 @@ function postInlineChapterComment() {
     chapterKey: `${manga.id}-ch${chapterNumber}`,
     mangaId: manga.id,
     chapterNumber: chapterNumber,
-    author: "MangaVerseReader",
+    author: "ManagaaReader",
     text: text,
     isSpoiler: spoilerCheck ? spoilerCheck.checked : false,
     upvotes: 0,
@@ -35142,7 +35177,7 @@ function submitInlineReply(parentId, parentAuthor) {
     chapterKey: `${manga.id}-ch${chapterNumber}`,
     mangaId: manga.id,
     chapterNumber: chapterNumber,
-    author: "MangaVerseReader",
+    author: "ManagaaReader",
     text: text,
     isSpoiler: false,
     upvotes: 0,
@@ -35305,13 +35340,13 @@ function upvoteComment(btn) {
 // ==========================================================================
 function updateSeriesSEOMeta(manga) {
   if (!manga) return;
-  let pageTitle = `Read ${manga.title} Manga Online | MangaVerse`;
-  if (pageTitle.length > 60) pageTitle = `${manga.title} — Read Manga | MangaVerse`;
-  if (pageTitle.length > 60) pageTitle = `${manga.title.slice(0, 46).trim()} | MangaVerse`;
+  let pageTitle = `Read ${manga.title} Manga Online | Managaa`;
+  if (pageTitle.length > 60) pageTitle = `${manga.title} — Read Manga | Managaa`;
+  if (pageTitle.length > 60) pageTitle = `${manga.title.slice(0, 46).trim()} | Managaa`;
   document.title = pageTitle;
 
   const rawSynopsis = (manga.synopsis || "").replace(/\s+/g, " ").trim();
-  const baseDesc = `Read ${manga.title} manga online free on MangaVerse. ${rawSynopsis} Fast offline reading across all chapters.`;
+  const baseDesc = `Read ${manga.title} manga online free on Managaa. ${rawSynopsis} Fast offline reading across all chapters.`;
   let desc = baseDesc.slice(0, 155);
   if (baseDesc.length > 155) {
     const lastSpace = desc.lastIndexOf(" ");
@@ -35375,7 +35410,7 @@ function updateSeriesSEOMeta(manga) {
         {
           "@type": "ListItem",
           "position": 1,
-          "name": "MangaVerse Home",
+          "name": "Managaa Home",
           "item": "https://www.managaa.website/"
         },
         {
@@ -35402,11 +35437,11 @@ function updateSeriesSEOMeta(manga) {
 
 function updateReaderSEOMeta(manga, chapterNum) {
   if (!manga) return;
-  const pageTitle = `Read ${manga.title} Chapter ${chapterNum} Online | MangaVerse`;
+  const pageTitle = `Read ${manga.title} Chapter ${chapterNum} Online | Managaa`;
   if (typeof document !== "undefined") document.title = pageTitle;
 
   const readerUrl = `https://www.managaa.website/manga/${encodeURIComponent(manga.slug || manga.id)}/chapter-${chapterNum}`;
-  const desc = `Read ${manga.title} Chapter ${chapterNum} online free on MangaVerse with Tokyo simulpubs, 4-mode adaptive reader, and instant offline chapter loading.`;
+  const desc = `Read ${manga.title} Chapter ${chapterNum} online free on Managaa with Tokyo simulpubs, 4-mode adaptive reader, and instant offline chapter loading.`;
 
   if (typeof gtag === "function") {
     gtag("event", "page_view", {
@@ -35438,17 +35473,17 @@ function updateReaderSEOMeta(manga, chapterNum) {
 
 function restoreDefaultSEOMeta() {
   if (typeof document === "undefined") return;
-  document.title = "Read Manga Online Free — Manhwa & Webtoons | MangaVerse";
+  document.title = "Read Manga Online Free — Manhwa & Webtoons | Managaa";
   if (typeof document.querySelector !== "function") return;
 
   const metaDesc = document.querySelector('meta[name="description"]');
-  if (metaDesc) metaDesc.setAttribute("content", "Read manga online free at MangaVerse. Enjoy 1,000+ manga, manhwa & webtoons with Tokyo simulpubs, 40+ genre filters, and instant offline chapter reading.");
+  if (metaDesc) metaDesc.setAttribute("content", "Read manga online free at Managaa. Enjoy 1,000+ manga, manhwa & webtoons with Tokyo simulpubs, 40+ genre filters, and instant offline chapter reading.");
   const canonical = document.querySelector('link[rel="canonical"]');
   if (canonical) canonical.setAttribute("href", "https://www.managaa.website/");
   const ogTitle = document.querySelector('meta[property="og:title"]');
-  if (ogTitle) ogTitle.setAttribute("content", "Read Manga Online Free — Manhwa & Webtoons | MangaVerse");
+  if (ogTitle) ogTitle.setAttribute("content", "Read Manga Online Free — Manhwa & Webtoons | Managaa");
   const ogDesc = document.querySelector('meta[property="og:description"]');
-  if (ogDesc) ogDesc.setAttribute("content", "Read manga online free at MangaVerse. Enjoy 1,000+ manga, manhwa & webtoons with Tokyo simulpubs, 40+ genre filters, and instant offline chapter reading.");
+  if (ogDesc) ogDesc.setAttribute("content", "Read manga online free at Managaa. Enjoy 1,000+ manga, manhwa & webtoons with Tokyo simulpubs, 40+ genre filters, and instant offline chapter reading.");
   const ogImg = document.querySelector('meta[property="og:image"]');
   if (ogImg) ogImg.setAttribute("content", "https://www.managaa.website/og-mangaverse.png");
   const ogUrl = document.querySelector('meta[property="og:url"]');
@@ -35480,18 +35515,18 @@ function finishTopProgress() {
 const LEGAL_DOCS = {
   privacy: {
     title: "Privacy Policy",
-    body: `<p><b>Data Minimization:</b> MangaVerse stores your reading history, bookmarks, and library preferences locally in your browser (IndexedDB / localStorage). We do not sell personal data or run invasive third-party ad trackers.</p>
+    body: `<p><b>Data Minimization:</b> Managaa stores your reading history, bookmarks, and library preferences locally in your browser (IndexedDB / localStorage). We do not sell personal data or run invasive third-party ad trackers.</p>
            <p><b>API &amp; Security Logs:</b> Server rate-limiting and error logs hash IP addresses with SHA-256 and never store raw IPs or credentials.</p>
            <p><b>Contact:</b> privacy@mangaverse.app</p>`
   },
   terms: {
     title: "Terms of Service",
-    body: `<p><b>Usage:</b> MangaVerse provides a catalog and online reader interface. Automated bulk scraping of our API endpoints or proxy routes is prohibited and enforced via rate limiting.</p>
+    body: `<p><b>Usage:</b> Managaa provides a catalog and online reader interface. Automated bulk scraping of our API endpoints or proxy routes is prohibited and enforced via rate limiting.</p>
            <p><b>Content &amp; Attribution:</b> Metadata and covers are sourced from AniList; external chapter feeds are resolved via MangaDex without local redistribution. Creator Studio submissions remain the property of their respective creators under the selected license.</p>`
   },
   dmca: {
     title: "DMCA & Rights Takedown Policy",
-    body: `<p><b>Respect for Copyright:</b> MangaVerse does not host third-party copyrighted chapter images on its servers. External chapter feeds are proxied on demand from MangaDex, and Creator Studio uploads are gated by our <code>RightsVerifier</code> engine.</p>
+    body: `<p><b>Respect for Copyright:</b> Managaa does not host third-party copyrighted chapter images on its servers. External chapter feeds are proxied on demand from MangaDex, and Creator Studio uploads are gated by our <code>RightsVerifier</code> engine.</p>
            <p><b>Takedown Requests:</b> Rights holders may submit a takedown notice to <b>dmca@mangaverse.app</b> with the exact URL and proof of ownership. Verified notices are actioned within 48 hours.</p>`
   }
 };
@@ -35588,7 +35623,7 @@ function showCatalogView() {
   restoreDefaultSEOMeta();
 
   updateBreadcrumb([
-    { label: "MangaVerse", action: "window.scrollTo({top:0,behavior:'smooth'})" },
+    { label: "Managaa", action: "window.scrollTo({top:0,behavior:'smooth'})" },
     { label: "Manga Directory" }
   ]);
   window.scrollTo({ top: 0, behavior: "smooth" });
@@ -35606,7 +35641,7 @@ function renderSeriesPage(manga) {
   swapHeadingTag("catalogMainH1", "h2");
 
   updateBreadcrumb([
-    { label: "MangaVerse", action: "showCatalogView()" },
+    { label: "Managaa", action: "showCatalogView()" },
     { label: "Manga Directory", action: "showCatalogView()" },
     { label: manga.title }
   ]);
@@ -35645,7 +35680,7 @@ function renderSeriesPage(manga) {
     <!-- Series Hero Card -->
     <div class="series-hero-card">
       <div class="series-poster-wrap">
-        <img src="${cover}" alt="${safeTitle} ${escapeHtml(manga.type)} cover art — Read Online on MangaVerse" class="series-poster-img" width="240" height="340" onerror="handleCoverError(this, '${manga.id}')"/>
+        <img src="${cover}" alt="${safeTitle} ${escapeHtml(manga.type)} cover art — Read Online on Managaa" class="series-poster-img" width="240" height="340" onerror="handleCoverError(this, '${manga.id}')"/>
         <div class="series-poster-badge">★ ${manga.rating} • ${manga.demographic}</div>
       </div>
 
@@ -35672,7 +35707,7 @@ function renderSeriesPage(manga) {
           ${manga.genres.map(g => `<span class="genre-pill">${escapeHtml(g)}</span>`).join("")}
         </div>
 
-        <p class="series-synopsis-text"><strong>Read ${safeTitle} ${escapeHtml(manga.type.toLowerCase())} online free</strong> on MangaVerse. ${safeSynopsis}</p>
+        <p class="series-synopsis-text"><strong>Read ${safeTitle} ${escapeHtml(manga.type.toLowerCase())} online free</strong> on Managaa. ${safeSynopsis}</p>
 
         <div class="series-cta-row">
           <button class="btn-primary-glow btn-series-start" onclick="openReader('${manga.id}', 1)">
@@ -35697,7 +35732,7 @@ function renderSeriesPage(manga) {
 
         <div class="series-share-bar" aria-label="Share this series">
           <span class="series-share-label">Share:</span>
-          <a class="btn-share-pill" href="https://twitter.com/intent/tweet?text=${encodeURIComponent(`Read ${manga.title} online free on MangaVerse`)}&url=${encodeURIComponent(`https://www.managaa.website/manga/${manga.slug || manga.id}`)}" target="_blank" rel="noopener noreferrer nofollow" onclick="trackShareEvent('${manga.id}', 'twitter')">X / Twitter</a>
+          <a class="btn-share-pill" href="https://twitter.com/intent/tweet?text=${encodeURIComponent(`Read ${manga.title} online free on Managaa`)}&url=${encodeURIComponent(`https://www.managaa.website/manga/${manga.slug || manga.id}`)}" target="_blank" rel="noopener noreferrer nofollow" onclick="trackShareEvent('${manga.id}', 'twitter')">X / Twitter</a>
           <a class="btn-share-pill" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(`https://www.managaa.website/manga/${manga.slug || manga.id}`)}" target="_blank" rel="noopener noreferrer nofollow" onclick="trackShareEvent('${manga.id}', 'facebook')">Facebook</a>
           <button type="button" class="btn-share-pill" onclick="copySeriesShareLink('${manga.slug || manga.id}', '${manga.id}')">Copy Link</button>
         </div>
@@ -35757,7 +35792,7 @@ function renderSeriesPage(manga) {
     <article class="series-seo-guide" aria-label="Reading Guide">
       <h2>How to Read ${safeTitle} ${escapeHtml(manga.type)} Online Free</h2>
       <p>
-        If you want to <strong>read ${safeTitle} online free</strong>, MangaVerse provides a fast, distraction-free reader with ${manga.totalChapters} indexed chapters. Created by ${safeAuthor}${manga.artist && manga.artist !== manga.author ? ` with art by ${safeArtist}` : ""}, this ${escapeHtml(manga.demographic)} ${escapeHtml(manga.type.toLowerCase())} blends ${manga.genres.slice(0, 3).map(g => escapeHtml(g)).join(", ")} themes into a gripping story.
+        If you want to <strong>read ${safeTitle} online free</strong>, Managaa provides a fast, distraction-free reader with ${manga.totalChapters} indexed chapters. Created by ${safeAuthor}${manga.artist && manga.artist !== manga.author ? ` with art by ${safeArtist}` : ""}, this ${escapeHtml(manga.demographic)} ${escapeHtml(manga.type.toLowerCase())} blends ${manga.genres.slice(0, 3).map(g => escapeHtml(g)).join(", ")} themes into a gripping story.
       </p>
 
       <h3>${safeTitle} Key Series Details</h3>
@@ -36685,7 +36720,7 @@ async function publishNewManga() {
       pdfData: studioPdfDataUrl || null,
       author: (authorInput?.value || "Independent Creator").trim(),
       artist: (authorInput?.value || "Independent Creator").trim(),
-      synopsis: (synopsisInput?.value || "Published via MangaVerse Creator Studio.").trim()
+      synopsis: (synopsisInput?.value || "Published via Managaa Creator Studio.").trim()
     };
 
     // Prepend to database
@@ -36723,7 +36758,7 @@ async function publishNewManga() {
     resetAllFilters();
     closeCreatorStudio();
 
-    showToast(`"${title}" has been successfully published to MangaVerse.`, "success");
+    showToast(`"${title}" has been successfully published to Managaa.`, "success");
 
     // Open the newly published manga details
     setTimeout(() => {
@@ -36774,7 +36809,7 @@ function triggerLiveFeedSync() {
       kanjiSeal: "深淵",
       author: "Kim Min-Seok",
       artist: "Studio ShadowGate",
-      synopsis: "Synced automatically by the MangaVerse GitHub Ingestion Bot."
+      synopsis: "Synced automatically by the Managaa GitHub Ingestion Bot."
     };
 
     MANGA_DATABASE.unshift(sampleDrop);
@@ -36812,7 +36847,7 @@ function runInteractiveBotScan() {
   modal.classList.add("open");
 
   const lines = [
-    "[Bot] Initializing MangaVerse Ingestion Engine v3.0...",
+    "[Bot] Initializing Managaa Ingestion Engine v3.0...",
     "[Bot] Establishing secure TLS connection to Tokyo Simulpub endpoints...",
     "[Bot] Polling public RSS feeds: MangaPlus, MangaDex, Webtoon Canvas...",
     "[Bot] HTTP 200 OK — Received 24 syndication payloads.",
