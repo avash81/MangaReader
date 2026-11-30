@@ -3874,7 +3874,7 @@ const MANGA_DATABASE = [
     "anilistId": 11061,
     "totalChapters": 700,
     "trailerUrl": "4TXF9hm3V7Q",
-    "mangadexId": "275c3ee8-bdeb-4070-a333-6add23a8415a",
+    "mangadexId": "a787b10a-02d0-46c0-8236-0d01d69ad4a3",
     "latestChapter": {
       "number": 700,
       "title": "Chapter 700",
@@ -19874,7 +19874,7 @@ const MANGA_DATABASE = [
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx101517-H3TdM3g5ZUe9.jpg",
     "coverPath": null,
-    "mangadexId": "c52b2ce3-7f95-469c-96b0-479524fb7a1a",
+    "mangadexId": "8b58f452-4d8a-4aad-a050-349e83fecccb",
     "anilistId": 101517,
     "trailerUrl": "R60IExw7v8A",
     "author": "Gege Akutami",
