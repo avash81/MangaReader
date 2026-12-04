@@ -36190,6 +36190,15 @@ function upvoteComment(btn) {
 // ==========================================================================
 // 10. DEDICATED MANGA SERIES PAGE & OFFICIAL CHAPTER DIRECTORY
 // ==========================================================================
+function setCanonicalAndHreflang(targetUrl) {
+  const canonical = document.querySelector('link[rel="canonical"]');
+  if (canonical) canonical.setAttribute("href", targetUrl);
+  const hrefEn = document.querySelector('link[rel="alternate"][hreflang="en"]');
+  if (hrefEn) hrefEn.setAttribute("href", targetUrl);
+  const hrefDef = document.querySelector('link[rel="alternate"][hreflang="x-default"]');
+  if (hrefDef) hrefDef.setAttribute("href", targetUrl);
+}
+
 function updateSeriesSEOMeta(manga) {
   if (!manga) return;
   let pageTitle = `Read ${manga.title} Manga Online | Managaa`;
@@ -36234,8 +36243,7 @@ function updateSeriesSEOMeta(manga) {
   const twImg = document.querySelector('meta[name="twitter:image"]');
   if (twImg && manga.coverUrl) twImg.setAttribute("content", manga.coverUrl);
 
-  const canonical = document.querySelector('link[rel="canonical"]');
-  if (canonical) canonical.setAttribute("href", seriesUrl);
+  setCanonicalAndHreflang(seriesUrl);
 
   let ldScript = document.getElementById("dynamic-series-jsonld");
   if (!ldScript) {
@@ -36321,8 +36329,7 @@ function updateReaderSEOMeta(manga, chapterNum) {
   const twDesc = document.querySelector('meta[name="twitter:description"]');
   if (twDesc) twDesc.setAttribute("content", desc);
 
-  const canonical = document.querySelector('link[rel="canonical"]');
-  if (canonical) canonical.setAttribute("href", readerUrl);
+  setCanonicalAndHreflang(readerUrl);
 }
 
 function restoreDefaultSEOMeta() {
@@ -36332,14 +36339,13 @@ function restoreDefaultSEOMeta() {
 
   const metaDesc = document.querySelector('meta[name="description"]');
   if (metaDesc) metaDesc.setAttribute("content", "Read manga online free at Managaa. Enjoy 1,000+ manga, manhwa & webtoons with Tokyo simulpubs, 40+ genre filters, and instant offline chapter reading.");
-  const canonical = document.querySelector('link[rel="canonical"]');
-  if (canonical) canonical.setAttribute("href", "https://www.managaa.website/");
+  setCanonicalAndHreflang("https://www.managaa.website/");
   const ogTitle = document.querySelector('meta[property="og:title"]');
   if (ogTitle) ogTitle.setAttribute("content", "Read Manga Online Free — Manhwa & Webtoons | Managaa");
   const ogDesc = document.querySelector('meta[property="og:description"]');
   if (ogDesc) ogDesc.setAttribute("content", "Read manga online free at Managaa. Enjoy 1,000+ manga, manhwa & webtoons with Tokyo simulpubs, 40+ genre filters, and instant offline chapter reading.");
   const ogImg = document.querySelector('meta[property="og:image"]');
-  if (ogImg) ogImg.setAttribute("content", "https://www.managaa.website/og-mangaverse.png");
+  if (ogImg) ogImg.setAttribute("content", "https://www.managaa.website/og-managaa.png");
   const ogUrl = document.querySelector('meta[property="og:url"]');
   if (ogUrl) ogUrl.setAttribute("content", "https://www.managaa.website/");
 
@@ -36950,7 +36956,7 @@ function renderSeriesChapterGrid() {
   grid.innerHTML = pagedList.map(ch => {
     const safeTitle = escapeHtml(ch.title || `Chapter ${ch.number}`);
     const pubDate = ch.publishAt
-      ? new Date(ch.publishAt).toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric" })
+      ? new Date(ch.publishAt).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" })
       : "Official Release";
     const volLabel = ch.volume ? `Vol. ${ch.volume} • ` : "";
     const isExternal = Boolean(ch.externalUrl);

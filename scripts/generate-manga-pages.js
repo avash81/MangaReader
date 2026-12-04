@@ -93,7 +93,7 @@ function buildPageHtml(manga) {
     if (lastSpace > 120) desc = desc.slice(0, lastSpace);
   }
 
-  const coverUrl = manga.coverUrl || 'https://www.managaa.website/og-mangaverse.png';
+  const coverUrl = manga.coverUrl || 'https://www.managaa.website/og-managaa.png';
   const author = manga.author || 'Unknown';
   const artist = manga.artist || author;
   const genres = Array.isArray(manga.genres) && manga.genres.length ? manga.genres : ['Manga'];
@@ -157,6 +157,8 @@ function buildPageHtml(manga) {
   html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(pageTitle)}</title>`);
   html = html.replace(/<meta name="description" content="[^"]*">/, `<meta name="description" content="${esc(desc)}">`);
   html = html.replace(/<link id="canonicalUrl" rel="canonical" href="[^"]*">/, `<link id="canonicalUrl" rel="canonical" href="${canonicalUrl}">`);
+  html = html.replace(/<link id="hreflangEn" rel="alternate" hreflang="en" href="[^"]*">/, `<link id="hreflangEn" rel="alternate" hreflang="en" href="${canonicalUrl}">`);
+  html = html.replace(/<link id="hreflangDefault" rel="alternate" hreflang="x-default" href="[^"]*">/, `<link id="hreflangDefault" rel="alternate" hreflang="x-default" href="${canonicalUrl}">`);
   html = html.replace(/<meta property="og:title" content="[^"]*">/, `<meta property="og:title" content="${esc(pageTitle)}">`);
   html = html.replace(/<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="${esc(desc)}">`);
   html = html.replace(/<meta property="og:url" content="[^"]*">/, `<meta property="og:url" content="${canonicalUrl}">`);

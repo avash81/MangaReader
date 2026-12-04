@@ -1,5 +1,7 @@
 {
   "id": "com.managaa.app",
+  "lang": "en",
+  "dir": "ltr",
   "name": "Managaa - The Infinite Manga Universe",
   "short_name": "Managaa",
   "description": "Next-generation manga reader combining real-time Tokyo simulpubs, seasonal quest events, and power-tag filtering with offline reading capabilities.",
