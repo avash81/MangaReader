@@ -3,7 +3,7 @@
  * Enables sub-100ms load times and offline reading for millions of concurrent users.
  */
 
-const CACHE_NAME = 'managaa-v2.6';
+const CACHE_NAME = 'managaa-v2.7';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -14,7 +14,6 @@ const CORE_ASSETS = [
   './search-worker.js',
   './manifest.json',
   './robots.txt',
-  './sitemap.xml',
   './.well-known/assetlinks.json',
   './.well-known/apple-app-site-association'
 ];
