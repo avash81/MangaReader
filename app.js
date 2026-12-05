@@ -36225,6 +36225,9 @@ function updateSeriesSEOMeta(manga) {
 
   if (typeof document === "undefined" || typeof document.querySelector !== "function") return;
 
+  const rawCover = manga.coverUrl || "";
+  const absCover = rawCover ? (/^https?:\/\//i.test(rawCover) ? rawCover : `https://www.managaa.website/${rawCover.replace(/^\/+/, "")}`) : "";
+
   const metaDesc = document.querySelector('meta[name="description"]');
   if (metaDesc) metaDesc.setAttribute("content", desc);
   const ogTitle = document.querySelector('meta[property="og:title"]');
@@ -36232,7 +36235,7 @@ function updateSeriesSEOMeta(manga) {
   const ogDesc = document.querySelector('meta[property="og:description"]');
   if (ogDesc) ogDesc.setAttribute("content", desc);
   const ogImg = document.querySelector('meta[property="og:image"]');
-  if (ogImg && manga.coverUrl) ogImg.setAttribute("content", manga.coverUrl);
+  if (ogImg && absCover) ogImg.setAttribute("content", absCover);
   const ogUrl = document.querySelector('meta[property="og:url"]');
   if (ogUrl) ogUrl.setAttribute("content", seriesUrl);
 
@@ -36241,9 +36244,16 @@ function updateSeriesSEOMeta(manga) {
   const twDesc = document.querySelector('meta[name="twitter:description"]');
   if (twDesc) twDesc.setAttribute("content", desc);
   const twImg = document.querySelector('meta[name="twitter:image"]');
-  if (twImg && manga.coverUrl) twImg.setAttribute("content", manga.coverUrl);
+  if (twImg && absCover) twImg.setAttribute("content", absCover);
 
   setCanonicalAndHreflang(seriesUrl);
+
+  // Remove any pre-existing Book JSON-LD script without #dynamic-series-jsonld so Google never sees duplicate AggregateRating
+  document.querySelectorAll('script[type="application/ld+json"]').forEach(el => {
+    if (el.id !== "dynamic-series-jsonld" && /"@type"\s*:\s*"Book"/.test(el.textContent || "")) {
+      el.parentNode && el.parentNode.removeChild(el);
+    }
+  });
 
   let ldScript = document.getElementById("dynamic-series-jsonld");
   if (!ldScript) {
@@ -36252,16 +36262,22 @@ function updateSeriesSEOMeta(manga) {
     ldScript.type = "application/ld+json";
     document.head.appendChild(ldScript);
   }
+  const resolvedCh = manga.totalChapters || (typeof manga.chapters === "number" ? manga.chapters : (Array.isArray(manga.chapters) ? manga.chapters.length : 0));
+  const seriesAuthor = manga.author || "Unknown";
+  const seriesArtist = manga.artist || seriesAuthor;
+  const seriesGenres = Array.isArray(manga.genres) && manga.genres.length ? manga.genres : ["Manga"];
+
   const graph = [
     {
       "@type": "Book",
       "@id": `${seriesUrl}#book`,
       "name": manga.title,
-      "image": manga.coverUrl || undefined,
+      "alternateName": manga.altTitle || undefined,
+      "image": absCover || undefined,
       "description": desc,
       "author": manga.author ? { "@type": "Person", "name": manga.author } : undefined,
-      "genre": Array.isArray(manga.genres) ? manga.genres.join(", ") : undefined,
-      "aggregateRating": manga.rating ? { "@type": "AggregateRating", "ratingValue": Number(manga.rating), "bestRating": 5, "ratingCount": 120 } : undefined,
+      "genre": seriesGenres.join(", "),
+      "aggregateRating": manga.rating ? { "@type": "AggregateRating", "ratingValue": Number(manga.rating), "bestRating": 5, "worstRating": 1, "ratingCount": 120 } : undefined,
       "inLanguage": "en",
       "url": seriesUrl
     },
@@ -36278,7 +36294,7 @@ function updateSeriesSEOMeta(manga) {
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Manga Directory",
+          "name": `${manga.type || "Manga"} Directory`,
           "item": "https://www.managaa.website/#directorySection"
         },
         {
@@ -36286,6 +36302,27 @@ function updateSeriesSEOMeta(manga) {
           "position": 3,
           "name": manga.title,
           "item": seriesUrl
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${seriesUrl}#faq`,
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": `How many chapters does ${manga.title} have?`,
+          "acceptedAnswer": { "@type": "Answer", "text": `${manga.title} currently lists ${resolvedCh > 0 ? resolvedCh + " chapters" : "all indexed chapters"} on Managaa.` }
+        },
+        {
+          "@type": "Question",
+          "name": `Who is the author of ${manga.title}?`,
+          "acceptedAnswer": { "@type": "Answer", "text": `${manga.title} is written by ${seriesAuthor}${seriesArtist !== seriesAuthor ? ` and illustrated by ${seriesArtist}` : ""}.` }
+        },
+        {
+          "@type": "Question",
+          "name": `What genre is ${manga.title}?`,
+          "acceptedAnswer": { "@type": "Answer", "text": `${manga.title} is a ${manga.demographic || ""} ${manga.type || "Manga"} featuring ${seriesGenres.join(", ")}.`.trim() }
         }
       ]
     }
@@ -36660,7 +36697,7 @@ function renderSeriesPage(manga) {
       <ul>
         <li><strong>Format &amp; Demographic:</strong> ${escapeHtml(manga.type)} • ${escapeHtml(manga.demographic)}</li>
         <li><strong>Status:</strong> ${isOngoing ? "Ongoing Simulpub Schedule" : "Completed Series Archive"}</li>
-        <li><strong>Reader Rating:</strong> ★ ${manga.rating} / 10 across ${manga.totalChapters} chapters</li>
+        <li><strong>Reader Rating:</strong> ★ ${manga.rating} / 5 across ${resolvedTotalCh} chapters</li>
         <li><strong>Genres &amp; Themes:</strong> ${manga.genres.map(g => escapeHtml(g)).join(", ")}</li>
       </ul>
 
@@ -36674,6 +36711,18 @@ function renderSeriesPage(manga) {
       <div class="series-cta-row" style="margin-top:12px;">
         <button type="button" class="btn-primary-glow" onclick="openReader('${manga.id}', 1)">Read ${safeTitle} Chapter 1</button>
         <button type="button" class="btn-shelf-trigger" onclick="openContactModal()">Report Missing Chapter</button>
+      </div>
+
+      <div class="series-faq-ssr" style="margin-top:16px;">
+        <h3>Frequently Asked Questions</h3>
+        <dl>
+          <dt><strong>How many chapters does ${safeTitle} have?</strong></dt>
+          <dd>${safeTitle} currently lists ${resolvedTotalCh > 0 ? `${resolvedTotalCh} chapters` : "all indexed chapters"} on Managaa.</dd>
+          <dt><strong>Who is the author of ${safeTitle}?</strong></dt>
+          <dd>${safeTitle} is written by ${safeAuthor}${manga.artist && manga.artist !== manga.author ? ` and illustrated by ${safeArtist}` : ""}.</dd>
+          <dt><strong>What genre is ${safeTitle}?</strong></dt>
+          <dd>${safeTitle} is a ${escapeHtml(manga.demographic || "")} ${escapeHtml(manga.type || "Manga")} featuring ${manga.genres.map(g => escapeHtml(g)).join(", ")}.</dd>
+        </dl>
       </div>
     </article>
 

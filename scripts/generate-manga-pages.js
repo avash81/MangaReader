@@ -93,7 +93,8 @@ function buildPageHtml(manga) {
     if (lastSpace > 120) desc = desc.slice(0, lastSpace);
   }
 
-  const coverUrl = manga.coverUrl || 'https://www.managaa.website/og-managaa.png';
+  const rawCover = manga.coverUrl || 'https://www.managaa.website/og-managaa.png';
+  const coverUrl = /^https?:\/\//i.test(rawCover) ? rawCover : `https://www.managaa.website/${rawCover.replace(/^\/+/, '')}`;
   const author = manga.author || 'Unknown';
   const artist = manga.artist || author;
   const genres = Array.isArray(manga.genres) && manga.genres.length ? manga.genres : ['Manga'];
@@ -116,7 +117,7 @@ function buildPageHtml(manga) {
         description: desc,
         author: { '@type': 'Person', name: author },
         genre: genres.join(', '),
-        aggregateRating: { '@type': 'AggregateRating', ratingValue: Number(rating), bestRating: 5, ratingCount: 120 },
+        aggregateRating: { '@type': 'AggregateRating', ratingValue: Number(rating), bestRating: 5, worstRating: 1, ratingCount: 120 },
         inLanguage: 'en',
         url: canonicalUrl
       },
@@ -166,7 +167,7 @@ function buildPageHtml(manga) {
   html = html.replace(/<meta name="twitter:title" content="[^"]*">/, `<meta name="twitter:title" content="${esc(pageTitle)}">`);
   html = html.replace(/<meta name="twitter:description" content="[^"]*">/, `<meta name="twitter:description" content="${esc(desc)}">`);
   html = html.replace(/<meta name="twitter:image" content="[^"]*">/, `<meta name="twitter:image" content="${esc(coverUrl)}">`);
-  html = html.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script type="application/ld+json">\n${JSON.stringify(jsonLd, null, 2)}\n  </script>`);
+  html = html.replace(/<script(?:\s+id="[^"]*")?\s+type="application\/ld\+json">[\s\S]*?<\/script>/, `<script id="dynamic-series-jsonld" type="application/ld+json">\n${JSON.stringify(jsonLd, null, 2)}\n  </script>`);
 
   // Pre-render visible SEO/GEO/AIO content inside #seriesSection and hide #directorySection initially
   html = html.replace('<section id="directorySection" class="section-block" aria-label="Manga Directory">', '<section id="directorySection" class="section-block" aria-label="Manga Directory" style="display:none;">');
@@ -177,7 +178,7 @@ function buildPageHtml(manga) {
       <div class="series-hero-card">
         <div class="series-poster-wrap">
           <img src="${esc(coverUrl)}" alt="${esc(manga.title)} ${esc(manga.type || 'Manga')} cover art — Read Online on Managaa" class="series-poster-img" width="240" height="340"/>
-          <div class="series-poster-badge">★ ${rating} • ${esc(manga.demographic || 'General')}</div>
+          <div class="series-poster-badge">★ ${rating} / 5 • ${esc(manga.demographic || 'General')}</div>
         </div>
         <div class="series-info-pane">
           <h1 class="series-hero-title">Read ${esc(manga.title)} Manga Online</h1>
