@@ -34078,21 +34078,19 @@ function updateBreadcrumb(crumbs) {
   }));
 
   nav.innerHTML = `
-    <ol class="breadcrumb-trail" aria-label="Breadcrumb navigation" itemscope itemtype="https://schema.org/BreadcrumbList">
+    <ol class="breadcrumb-trail" aria-label="Breadcrumb navigation">
       ${crumbs.map((c, i) => {
         const isLast = i === crumbs.length - 1;
         const sep = i > 0 ? `<li class="crumb-sep-li" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></li>` : "";
         if (isLast) {
-          return `${sep}<li class="crumb-item crumb-item-current" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-            <span itemprop="name" aria-current="page">${escapeHtml(c.label)}</span>
-            <meta itemprop="position" content="${i + 1}"/>
+          return `${sep}<li class="crumb-item crumb-item-current">
+            <span aria-current="page">${escapeHtml(c.label)}</span>
           </li>`;
         }
-        return `${sep}<li class="crumb-item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-          <button class="crumb-btn" onclick="${c.action || ''}" itemprop="item">
-            <span itemprop="name">${escapeHtml(c.label)}</span>
+        return `${sep}<li class="crumb-item">
+          <button class="crumb-btn" onclick="${c.action || ''}">
+            <span>${escapeHtml(c.label)}</span>
           </button>
-          <meta itemprop="position" content="${i + 1}"/>
         </li>`;
       }).join("")}
     </ol>
@@ -34790,6 +34788,7 @@ function renderCatalog() {
     const views = m.latestChapter ? m.latestChapter.views : "1.2M";
     const isFav = AppState.userFavorites && AppState.userFavorites.has(m.id);
     const loadAttr = idx < 6 ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"';
+    const encSlug = encodeURIComponent(m.slug || m.id);
     return `
       <article class="manga-card" onclick="openMangaDetails('${m.id}')" onmouseenter="onMangaCardHoverEnter(event, '${m.id}')" onmouseleave="onMangaCardHoverLeave(event)">
         <div class="manga-cover-wrap">
@@ -34802,7 +34801,7 @@ function renderCatalog() {
         </div>
         <div class="manga-details">
           <div>
-            <h3 class="manga-card-title">${m.title}</h3>
+            <h3 class="manga-card-title"><a href="/manga/${encSlug}" class="manga-card-link" onclick="event.preventDefault(); event.stopPropagation(); openMangaDetails('${m.id}')" style="color:inherit;text-decoration:none;">${m.title}</a></h3>
             <div class="manga-genres-preview">${m.genres.slice(0, 3).join(" • ")}</div>
           </div>
           <div class="manga-card-footer">

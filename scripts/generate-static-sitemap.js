@@ -60,12 +60,12 @@ xml.push('    <changefreq>daily</changefreq>');
 xml.push('    <priority>1.0</priority>');
 xml.push('  </url>');
 
-for (const staticPath of ['/about', '/contact', '/privacy', '/terms', '/dmca']) {
+for (const staticPath of ['/directory', '/about', '/contact', '/privacy', '/terms', '/dmca']) {
   xml.push('  <url>');
   xml.push(`    <loc>${baseUrl}${staticPath}</loc>`);
   xml.push(`    <lastmod>${today}</lastmod>`);
-  xml.push('    <changefreq>monthly</changefreq>');
-  xml.push('    <priority>0.5</priority>');
+  xml.push(`    <changefreq>${staticPath === '/directory' ? 'daily' : 'monthly'}</changefreq>`);
+  xml.push(`    <priority>${staticPath === '/directory' ? '0.9' : '0.5'}</priority>`);
   xml.push('  </url>');
 }
 

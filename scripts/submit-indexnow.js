@@ -16,6 +16,7 @@ const KEY_LOCATION = `${BASE_URL}/${KEY}.txt`;
 // Static pages
 const STATIC_URLS = [
   `${BASE_URL}/`,
+  `${BASE_URL}/directory`,
   `${BASE_URL}/about`,
   `${BASE_URL}/contact`,
   `${BASE_URL}/privacy`,
