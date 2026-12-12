@@ -14,6 +14,7 @@
     "audit": "node audit-runner.js",
     "ingest": "node scripts/category-ingestor.js",
     "sync-real": "node scripts/sync-real-manga.js",
+    "import-open": "node scripts/import-public-domain.js",
     "indexnow": "node scripts/submit-indexnow.js"
   },
   "keywords": [

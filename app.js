@@ -8,6 +8,152 @@
 // ==========================================================================
 const MANGA_DATABASE = [
   {
+    "id": "oa-little-nemo-slumberland",
+    "slug": "little-nemo-in-slumberland-1905",
+    "title": "Little Nemo in Slumberland (1905–1914)",
+    "altTitle": "Little Nemo in Slumberland",
+    "type": "Manga",
+    "demographic": "Shōnen",
+    "genres": [
+      "Fantasy",
+      "Adventure",
+      "Comedy"
+    ],
+    "rating": 4.86,
+    "totalChapters": 22,
+    "releaseDay": "Archive",
+    "latestChapter": {
+      "number": 22,
+      "title": "Part 22: Pages 421–421",
+      "views": "Public Domain",
+      "dropTime": "1905–1914 Public Domain"
+    },
+    "isSimulpub": false,
+    "isFeatured": false,
+    "coverUrl": "https://archive.org/services/img/LittleNemo1905-1914ByWinsorMccay",
+    "coverPath": null,
+    "author": "Winsor McCay",
+    "artist": "Winsor McCay",
+    "synopsis": "Winsor McCay’s surreal full-color Sunday comic masterpiece following young Nemo’s nightly voyages into the dream kingdom of Slumberland—always ending abruptly when he falls out of bed.",
+    "openAccess": {
+      "license": "Public Domain (Pre-1929)",
+      "attribution": "Winsor McCay (1905–1914) — Pre-1929 Public Domain edition via Internet Archive",
+      "sourceName": "Internet Archive Open Collection",
+      "sourceUrl": "https://archive.org/details/LittleNemo1905-1914ByWinsorMccay"
+    },
+    "syncedAt": "2026-12-12T14:44:20.430Z"
+  },
+  {
+    "id": "oa-hokusai-albums",
+    "slug": "hokusai-gashiki-and-ekagami-albums",
+    "title": "Hokusai Gashiki & Ekagami Woodblock Albums",
+    "altTitle": "北斎画式・絵鏡",
+    "type": "Manga",
+    "demographic": "Seinen",
+    "genres": [
+      "Historical",
+      "Drama",
+      "Supernatural"
+    ],
+    "rating": 4.78,
+    "totalChapters": 3,
+    "releaseDay": "Archive",
+    "latestChapter": {
+      "number": 3,
+      "title": "Album 3: Hokusai Shashin Gafu (1814)",
+      "views": "Public Domain",
+      "dropTime": "Edo Period (1814–1858)"
+    },
+    "isSimulpub": false,
+    "isFeatured": false,
+    "coverUrl": "https://archive.org/services/img/hokusaigashiki00kats",
+    "coverPath": null,
+    "author": "Katsushika Hokusai",
+    "artist": "Katsushika Hokusai",
+    "synopsis": "Three rare Edo-era illustrated brush albums by Katsushika Hokusai—Hokusai Gashiki (1819), Hokusai Ekagami (1858), and Hokusai Shashin Gafu (1814)—preserved in institutional rare-book archives.",
+    "openAccess": {
+      "license": "Public Domain (Pre-1929)",
+      "attribution": "Katsushika Hokusai (1760–1849) — Public Domain woodblock albums via Internet Archive institutional libraries",
+      "sourceName": "Internet Archive Open Collection",
+      "sourceUrl": "https://archive.org/details/hokusaigashiki00kats"
+    },
+    "syncedAt": "2026-12-12T14:44:19.855Z"
+  },
+  {
+    "id": "oa-hokusai-manga",
+    "slug": "hokusai-manga-sketchbooks",
+    "title": "Hokusai Manga (The Sketchbooks of Hokusai)",
+    "altTitle": "北斎漫画",
+    "type": "Manga",
+    "demographic": "Seinen",
+    "genres": [
+      "Historical",
+      "Slice of Life",
+      "Action",
+      "Comedy"
+    ],
+    "rating": 4.92,
+    "totalChapters": 7,
+    "releaseDay": "Archive",
+    "latestChapter": {
+      "number": 7,
+      "title": "Volume 13: Flora, Fauna & Warriors",
+      "views": "Public Domain",
+      "dropTime": "Edo Period (1814–1878)"
+    },
+    "isSimulpub": false,
+    "isFeatured": true,
+    "coverUrl": "https://archive.org/services/img/hokusaimangathes01kats",
+    "coverPath": null,
+    "author": "Katsushika Hokusai",
+    "artist": "Katsushika Hokusai",
+    "synopsis": "Master ukiyo-e artist Katsushika Hokusai’s landmark sequential illustration volumes depicting everyday Edo life, martial poses, folklore, nature, and expressive caricatures — widely celebrated as a foundational ancestor of modern manga.",
+    "openAccess": {
+      "license": "Public Domain (Pre-1929)",
+      "attribution": "Katsushika Hokusai (1760–1849) — Public Domain scans via Internet Archive & Brigham Young University / Smithsonian collections",
+      "sourceName": "Internet Archive Open Collection",
+      "sourceUrl": "https://archive.org/details/hokusaimangathes01kats"
+    },
+    "syncedAt": "2026-12-12T14:44:18.987Z"
+  },
+  {
+    "id": "oa-pepper-and-carrot",
+    "slug": "pepper-and-carrot",
+    "title": "Pepper&Carrot",
+    "altTitle": "ペッパー＆キャロット",
+    "type": "Manhwa",
+    "demographic": "Shōnen",
+    "genres": [
+      "Fantasy",
+      "Comedy",
+      "Magic",
+      "Slice of Life"
+    ],
+    "rating": 4.9,
+    "totalChapters": 39,
+    "releaseDay": "Archive",
+    "latestChapter": {
+      "number": 39,
+      "title": "Episode 39: The Tavern",
+      "views": "Free Open Edition",
+      "dropTime": "CC BY 4.0"
+    },
+    "isSimulpub": false,
+    "isFeatured": true,
+    "coverUrl": "https://www.peppercarrot.com/0_sources/ep01_Potion-of-Flight/low-res/en_Pepper-and-Carrot_by-David-Revoy_E01P00.jpg",
+    "coverPath": null,
+    "author": "David Revoy",
+    "artist": "David Revoy",
+    "synopsis": "A charming free open-source webcomic following young witch Pepper and her cat Carrot through whimsical adventures in the magical world of Hereva. Published freely under Creative Commons Attribution 4.0 (CC BY 4.0).",
+    "openAccess": {
+      "license": "CC BY 4.0",
+      "attribution": "Created by David Revoy (www.peppercarrot.com) — CC BY 4.0",
+      "sourceName": "Pepper&Carrot Official",
+      "sourceUrl": "https://www.peppercarrot.com/"
+    },
+    "syncedAt": "2026-12-12T14:44:06.219Z"
+  },
+  {
     "id": "mv-al-30002",
     "anilistId": 30002,
     "mangadexId": "801513ba-a712-498c-8f57-cae55b38cc92",
@@ -35184,6 +35330,20 @@ function scrollReaderToTop() {
   if (vp) vp.scrollTo({ top: 0, behavior: "smooth" });
 }
 
+let _openAccessManifestCache = null;
+async function loadOpenAccessManifest(mangaId) {
+  try {
+    if (!_openAccessManifestCache) {
+      const res = await fetch('/data/open-access-chapters.json');
+      if (!res.ok) return null;
+      _openAccessManifestCache = await res.json();
+    }
+    return (_openAccessManifestCache && _openAccessManifestCache[mangaId]) || null;
+  } catch (e) {
+    return null;
+  }
+}
+
 async function openReader(mangaId, chapterNum = 1, mangadexChapterId = null) {
   const manga = MANGA_DATABASE.find(m => m.id === mangaId);
   if (!manga) return;
@@ -35222,11 +35382,22 @@ async function openReader(mangaId, chapterNum = 1, mangadexChapterId = null) {
 
   updateReaderSEOMeta(manga, chapterNum);
 
-  // Resolve distinct chapter pages or local Creator Studio PDF specifically for chapterNum
+  // Resolve distinct chapter pages, Open-Access IIIF/CC-BY manifests, or Creator Studio PDFs
   let activeChapterPdf = null;
   let activeChapterPages = null;
+  let openAccessManifest = null;
 
-  if (manga.chapters && Array.isArray(manga.chapters)) {
+  if (manga.openAccess) {
+    openAccessManifest = await loadOpenAccessManifest(manga.id);
+    if (openAccessManifest && Array.isArray(openAccessManifest.chapters)) {
+      const oaCh = openAccessManifest.chapters.find(c => String(c.number) === String(chapterNum)) || openAccessManifest.chapters[0];
+      if (oaCh && Array.isArray(oaCh.pages) && oaCh.pages.length > 0) {
+        activeChapterPages = oaCh.pages;
+      }
+    }
+  }
+
+  if (!activeChapterPages && manga.chapters && Array.isArray(manga.chapters)) {
     const activeChObj = manga.chapters.find(c => String(c.number) === String(chapterNum));
     if (activeChObj) {
       if (activeChObj.pages && Array.isArray(activeChObj.pages) && activeChObj.pages.length > 0) {
@@ -35270,7 +35441,11 @@ async function openReader(mangaId, chapterNum = 1, mangadexChapterId = null) {
   const select = document.getElementById("readerChapterSelect");
   const totalChCount = Math.max(1, Number(manga.totalChapters) || 1);
   if (select) {
-    if (Array.isArray(manga.chapters) && manga.chapters.length > 0) {
+    if (openAccessManifest && Array.isArray(openAccessManifest.chapters) && openAccessManifest.chapters.length > 0) {
+      select.innerHTML = openAccessManifest.chapters
+        .map(c => `<option value="${c.number}" ${String(c.number) === String(chapterNum) ? "selected" : ""}>${escapeHtml(c.title || `Chapter ${c.number}`)}</option>`)
+        .join("");
+    } else if (Array.isArray(manga.chapters) && manga.chapters.length > 0) {
       select.innerHTML = manga.chapters
         .map(c => `<option value="${c.number}" ${String(c.number) === String(chapterNum) ? "selected" : ""}>Chapter ${c.number}</option>`)
         .join("");
@@ -35369,7 +35544,7 @@ async function downloadCurrentChapterOffline() {
   try {
     const pages = [];
     for (let i = 1; i <= totalPages; i++) {
-      pages.push(generateMangaPageSVG(manga, chapterNumber, i, totalPages));
+      pages.push(getReaderPageSrc(manga, chapterNumber, i, totalPages));
     }
     await MangaDB.saveOfflineChapter(chapterKey, manga.id, chapterNumber, pages);
     showToast(`Chapter ${chapterNumber} saved for offline reading.`, "success");
@@ -35462,6 +35637,15 @@ async function renderPdfChapterCanvas(viewport, pdfUrl, manga) {
 }
 
 function resolveOfficialPublisher(manga) {
+  const anilistUrl = manga.anilistId ? `https://anilist.co/manga/${encodeURIComponent(manga.anilistId)}` : null;
+  if (manga.openAccess) {
+    return {
+      publisherName: `${manga.openAccess.sourceName || 'Open Archive'} (${manga.openAccess.license || 'Open License'})`,
+      publisherUrl: manga.openAccess.sourceUrl || 'https://www.managaa.website/directory',
+      anilistUrl
+    };
+  }
+
   const KODANSHA_IDS = new Set(["mv-al-87395","mv-al-118371","mv-al-98263","mv-al-86569","mv-al-107237","attack-on-titan","mv-al-86099","mv-al-94490","mv-al-53390","mv-al-86355","mv-al-169272","mv-al-33575","mv-al-86399","mv-al-101311","mv-al-30401","mv-al-106130","mv-al-54692","mv-al-122063","mv-al-86279","mv-al-105332","mv-al-99757","mv-al-135083","mv-al-47904","mv-al-97830","mv-al-43897","mv-al-41243","mv-al-85199","mv-al-99346","mv-al-125116","fairy-tail","heroic-legend-of-arslan","tokyo-revengers"]);
   const MANGAUP_IDS = new Set(["mv-al-54875","mv-al-98741","mv-al-42854","mv-al-59211","mv-al-108946","mv-al-106176","mv-al-138928","mv-al-114531","mv-al-105865","mv-al-106531","mv-al-40010"]);
   const COMIKEY_IDS = new Set(["mv-al-126399","mv-al-86265","mv-al-105641","mv-al-85898","mv-al-45805","mv-al-85533","mv-al-159142","mv-al-99758"]);
@@ -35506,7 +35690,6 @@ function resolveOfficialPublisher(manga) {
     publisherUrl = `https://www.webtoons.com/en/search?keyword=${encodeURIComponent(manga.title)}`;
   }
 
-  const anilistUrl = manga.anilistId ? `https://anilist.co/manga/${encodeURIComponent(manga.anilistId)}` : null;
   return { publisherName, publisherUrl, anilistUrl };
 }
 
@@ -35599,8 +35782,15 @@ function renderReaderViewport() {
     </div>
   ` : "";
 
+  const openAccessAttributionHtml = (hasLivePages && manga.openAccess) ? `
+    <div class="reader-open-attribution" style="max-width:860px;margin:0 auto 14px;padding:10px 14px;border-radius:10px;background:rgba(16,185,129,0.12);border:1px solid rgba(16,185,129,0.3);font-size:0.84rem;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;">
+      <span><strong>${escapeHtml(manga.openAccess.license)}</strong> • ${escapeHtml(manga.openAccess.attribution)}</span>
+      <a href="${escapeHtml(manga.openAccess.sourceUrl)}" target="_blank" rel="noopener noreferrer" style="color:inherit;font-weight:700;text-decoration:underline;">Source ↗</a>
+    </div>
+  ` : "";
+
   const livePagesHtml = hasLivePages
-    ? Array.from({ length: totalPages }, (_, i) => {
+    ? openAccessAttributionHtml + Array.from({ length: totalPages }, (_, i) => {
         const pageNum = i + 1;
         const pageSrc = getReaderPageSrc(manga, chapterNumber, pageNum, totalPages);
         return `
@@ -36770,8 +36960,27 @@ async function _fetchAndRenderSeriesChapters(manga) {
   const normalizedChapters = [];
   const { publisherName } = resolveOfficialPublisher(manga);
 
-  // Build chapter entries from local Creator Studio chapters or verified catalog chapter totals
-  if (Array.isArray(manga.chapters) && manga.chapters.length > 0) {
+  // Build chapter entries from open-access manifests, Creator Studio chapters, or catalog totals
+  if (manga.openAccess) {
+    const oaManifest = await loadOpenAccessManifest(manga.id);
+    if (oaManifest && Array.isArray(oaManifest.chapters) && oaManifest.chapters.length > 0) {
+      oaManifest.chapters.forEach((c, idx) => {
+        const chNum = c.number || (idx + 1);
+        normalizedChapters.push({
+          id: `oa-ch-${chNum}`,
+          number: String(chNum),
+          volume: String(Math.ceil((parseFloat(chNum) || 1) / 10) || 1),
+          title: c.title || `Chapter ${chNum}`,
+          publishAt: manga.syncedAt || null,
+          pages: Array.isArray(c.pages) ? c.pages.length : 1,
+          externalUrl: null,
+          isOfficial: true
+        });
+      });
+    }
+  }
+
+  if (normalizedChapters.length === 0 && Array.isArray(manga.chapters) && manga.chapters.length > 0) {
     manga.chapters.forEach((c, idx) => {
       const chNum = c.number || (idx + 1);
       normalizedChapters.push({
@@ -36785,7 +36994,7 @@ async function _fetchAndRenderSeriesChapters(manga) {
         isOfficial: true
       });
     });
-  } else {
+  } else if (normalizedChapters.length === 0) {
     const total = Math.max(1, Number(manga.totalChapters) || 1);
     for (let i = 1; i <= total; i++) {
       const volNum = Math.ceil(i / 15);
@@ -36808,7 +37017,9 @@ async function _fetchAndRenderSeriesChapters(manga) {
 
   // Update schedule status note
   if (scheduleNote) {
-    if (manga.releaseDay && manga.releaseDay !== "Archive") {
+    if (manga.openAccess) {
+      scheduleNote.textContent = `${manga.openAccess.license}: All ${normalizedChapters.length} open-license chapters are readable directly inside Managaa. ${manga.openAccess.attribution}`;
+    } else if (manga.releaseDay && manga.releaseDay !== "Archive") {
       const lastCh = normalizedChapters[normalizedChapters.length - 1];
       const pubDate = lastCh && lastCh.publishAt ? new Date(lastCh.publishAt) : null;
       if (pubDate) {

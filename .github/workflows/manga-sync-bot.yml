@@ -26,6 +26,9 @@ jobs:
       - name: Sync catalog metadata from AniList GraphQL API
         run: node manga-bot.js
 
+      - name: Sync verified Public Domain & CC-BY open-access editions
+        run: node scripts/import-public-domain.js
+
       - name: Regenerate static series pages, HTML directory, and sitemaps
         run: |
           node scripts/generate-manga-pages.js --all
@@ -39,7 +42,7 @@ jobs:
         run: |
           git config --global user.name "managaa-sync[bot]"
           git config --global user.email "managaa-sync[bot]@users.noreply.github.com"
-          git add app.js sync-log.json directory.html sitemap.xml sitemap-index.xml sitemaps/ manga/
+          git add app.js sync-log.json data/ directory.html sitemap.xml sitemap-index.xml sitemaps/ manga/
           if ! git diff --staged --quiet; then
             git commit -m "chore(sync): update AniList catalog metadata and rebuild sitemaps [skip ci]"
             git push
