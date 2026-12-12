@@ -1,0 +1,35 @@
+name: 🧪 Continuous Integration & Verification Gate
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    name: IEEE 1012 V&V Master Test Pyramid (78 Tests)
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 📥 Check out repository
+        uses: actions/checkout@v4
+
+      - name: 🟢 Setup Node.js 20 Environment
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+
+      - name: 🔍 Static Code Syntax Analysis
+        run: |
+          node --check app.js
+          node --check db.js
+          node --check search-worker.js
+          node --check sw.js
+
+      - name: 🧪 Execute Master Verification Suite (78 Tests)
+        run: node test-all.js
+
+      - name: 📊 Audit Codebase Footprint, Semantic HTML & Accessibility
+        run: node audit-runner.js

@@ -1,0 +1,55 @@
+name: Automated AniList Catalog Sync & Static Rebuild
+
+on:
+  schedule:
+    # Runs daily at 04:15 UTC to refresh AniList metadata, regenerate pages & sitemaps
+    - cron: '15 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Sync catalog metadata from AniList GraphQL API
+        run: node manga-bot.js
+
+      - name: Regenerate static series pages, HTML directory, and sitemaps
+        run: |
+          node scripts/generate-manga-pages.js --all
+          node scripts/generate-html-directory.js
+          node scripts/generate-static-sitemap.js
+
+      - name: Run IEEE 1012 Master Verification Gate
+        run: node test-all.js
+
+      - name: Commit and push updated catalog assets
+        run: |
+          git config --global user.name "managaa-sync[bot]"
+          git config --global user.email "managaa-sync[bot]@users.noreply.github.com"
+          git add app.js sync-log.json directory.html sitemap.xml sitemap-index.xml sitemaps/ manga/
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(sync): update AniList catalog metadata and rebuild sitemaps [skip ci]"
+            git push
+          else
+            echo "No catalog changes to commit."
+          fi
+
+      - name: Trigger Vercel Deploy Hook (optional secret)
+        if: ${{ secrets.VERCEL_DEPLOY_HOOK_URL != '' }}
+        run: curl -fsS -X POST "${{ secrets.VERCEL_DEPLOY_HOOK_URL }}"
+
+      - name: Ping IndexNow for changed URLs
+        run: node scripts/submit-indexnow.js --changed-from=sync-log.json

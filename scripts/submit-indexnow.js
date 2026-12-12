@@ -1,19 +1,19 @@
 #!/usr/bin/env node
 /**
- * submit-indexnow.js — Ping Bing + Yandex IndexNow with all Managaa URLs
- * Usage: node scripts/submit-indexnow.js
- * 
- * IndexNow lets search engines (Bing, Yandex, Seznam, Naver) instantly
- * discover new/updated pages. One ping covers all participating engines.
+ * submit-indexnow.js — Ping Bing + Yandex IndexNow with Managaa URLs
+ * Usage:
+ *   node scripts/submit-indexnow.js                            (all URLs)
+ *   node scripts/submit-indexnow.js --changed-from=sync-log.json (changed URLs only)
  */
 
 const https = require('https');
+const fs = require('fs');
+const path = require('path');
 
 const BASE_URL = 'https://www.managaa.website';
 const KEY = 'a3eb2e9182608f942ad7c40e4624c75a';
 const KEY_LOCATION = `${BASE_URL}/${KEY}.txt`;
 
-// Static pages
 const STATIC_URLS = [
   `${BASE_URL}/`,
   `${BASE_URL}/directory`,
@@ -24,24 +24,38 @@ const STATIC_URLS = [
   `${BASE_URL}/dmca`,
 ];
 
-// All 1061 manga slugs — dynamically read from the manga/ directory
-const path = require('path');
-const fs = require('fs');
-const mangaDir = path.join(__dirname, '..', 'manga');
+const changedArg = process.argv.find((a) => a.startsWith('--changed-from='));
+let urlList = [];
 
-const mangaUrls = fs.readdirSync(mangaDir)
-  .filter(f => f.endsWith('.html'))
-  .map(f => `${BASE_URL}/manga/${f.replace('.html', '')}`);
+if (changedArg) {
+  const logFile = path.resolve(__dirname, '..', changedArg.split('=')[1]);
+  if (fs.existsSync(logFile)) {
+    const log = JSON.parse(fs.readFileSync(logFile, 'utf8'));
+    const slugs = Array.isArray(log.changedSlugs) ? log.changedSlugs : [];
+    if (slugs.length === 0) {
+      console.log('No changed slugs reported in sync-log.json; skipping IndexNow ping.');
+      process.exit(0);
+    }
+    urlList = [`${BASE_URL}/`, `${BASE_URL}/directory`, ...slugs.map((s) => `${BASE_URL}/manga/${encodeURIComponent(s)}`)];
+  } else {
+    console.log(`Log file not found (${logFile}); skipping changed-only IndexNow ping.`);
+    process.exit(0);
+  }
+} else {
+  const mangaDir = path.join(__dirname, '..', 'manga');
+  const mangaUrls = fs.readdirSync(mangaDir)
+    .filter((f) => f.endsWith('.html'))
+    .map((f) => `${BASE_URL}/manga/${f.replace('.html', '')}`);
+  urlList = [...STATIC_URLS, ...mangaUrls];
+}
 
-const ALL_URLS = [...STATIC_URLS, ...mangaUrls];
-
-console.log(`Submitting ${ALL_URLS.length} URLs to IndexNow…`);
+console.log(`Submitting ${urlList.length} URLs to IndexNow…`);
 
 const payload = JSON.stringify({
   host: 'www.managaa.website',
   key: KEY,
   keyLocation: KEY_LOCATION,
-  urlList: ALL_URLS,
+  urlList,
 });
 
 const options = {
@@ -63,8 +77,6 @@ const req = https.request(options, (res) => {
   res.on('end', () => {
     if (res.statusCode === 200 || res.statusCode === 202) {
       console.log('\n✅ IndexNow submission accepted — Bing/Yandex will crawl shortly.');
-    } else if (res.statusCode === 202) {
-      console.log('\n✅ Accepted (202).');
     } else {
       console.error(`\n❌ Unexpected status ${res.statusCode}. Check key location: ${KEY_LOCATION}`);
     }
@@ -72,7 +84,7 @@ const req = https.request(options, (res) => {
 });
 
 req.on('error', (e) => {
-  console.error('Request error:', e.message);
+  console.warn('IndexNow request skipped or unreachable:', e.message);
 });
 
 req.write(payload);

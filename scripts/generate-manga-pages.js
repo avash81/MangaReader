@@ -40,7 +40,7 @@ const domMock = {
 domMock.globalThis = domMock;
 domMock.window = domMock;
 const sandbox = vm.createContext(domMock);
-new vm.Script(appJsCode + '\n;globalThis.MANGA_DATABASE = MANGA_DATABASE;').runInContext(sandbox);
+new vm.Script(appJsCode + '\n;globalThis.MANGA_DATABASE = MANGA_DATABASE; globalThis.resolveOfficialPublisher = resolveOfficialPublisher;').runInContext(sandbox);
 const db = sandbox.MANGA_DATABASE || [];
 
 function esc(s) {
@@ -81,17 +81,21 @@ function buildPageHtml(manga) {
   const encSlug = encodeURIComponent(slug);
   const canonicalUrl = `https://www.managaa.website/manga/${encSlug}`;
 
-  let pageTitle = `Read ${manga.title} Manga Online | Managaa`;
-  if (pageTitle.length > 60) pageTitle = `${manga.title} — Read Manga | Managaa`;
+  let pageTitle = `${manga.title} (${manga.type || 'Manga'}) — Official Guide & Chapters | Managaa`;
+  if (pageTitle.length > 60) pageTitle = `${manga.title} — Guide & Chapters | Managaa`;
   if (pageTitle.length > 60) pageTitle = `${manga.title.slice(0, 46).trim()} | Managaa`;
 
-  const rawSyn = (manga.synopsis || manga.description || `Read ${manga.title} online free on Managaa.`).replace(/\s+/g, ' ').trim();
-  const baseDesc = `Read ${manga.title} online free on Managaa. ${rawSyn}`;
+  const rawSyn = (manga.synopsis || manga.description || `Explore ${manga.title} series guide, genres, and official publisher releases on Managaa.`).replace(/\s+/g, ' ').trim();
+  const baseDesc = `${manga.title} (${manga.type || 'Manga'}) guide, chapter index & official publisher links on Managaa. ${rawSyn}`;
   let desc = baseDesc.slice(0, 155);
   if (baseDesc.length > 155) {
     const lastSpace = desc.lastIndexOf(' ');
     if (lastSpace > 120) desc = desc.slice(0, lastSpace);
   }
+
+  const pub = typeof sandbox.resolveOfficialPublisher === 'function'
+    ? sandbox.resolveOfficialPublisher(manga)
+    : { publisherName: 'Official Publisher', publisherUrl: 'https://www.managaa.website/directory', anilistUrl: null };
 
   const rawCover = manga.coverUrl || 'https://www.managaa.website/og-managaa.png';
   const coverUrl = /^https?:\/\//i.test(rawCover) ? rawCover : `https://www.managaa.website/${rawCover.replace(/^\/+/, '')}`;
@@ -177,14 +181,19 @@ function buildPageHtml(manga) {
   const ssrSeriesHtml = `    <section id="seriesSection" class="section-block" style="display:block;" aria-label="${esc(manga.title)} Details">
       <div class="series-hero-card">
         <div class="series-poster-wrap">
-          <img src="${esc(coverUrl)}" alt="${esc(manga.title)} ${esc(manga.type || 'Manga')} cover art — Read Online on Managaa" class="series-poster-img" width="240" height="340"/>
+          <img src="${esc(coverUrl)}" alt="${esc(manga.title)} ${esc(manga.type || 'Manga')} cover art" class="series-poster-img" width="240" height="340"/>
           <div class="series-poster-badge">★ ${rating} / 5 • ${esc(manga.demographic || 'General')}</div>
         </div>
         <div class="series-info-pane">
-          <h1 class="series-hero-title">Read ${esc(manga.title)} Manga Online</h1>
+          <h1 class="series-hero-title">${esc(manga.title)} — ${esc(manga.type || 'Manga')} Guide &amp; Official Releases</h1>
           <p class="series-alt-title-line"><strong>Alt Title:</strong> ${esc(manga.altTitle || manga.title)} • <strong>Author:</strong> ${esc(author)} • <strong>Artist:</strong> ${esc(artist)} • <strong>Chapters:</strong> ${totalCh}</p>
           <p class="series-synopsis-text">${esc(rawSyn)}</p>
           <div class="series-genres-row">${genres.map(g => `<span class="genre-pill">${esc(g)}</span>`).join('')}</div>
+          <div class="series-editorial-box" style="margin-top:14px;">
+            <h2>Where to Read &amp; Series Information</h2>
+            <p>${esc(manga.title)} is a ${esc(manga.demographic || 'general audience')} ${esc((manga.type || 'Manga').toLowerCase())} written by ${esc(author)}${artist !== author ? ` and illustrated by ${esc(artist)}` : ''}. Managaa indexes ${totalCh > 0 ? totalCh + ' serialized chapters' : 'this series'} and links directly to authorized digital editions.</p>
+            <p><strong>Official Platform:</strong> <a href="${esc(pub.publisherUrl)}" target="_blank" rel="noopener noreferrer">${esc(pub.publisherName)} ↗</a>${pub.anilistUrl ? ` • <strong>Reference Database:</strong> <a href="${esc(pub.anilistUrl)}" target="_blank" rel="noopener noreferrer">AniList ↗</a>` : ''}</p>
+          </div>
           <div class="series-related-links" style="margin-top:12px;">
             <strong>Related ${esc(genres[0])} Series:</strong> ${related.map(r => `<a href="/manga/${encodeURIComponent(r.slug || r.id)}">${esc(r.title)}</a>`).join(' • ')}
           </div>

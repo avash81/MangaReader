@@ -8,151 +8,6 @@
 // ==========================================================================
 const MANGA_DATABASE = [
   {
-    "id": "chrono-blade",
-    "title": "Chrono-Blade: Return of the Ash Knight",
-    "altTitle": "灰燼のクロノブレード",
-    "type": "Manga",
-    "demographic": "Shōnen",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Fantasy",
-      "Swordsmanship",
-      "Time Travel"
-    ],
-    "rating": 4.92,
-    "totalChapters": 3,
-    "releaseDay": "Wed",
-    "latestChapter": {
-      "number": 3,
-      "title": "Chapter 3: The Void Tower Awakening",
-      "views": "145K",
-      "dropTime": "Today (Auto-Synced)"
-    },
-    "isSimulpub": true,
-    "isFeatured": false,
-    "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx97853-FjGv1SbBl72P.jpg",
-    "coverPath": null,
-    "pdfData": "https://muoqixvulkijdsqvehou.supabase.co/storage/v1/object/public/manga-pdfs/chrono-blade/ch-1.pdf",
-    "chapters": [
-      {
-        "number": 1,
-        "title": "Chapter 1: The Ten-Year Rebirth",
-        "pdfData": "https://muoqixvulkijdsqvehou.supabase.co/storage/v1/object/public/manga-pdfs/chrono-blade/ch-1.pdf"
-      },
-      {
-        "number": 2,
-        "title": "Chapter 2: The Duel of Frozen Steel",
-        "pdfData": "https://muoqixvulkijdsqvehou.supabase.co/storage/v1/object/public/manga-pdfs/chrono-blade/ch-2.pdf"
-      },
-      {
-        "number": 3,
-        "title": "Chapter 3: The Void Tower Awakening",
-        "pdfData": "https://muoqixvulkijdsqvehou.supabase.co/storage/v1/object/public/manga-pdfs/chrono-blade/ch-3.pdf"
-      }
-    ],
-    "author": "Kenji Tachibana",
-    "artist": "Independent Creator",
-    "synopsis": "Betrayed at the seal of the Demon King, swordmaster Aaron awakens 10 years in the past with his legendary blade intact and future calamities memorized."
-  },
-  {
-    "id": "solo-necromancer",
-    "title": "The Cataclysmic Necromancer",
-    "altTitle": "死霊術士の神化録",
-    "type": "Manhwa",
-    "demographic": "Seinen",
-    "genres": [
-      "Action",
-      "Fantasy",
-      "Leveling",
-      "Dungeon"
-    ],
-    "rating": 4.95,
-    "totalChapters": 3,
-    "releaseDay": "Sun",
-    "latestChapter": {
-      "number": 3,
-      "title": "Chapter 3: Flight of the Abyssal Sovereign",
-      "views": "185K",
-      "dropTime": "Today (Auto-Synced)"
-    },
-    "isSimulpub": true,
-    "isFeatured": false,
-    "coverUrl": null,
-    "coverColor": { "bg1": "#2e1065", "bg2": "#090514", "accent": "#a855f7" },
-    "kanjiSeal": "霊",
-    "coverPath": null,
-    "pdfData": "https://muoqixvulkijdsqvehou.supabase.co/storage/v1/object/public/manga-pdfs/solo-necromancer/ch-3.pdf",
-    "chapters": [
-      {
-        "number": 1,
-        "title": "Chapter 1: The Crimson Awakening",
-        "pdfData": "https://muoqixvulkijdsqvehou.supabase.co/storage/v1/object/public/manga-pdfs/solo-necromancer/ch-1.pdf"
-      },
-      {
-        "number": 2,
-        "title": "Chapter 2: Army of the Ashen Sovereign",
-        "pdfData": "https://muoqixvulkijdsqvehou.supabase.co/storage/v1/object/public/manga-pdfs/solo-necromancer/ch-2.pdf"
-      },
-      {
-        "number": 3,
-        "title": "Chapter 3: Flight of the Abyssal Sovereign",
-        "pdfData": "https://muoqixvulkijdsqvehou.supabase.co/storage/v1/object/public/manga-pdfs/solo-necromancer/ch-3.pdf"
-      }
-    ],
-    "author": "Han Jin-Woo",
-    "artist": "Independent Creator",
-    "synopsis": "When the sky shattered into crimson portals, only one necromancer retained memories of Earth's fall, ready to conquer the dungeon towers."
-  },
-  {
-    "id": "villainess-tea-empire",
-    "title": "The Banished Noblewoman's Afternoon Tea Empire",
-    "altTitle": "追放令嬢の紅茶喫茶録",
-    "type": "Manga",
-    "demographic": "Shōjo",
-    "genres": [
-      "Slice of Life",
-      "Romance",
-      "Food/Cooking",
-      "Nobility",
-      "Reijo/Villainess"
-    ],
-    "rating": 4.89,
-    "totalChapters": 3,
-    "releaseDay": "Archive",
-    "latestChapter": {
-      "number": 3,
-      "title": "Chapter 3: The Grand Tea Fair of Lucerna",
-      "views": "160K",
-      "dropTime": "Today (Auto-Synced)"
-    },
-    "isSimulpub": false,
-    "isFeatured": false,
-    "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx104458-nxiQF7yOEiKn.jpg",
-    "coverPath": null,
-    "pdfData": "https://muoqixvulkijdsqvehou.supabase.co/storage/v1/object/public/manga-pdfs/villainess-tea-empire/ch-3.pdf",
-    "chapters": [
-      {
-        "number": 1,
-        "title": "Chapter 1: A Bouquet of Dried Jasmine",
-        "pdfData": "https://muoqixvulkijdsqvehou.supabase.co/storage/v1/object/public/manga-pdfs/villainess-tea-empire/ch-1.pdf"
-      },
-      {
-        "number": 2,
-        "title": "Chapter 2: The Duke's Secret Invitation",
-        "pdfData": "https://muoqixvulkijdsqvehou.supabase.co/storage/v1/object/public/manga-pdfs/villainess-tea-empire/ch-2.pdf"
-      },
-      {
-        "number": 3,
-        "title": "Chapter 3: The Grand Tea Fair of Lucerna",
-        "pdfData": "https://muoqixvulkijdsqvehou.supabase.co/storage/v1/object/public/manga-pdfs/villainess-tea-empire/ch-3.pdf"
-      }
-    ],
-    "author": "Haruka Shirasaki",
-    "artist": "Independent Creator",
-    "synopsis": "After her royal engagement was unjustly dissolved, Eleanor moved to the border port town to establish the kingdom's first boutique tea salon."
-  },
-  {
     "id": "mv-al-30002",
     "anilistId": 30002,
     "mangadexId": "801513ba-a712-498c-8f57-cae55b38cc92",
@@ -351,13 +206,13 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.5,
-    "totalChapters": 165,
+    "totalChapters": 222,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 165,
-      "title": "Chapter 165",
+      "number": 222,
+      "title": "Chapter 222",
       "views": "2.6M",
-      "dropTime": "Archive Vault"
+      "dropTime": "Synced 2026-12-12"
     },
     "isSimulpub": false,
     "isFeatured": true,
@@ -365,7 +220,8 @@ const MANGA_DATABASE = [
     "author": "Baek-Gyeong Mun",
     "artist": "Hyeon-Su Kim",
     "synopsis": "When civil engineering student Su-Ho Kim falls asleep reading a fantasy novel, he wakes up as a character in the book! Su-Ho is now in the body of Lloyd Frontera, a lazy noble who loves to drink, and whose family is in a mountain of debt. Using his engineering knowledge, Su-Ho designs i...",
-    "trailerUrl": "ODhmGJ42c_w"
+    "trailerUrl": "ODhmGJ42c_w",
+    "syncedAt": "2026-12-12T13:39:38.387Z"
   },
   {
     "id": "mv-al-30642",
@@ -381,13 +237,13 @@ const MANGA_DATABASE = [
       "Drama"
     ],
     "rating": 4.5,
-    "totalChapters": 216,
+    "totalChapters": 224,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 216,
-      "title": "Chapter 216",
+      "number": 224,
+      "title": "Chapter 224",
       "views": "7.1M",
-      "dropTime": "Archive Vault"
+      "dropTime": "Synced 2026-12-12"
     },
     "isSimulpub": false,
     "isFeatured": true,
@@ -395,7 +251,8 @@ const MANGA_DATABASE = [
     "author": "Makoto Yukimura",
     "artist": "Makoto Yukimura",
     "synopsis": "As a child, Thorfinn sat at the feet of the great Leif Ericson and thrilled to wild tales of a land far to the west. But his youthful fantasies were shattered by a mercenary raid. Raised by the Vikings who murdered his father, Thorfinn became a terrifying warrior, forever seeking to kil...",
-    "trailerUrl": "o6JNeqjJQKs"
+    "trailerUrl": "o6JNeqjJQKs",
+    "syncedAt": "2026-12-12T13:39:38.387Z"
   },
   {
     "id": "mv-al-30051",
@@ -443,13 +300,13 @@ const MANGA_DATABASE = [
       "Psychological"
     ],
     "rating": 4.45,
-    "totalChapters": 108,
+    "totalChapters": 120,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 108,
-      "title": "Chapter 108",
+      "number": 120,
+      "title": "Chapter 120",
       "views": "3.6M",
-      "dropTime": "Archive Vault"
+      "dropTime": "Synced 2026-12-12"
     },
     "isSimulpub": false,
     "isFeatured": true,
@@ -457,7 +314,8 @@ const MANGA_DATABASE = [
     "author": "Haruko Ichikawa",
     "artist": "Haruko Ichikawa",
     "synopsis": "In a world inhabited by crystalline lifeforms called The Lustrous, every unique gem must fight for their way of life against the threat of lunarians who would turn them into decorations. Phosphophyllite, the most fragile and brittle of gems, longs to join the battle. When Phos is instea...",
-    "trailerUrl": "pwFpAyEuph8"
+    "trailerUrl": "pwFpAyEuph8",
+    "syncedAt": "2026-12-12T13:39:38.387Z"
   },
   {
     "id": "mv-al-30657",
@@ -534,13 +392,13 @@ const MANGA_DATABASE = [
       "Fantasy"
     ],
     "rating": 4.45,
-    "totalChapters": 108,
+    "totalChapters": 116,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 108,
-      "title": "Chapter 108",
+      "number": 116,
+      "title": "Chapter 116",
       "views": "8.8M",
-      "dropTime": "Archive Vault"
+      "dropTime": "Synced 2026-12-12"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -548,7 +406,8 @@ const MANGA_DATABASE = [
     "author": "Hiromu Arakawa",
     "artist": "Hiromu Arakawa",
     "synopsis": "Alchemy tore the Elric brothers’ bodies apart. Can their bond make them whole again?  In this world, alchemists are those who study and perform the art of alchemical transmutation—the science of manipulating and transforming matter. They are bounded by the Law of Equivalent Exchange: in...",
-    "trailerUrl": "WQiE9taZEAw"
+    "trailerUrl": "WQiE9taZEAw",
+    "syncedAt": "2026-12-12T13:39:38.387Z"
   },
   {
     "id": "mv-al-31303",
@@ -833,14 +692,14 @@ const MANGA_DATABASE = [
     ],
     "rating": 4.4,
     "totalChapters": 158,
-    "releaseDay": "Mon",
+    "releaseDay": "Archive",
     "latestChapter": {
       "number": 158,
       "title": "Chapter 158",
       "views": "5.7M",
       "dropTime": "Today (Tokyo Sync)"
     },
-    "isSimulpub": true,
+    "isSimulpub": false,
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx75143-qPFON51fyZpt.png",
     "author": "Amyuu Sakura",
@@ -1463,13 +1322,13 @@ const MANGA_DATABASE = [
       "Sports"
     ],
     "rating": 4.35,
-    "totalChapters": 247,
+    "totalChapters": 248,
     "releaseDay": "Archive",
     "latestChapter": {
-      "number": 247,
-      "title": "Chapter 247",
+      "number": 248,
+      "title": "Chapter 248",
       "views": "8.2M",
-      "dropTime": "Archive Vault"
+      "dropTime": "Synced 2026-12-12"
     },
     "isSimulpub": false,
     "isFeatured": false,
@@ -1477,7 +1336,8 @@ const MANGA_DATABASE = [
     "author": "Yuki Suetsugu",
     "artist": "Yuki Suetsugu",
     "synopsis": "Chihaya is a girl in the sixth grade, still not old enough to even know the meaning of the word zeal. But one day, she meets Arata, a transfer student from rural Fukui prefecture. Though docile and quiet, he has an unexpected skill: his ability to play competitive karuta, a traditional ...",
-    "trailerUrl": "QjEPiK2D5eI"
+    "trailerUrl": "QjEPiK2D5eI",
+    "syncedAt": "2026-12-12T13:39:38.387Z"
   },
   {
     "id": "mv-al-89278",
@@ -2239,7 +2099,7 @@ const MANGA_DATABASE = [
       "Romance",
       "Sci-Fi"
     ],
-    "rating": 4.25,
+    "rating": 4.4,
     "totalChapters": 75,
     "releaseDay": "Sat",
     "latestChapter": {
@@ -3702,9 +3562,9 @@ const MANGA_DATABASE = [
       "Adventure",
       "Fantasy"
     ],
-    "rating": 4.6,
+    "rating": 4,
     "year": 2018,
-    "releaseDay": "Wednesday",
+    "releaseDay": "Archive",
     "tags": [
       "Game Elements",
       "Hunter",
@@ -3714,15 +3574,17 @@ const MANGA_DATABASE = [
     ],
     "source": "kakao",
     "anilistId": 101517,
-    "totalChapters": 179,
+    "totalChapters": 272,
     "trailerUrl": "PKmnXrDlhEQ",
     "mangadexId": "ade0306c-f4b6-4890-9edb-1ddf04df2039",
     "latestChapter": {
-      "number": 179,
-      "title": "Chapter 179",
+      "number": 272,
+      "title": "Chapter 272",
       "views": "250K",
-      "dropTime": "Archive Drop"
-    }
+      "dropTime": "Synced 2026-12-12"
+    },
+    "syncedAt": "2026-12-12T13:39:41.070Z",
+    "isSimulpub": false
   },
   {
     "id": "attack-on-titan",
@@ -3741,9 +3603,9 @@ const MANGA_DATABASE = [
       "Fantasy",
       "Mystery"
     ],
-    "rating": 4.7,
+    "rating": 4.2,
     "year": 2009,
-    "releaseDay": "Thursday",
+    "releaseDay": "Archive",
     "tags": [
       "Military",
       "Post-Apocalyptic",
@@ -3754,15 +3616,17 @@ const MANGA_DATABASE = [
     ],
     "source": "kodansha",
     "anilistId": 53390,
-    "totalChapters": 139,
+    "totalChapters": 141,
     "trailerUrl": "MGRm4IzK1SQ",
     "mangadexId": "304ceac3-8cdb-4fe7-acf7-2b6ff7a60613",
     "latestChapter": {
-      "number": 139,
-      "title": "Chapter 139",
+      "number": 141,
+      "title": "Chapter 141",
       "views": "250K",
-      "dropTime": "Archive Drop"
-    }
+      "dropTime": "Synced 2026-12-12"
+    },
+    "syncedAt": "2026-12-12T13:39:41.069Z",
+    "isSimulpub": false
   },
   {
     "id": "death-note",
@@ -3820,9 +3684,9 @@ const MANGA_DATABASE = [
       "Adventure",
       "Supernatural"
     ],
-    "rating": 4.5,
+    "rating": 3.95,
     "year": 2016,
-    "releaseDay": "Saturday",
+    "releaseDay": "Archive",
     "tags": [
       "Demons",
       "Swords",
@@ -3833,15 +3697,17 @@ const MANGA_DATABASE = [
     ],
     "source": "shueisha",
     "anilistId": 87216,
-    "totalChapters": 205,
+    "totalChapters": 207,
     "trailerUrl": "VQGCKyvzIM4",
     "mangadexId": "789642f8-ca89-4e4e-8f7b-eee4d17ea08b",
     "latestChapter": {
-      "number": 205,
-      "title": "Chapter 205",
+      "number": 207,
+      "title": "Chapter 207",
       "views": "250K",
-      "dropTime": "Archive Drop"
-    }
+      "dropTime": "Synced 2026-12-12"
+    },
+    "syncedAt": "2026-12-12T13:39:41.070Z",
+    "isSimulpub": false
   },
   {
     "id": "my-hero-academia",
@@ -3855,14 +3721,14 @@ const MANGA_DATABASE = [
       "Supernatural",
       "School"
     ],
-    "rating": 4.8,
-    "totalChapters": 430,
-    "releaseDay": "Sunday",
+    "rating": 3.85,
+    "totalChapters": 432,
+    "releaseDay": "Archive",
     "latestChapter": {
-      "number": 430,
-      "title": "Chapter 430",
+      "number": 432,
+      "title": "Chapter 432",
       "views": "395K",
-      "dropTime": "Completed"
+      "dropTime": "Synced 2026-12-12"
     },
     "isSimulpub": false,
     "isFeatured": true,
@@ -3874,7 +3740,8 @@ const MANGA_DATABASE = [
     "author": "Kohei Horikoshi",
     "artist": "Kohei Horikoshi",
     "synopsis": "What would the world be like if 80 percent of the population manifested superpowers called Quirks? Heroes and villains would be battling it out everywhere! Being a hero would mean learning to use your power, but where would you go to study? The Hero Academy of course! But what would you do if you were one of the 20 percent who were born Quirkless?",
-    "language": "ja"
+    "language": "ja",
+    "syncedAt": "2026-12-12T13:39:41.070Z"
   },
   {
     "id": "gantz",
@@ -3889,7 +3756,7 @@ const MANGA_DATABASE = [
       "Horror",
       "Supernatural"
     ],
-    "rating": 4.6,
+    "rating": 3.9,
     "totalChapters": 383,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -3922,7 +3789,7 @@ const MANGA_DATABASE = [
       "Psychological",
       "Drama"
     ],
-    "rating": 4.4,
+    "rating": 3.15,
     "totalChapters": 85,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -3955,7 +3822,7 @@ const MANGA_DATABASE = [
       "Cyberpunk",
       "Psychological"
     ],
-    "rating": 4.7,
+    "rating": 3.7,
     "totalChapters": 12,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -4229,7 +4096,7 @@ const MANGA_DATABASE = [
       "Mystery",
       "Supernatural"
     ],
-    "rating": 4.45,
+    "rating": 4.75,
     "totalChapters": 0,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -4498,7 +4365,7 @@ const MANGA_DATABASE = [
       "Supernatural",
       "Thriller"
     ],
-    "rating": 4.4,
+    "rating": 4.7,
     "totalChapters": 0,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -4926,7 +4793,7 @@ const MANGA_DATABASE = [
       "Romance",
       "Supernatural"
     ],
-    "rating": 4.3,
+    "rating": 4.55,
     "totalChapters": 25,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -5319,7 +5186,7 @@ const MANGA_DATABASE = [
       "Fantasy",
       "Sci-Fi"
     ],
-    "rating": 4.25,
+    "rating": 4.4,
     "totalChapters": 66,
     "releaseDay": "Mon",
     "latestChapter": {
@@ -5352,7 +5219,7 @@ const MANGA_DATABASE = [
       "Mystery",
       "Psychological"
     ],
-    "rating": 4.25,
+    "rating": 4.5,
     "totalChapters": 0,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -5416,7 +5283,7 @@ const MANGA_DATABASE = [
       "Fantasy",
       "Slice of Life"
     ],
-    "rating": 4.25,
+    "rating": 4.4,
     "totalChapters": 18,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -5814,7 +5681,7 @@ const MANGA_DATABASE = [
       "Sci-Fi",
       "Slice of Life"
     ],
-    "rating": 4.25,
+    "rating": 4.55,
     "totalChapters": 6,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -6866,7 +6733,7 @@ const MANGA_DATABASE = [
       "Fantasy",
       "Slice of Life"
     ],
-    "rating": 4.2,
+    "rating": 4.45,
     "totalChapters": 63,
     "releaseDay": "Sat",
     "latestChapter": {
@@ -6932,7 +6799,7 @@ const MANGA_DATABASE = [
       "Mystery",
       "Supernatural"
     ],
-    "rating": 4.2,
+    "rating": 4.45,
     "totalChapters": 0,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -7766,7 +7633,7 @@ const MANGA_DATABASE = [
       "Mystery",
       "Thriller"
     ],
-    "rating": 4.15,
+    "rating": 4.35,
     "totalChapters": 14,
     "releaseDay": "Fri",
     "latestChapter": {
@@ -7934,7 +7801,7 @@ const MANGA_DATABASE = [
       "Mystery",
       "Psychological"
     ],
-    "rating": 4.15,
+    "rating": 4.45,
     "totalChapters": 0,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -9223,7 +9090,7 @@ const MANGA_DATABASE = [
       "Drama",
       "Romance"
     ],
-    "rating": 4.15,
+    "rating": 4.35,
     "totalChapters": 13,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -9929,7 +9796,7 @@ const MANGA_DATABASE = [
       "Romance",
       "Supernatural"
     ],
-    "rating": 4.15,
+    "rating": 4.35,
     "totalChapters": 4,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -10443,7 +10310,7 @@ const MANGA_DATABASE = [
       "Mystery",
       "Romance"
     ],
-    "rating": 4.1,
+    "rating": 4.25,
     "totalChapters": 34,
     "releaseDay": "Mon",
     "latestChapter": {
@@ -10474,7 +10341,7 @@ const MANGA_DATABASE = [
       "Romance",
       "Slice of Life"
     ],
-    "rating": 4.1,
+    "rating": 4.25,
     "totalChapters": 141,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -11279,7 +11146,7 @@ const MANGA_DATABASE = [
       "Sci-Fi",
       "Thriller"
     ],
-    "rating": 4.1,
+    "rating": 4.25,
     "totalChapters": 0,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -11374,7 +11241,7 @@ const MANGA_DATABASE = [
       "Romance",
       "Slice of Life"
     ],
-    "rating": 4.1,
+    "rating": 4.3,
     "totalChapters": 86,
     "releaseDay": "Sun",
     "latestChapter": {
@@ -11405,7 +11272,7 @@ const MANGA_DATABASE = [
       "Drama",
       "Romance"
     ],
-    "rating": 4.1,
+    "rating": 4.25,
     "totalChapters": 1,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -11629,7 +11496,7 @@ const MANGA_DATABASE = [
       "Fantasy",
       "Mahou Shoujo"
     ],
-    "rating": 4.1,
+    "rating": 4.25,
     "totalChapters": 7,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -12150,7 +12017,7 @@ const MANGA_DATABASE = [
       "Sci-Fi",
       "Supernatural"
     ],
-    "rating": 4.1,
+    "rating": 4.3,
     "totalChapters": 8,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -12693,7 +12560,7 @@ const MANGA_DATABASE = [
       "Mystery",
       "Supernatural"
     ],
-    "rating": 4.1,
+    "rating": 4.3,
     "totalChapters": 23,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -13370,7 +13237,7 @@ const MANGA_DATABASE = [
       "Romance",
       "Slice of Life"
     ],
-    "rating": 4.1,
+    "rating": 4.25,
     "totalChapters": 0,
     "releaseDay": "Mon",
     "latestChapter": {
@@ -13433,7 +13300,7 @@ const MANGA_DATABASE = [
       "Drama",
       "Slice of Life"
     ],
-    "rating": 4.1,
+    "rating": 4.25,
     "totalChapters": 0,
     "releaseDay": "Sat",
     "latestChapter": {
@@ -13596,7 +13463,7 @@ const MANGA_DATABASE = [
       "Romance",
       "Slice of Life"
     ],
-    "rating": 4.05,
+    "rating": 4.2,
     "totalChapters": 79,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -14051,7 +13918,7 @@ const MANGA_DATABASE = [
       "Romance",
       "Supernatural"
     ],
-    "rating": 4.05,
+    "rating": 4.2,
     "totalChapters": 146,
     "releaseDay": "Sat",
     "latestChapter": {
@@ -14082,7 +13949,7 @@ const MANGA_DATABASE = [
       "Drama",
       "Slice of Life"
     ],
-    "rating": 4.05,
+    "rating": 4.3,
     "totalChapters": 55,
     "releaseDay": "Tue",
     "latestChapter": {
@@ -14115,7 +13982,7 @@ const MANGA_DATABASE = [
       "Romance",
       "Supernatural"
     ],
-    "rating": 4.05,
+    "rating": 4.3,
     "totalChapters": 4,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -14508,7 +14375,7 @@ const MANGA_DATABASE = [
       "Fantasy",
       "Slice of Life"
     ],
-    "rating": 4.05,
+    "rating": 4.25,
     "totalChapters": 6,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -14641,7 +14508,7 @@ const MANGA_DATABASE = [
       "Mystery",
       "Supernatural"
     ],
-    "rating": 4.05,
+    "rating": 4.3,
     "totalChapters": 42,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -14674,7 +14541,7 @@ const MANGA_DATABASE = [
       "Fantasy",
       "Sci-Fi"
     ],
-    "rating": 4.05,
+    "rating": 4.4,
     "totalChapters": 66,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -14807,7 +14674,7 @@ const MANGA_DATABASE = [
       "Fantasy",
       "Romance"
     ],
-    "rating": 4.05,
+    "rating": 4.3,
     "totalChapters": 872,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -14969,7 +14836,7 @@ const MANGA_DATABASE = [
       "Drama",
       "Romance"
     ],
-    "rating": 4.05,
+    "rating": 4.25,
     "totalChapters": 5,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -15000,7 +14867,7 @@ const MANGA_DATABASE = [
       "Fantasy",
       "Romance"
     ],
-    "rating": 4.05,
+    "rating": 4.2,
     "totalChapters": 12,
     "releaseDay": "Tue",
     "latestChapter": {
@@ -15063,7 +14930,7 @@ const MANGA_DATABASE = [
       "Comedy",
       "Romance"
     ],
-    "rating": 4.05,
+    "rating": 4.2,
     "totalChapters": 117,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -15192,7 +15059,7 @@ const MANGA_DATABASE = [
       "Mystery",
       "Supernatural"
     ],
-    "rating": 4.05,
+    "rating": 4.25,
     "totalChapters": 58,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -15224,7 +15091,7 @@ const MANGA_DATABASE = [
       "Horror",
       "Mystery"
     ],
-    "rating": 4.05,
+    "rating": 4.2,
     "totalChapters": 0,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -15648,7 +15515,7 @@ const MANGA_DATABASE = [
       "Fantasy",
       "Slice of Life"
     ],
-    "rating": 4.05,
+    "rating": 4.2,
     "totalChapters": 82,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -15679,7 +15546,7 @@ const MANGA_DATABASE = [
       "Horror",
       "Supernatural"
     ],
-    "rating": 4.05,
+    "rating": 4.35,
     "totalChapters": 8,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -15937,7 +15804,7 @@ const MANGA_DATABASE = [
       "Mystery",
       "Psychological"
     ],
-    "rating": 4.05,
+    "rating": 4.25,
     "totalChapters": 0,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -16033,7 +15900,7 @@ const MANGA_DATABASE = [
       "Mystery",
       "Supernatural"
     ],
-    "rating": 4.05,
+    "rating": 4.35,
     "totalChapters": 2,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -16258,7 +16125,7 @@ const MANGA_DATABASE = [
       "Mystery",
       "Psychological"
     ],
-    "rating": 4.05,
+    "rating": 4.35,
     "totalChapters": 0,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -16709,7 +16576,7 @@ const MANGA_DATABASE = [
       "Drama",
       "Fantasy"
     ],
-    "rating": 4.05,
+    "rating": 4.2,
     "totalChapters": 8,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -17066,7 +16933,7 @@ const MANGA_DATABASE = [
       "Romance",
       "Slice of Life"
     ],
-    "rating": 4.05,
+    "rating": 4.25,
     "totalChapters": 228,
     "releaseDay": "Tue",
     "latestChapter": {
@@ -17356,7 +17223,7 @@ const MANGA_DATABASE = [
       "Music",
       "Slice of Life"
     ],
-    "rating": 4.05,
+    "rating": 4.2,
     "totalChapters": 88,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -17452,7 +17319,7 @@ const MANGA_DATABASE = [
       "Horror",
       "Supernatural"
     ],
-    "rating": 4.05,
+    "rating": 4.35,
     "totalChapters": 1,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -17485,15 +17352,15 @@ const MANGA_DATABASE = [
       "Romance"
     ],
     "rating": 4.05,
-    "totalChapters": 155,
-    "releaseDay": "Sat",
+    "totalChapters": 172,
+    "releaseDay": "Archive",
     "latestChapter": {
-      "number": 155,
-      "title": "Chapter 155",
+      "number": 172,
+      "title": "Chapter 172",
       "views": "3K",
-      "dropTime": "Live"
+      "dropTime": "Synced 2026-12-12"
     },
-    "isSimulpub": true,
+    "isSimulpub": false,
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx116843-qhHpdRwZQNc1.jpg",
     "coverPath": null,
@@ -17503,7 +17370,8 @@ const MANGA_DATABASE = [
     "author": "Zestkyo",
     "artist": "Zestkyo",
     "synopsis": "Leah Hildebrandt, who is known for her good looks and popularity, has a secret she can not share with a soul. Rihit, her younger brother, runs away hoping to come back a stronger man who can support his family. Their father passes away in his absence and he still cannot be found. Leah finds herself face-to-face with the reality that she will need to act as the temporary head of her family in order to protect their position in society. So, she makes the decision to enter into a political marriage",
-    "language": "ko"
+    "language": "ko",
+    "syncedAt": "2026-12-12T13:39:51.259Z"
   },
   {
     "id": "mv-al-125095",
@@ -17546,7 +17414,7 @@ const MANGA_DATABASE = [
       "Mystery",
       "Romance"
     ],
-    "rating": 4.05,
+    "rating": 4.2,
     "totalChapters": 126,
     "releaseDay": "Fri",
     "latestChapter": {
@@ -17608,7 +17476,7 @@ const MANGA_DATABASE = [
     "genres": [
       "Comedy"
     ],
-    "rating": 4.05,
+    "rating": 4.25,
     "totalChapters": 1244,
     "releaseDay": "Mon",
     "latestChapter": {
@@ -17741,7 +17609,7 @@ const MANGA_DATABASE = [
       "Romance",
       "Supernatural"
     ],
-    "rating": 4.05,
+    "rating": 4.2,
     "totalChapters": 5,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -17904,7 +17772,7 @@ const MANGA_DATABASE = [
       "Mystery",
       "Psychological"
     ],
-    "rating": 4.05,
+    "rating": 4.3,
     "totalChapters": 0,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -18071,7 +17939,7 @@ const MANGA_DATABASE = [
       "Fantasy",
       "Romance"
     ],
-    "rating": 4.05,
+    "rating": 4.2,
     "totalChapters": 72,
     "releaseDay": "Mon",
     "latestChapter": {
@@ -18166,7 +18034,7 @@ const MANGA_DATABASE = [
     "genres": [
       "Sports"
     ],
-    "rating": 4.05,
+    "rating": 4.2,
     "totalChapters": 80,
     "releaseDay": "Wed",
     "latestChapter": {
@@ -18357,7 +18225,7 @@ const MANGA_DATABASE = [
       "Action",
       "Mecha"
     ],
-    "rating": 4,
+    "rating": 4.2,
     "totalChapters": 73,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -18616,7 +18484,7 @@ const MANGA_DATABASE = [
       "Drama",
       "Romance"
     ],
-    "rating": 4,
+    "rating": 4.15,
     "totalChapters": 70,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -18649,7 +18517,7 @@ const MANGA_DATABASE = [
       "Romance",
       "Supernatural"
     ],
-    "rating": 4,
+    "rating": 4.15,
     "totalChapters": 5,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -18774,7 +18642,7 @@ const MANGA_DATABASE = [
       "Drama",
       "Psychological"
     ],
-    "rating": 4,
+    "rating": 4.15,
     "totalChapters": 127,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -18966,7 +18834,7 @@ const MANGA_DATABASE = [
       "Mystery",
       "Thriller"
     ],
-    "rating": 4,
+    "rating": 4.2,
     "totalChapters": 0,
     "releaseDay": "Fri",
     "latestChapter": {
@@ -19062,7 +18930,7 @@ const MANGA_DATABASE = [
       "Drama",
       "Romance"
     ],
-    "rating": 4,
+    "rating": 4.15,
     "totalChapters": 271,
     "releaseDay": "Thu",
     "latestChapter": {
@@ -19419,7 +19287,7 @@ const MANGA_DATABASE = [
       "Drama",
       "Romance"
     ],
-    "rating": 4,
+    "rating": 4.15,
     "totalChapters": 4,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -19482,7 +19350,7 @@ const MANGA_DATABASE = [
       "Comedy",
       "Slice of Life"
     ],
-    "rating": 4,
+    "rating": 4.15,
     "totalChapters": 24,
     "releaseDay": "Sun",
     "latestChapter": {
@@ -19512,7 +19380,7 @@ const MANGA_DATABASE = [
     "genres": [
       "Sci-Fi"
     ],
-    "rating": 4,
+    "rating": 4.35,
     "totalChapters": 34,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -19604,7 +19472,7 @@ const MANGA_DATABASE = [
     "genres": [
       "Fantasy"
     ],
-    "rating": 4,
+    "rating": 4.15,
     "totalChapters": 6,
     "releaseDay": "Thu",
     "latestChapter": {
@@ -19635,7 +19503,7 @@ const MANGA_DATABASE = [
       "Drama",
       "Romance"
     ],
-    "rating": 4,
+    "rating": 4.15,
     "totalChapters": 75,
     "releaseDay": "Sun",
     "latestChapter": {
@@ -20386,7 +20254,7 @@ const MANGA_DATABASE = [
       "Adventure",
       "Sci-Fi"
     ],
-    "rating": 4,
+    "rating": 4.2,
     "totalChapters": 20,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -20867,7 +20735,7 @@ const MANGA_DATABASE = [
       "Adventure",
       "Drama"
     ],
-    "rating": 4,
+    "rating": 4.15,
     "totalChapters": 50,
     "releaseDay": "Wed",
     "latestChapter": {
@@ -20961,7 +20829,7 @@ const MANGA_DATABASE = [
       "Romance",
       "Slice of Life"
     ],
-    "rating": 4,
+    "rating": 4.45,
     "totalChapters": 0,
     "releaseDay": "Thu",
     "latestChapter": {
@@ -20993,7 +20861,7 @@ const MANGA_DATABASE = [
       "Drama",
       "Fantasy"
     ],
-    "rating": 4,
+    "rating": 4.2,
     "totalChapters": 14,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -21378,7 +21246,7 @@ const MANGA_DATABASE = [
       "Mystery",
       "Romance"
     ],
-    "rating": 4,
+    "rating": 4.15,
     "totalChapters": 32,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -22245,7 +22113,7 @@ const MANGA_DATABASE = [
       "Mystery",
       "Slice of Life"
     ],
-    "rating": 4,
+    "rating": 4.3,
     "totalChapters": 6,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -22276,7 +22144,7 @@ const MANGA_DATABASE = [
       "Mystery",
       "Slice of Life"
     ],
-    "rating": 4,
+    "rating": 4.35,
     "totalChapters": 6,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -22434,7 +22302,7 @@ const MANGA_DATABASE = [
       "Comedy",
       "Slice of Life"
     ],
-    "rating": 3.95,
+    "rating": 4.15,
     "totalChapters": 171,
     "releaseDay": "Tue",
     "latestChapter": {
@@ -22497,7 +22365,7 @@ const MANGA_DATABASE = [
       "Romance",
       "Slice of Life"
     ],
-    "rating": 3.95,
+    "rating": 4.2,
     "totalChapters": 80,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -22753,7 +22621,7 @@ const MANGA_DATABASE = [
       "Fantasy",
       "Slice of Life"
     ],
-    "rating": 3.95,
+    "rating": 4.35,
     "totalChapters": 84,
     "releaseDay": "Wed",
     "latestChapter": {
@@ -22817,7 +22685,7 @@ const MANGA_DATABASE = [
       "Romance",
       "Slice of Life"
     ],
-    "rating": 3.95,
+    "rating": 4.25,
     "totalChapters": 118,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -22911,7 +22779,7 @@ const MANGA_DATABASE = [
       "Drama",
       "Romance"
     ],
-    "rating": 3.95,
+    "rating": 4.15,
     "totalChapters": 36,
     "releaseDay": "Sun",
     "latestChapter": {
@@ -23493,7 +23361,7 @@ const MANGA_DATABASE = [
       "Fantasy",
       "Romance"
     ],
-    "rating": 3.95,
+    "rating": 4.2,
     "totalChapters": 30,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -23587,7 +23455,7 @@ const MANGA_DATABASE = [
       "Drama",
       "Psychological"
     ],
-    "rating": 3.95,
+    "rating": 4.4,
     "totalChapters": 31,
     "releaseDay": "Fri",
     "latestChapter": {
@@ -23618,7 +23486,7 @@ const MANGA_DATABASE = [
       "Drama",
       "Romance"
     ],
-    "rating": 3.95,
+    "rating": 4.15,
     "totalChapters": 0,
     "releaseDay": "Mon",
     "latestChapter": {
@@ -26084,7 +25952,7 @@ const MANGA_DATABASE = [
       "Psychological",
       "Thriller"
     ],
-    "rating": 3.95,
+    "rating": 4.25,
     "totalChapters": 75,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -26211,7 +26079,7 @@ const MANGA_DATABASE = [
       "Sci-Fi",
       "Supernatural"
     ],
-    "rating": 3.95,
+    "rating": 4.15,
     "totalChapters": 4,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -26308,7 +26176,7 @@ const MANGA_DATABASE = [
       "Ecchi",
       "Fantasy"
     ],
-    "rating": 3.95,
+    "rating": 4.15,
     "totalChapters": 6,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -26372,7 +26240,7 @@ const MANGA_DATABASE = [
       "Psychological",
       "Slice of Life"
     ],
-    "rating": 3.95,
+    "rating": 4.15,
     "totalChapters": 93,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -26437,7 +26305,7 @@ const MANGA_DATABASE = [
       "Action",
       "Drama"
     ],
-    "rating": 3.95,
+    "rating": 4.15,
     "totalChapters": 182,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -26568,7 +26436,7 @@ const MANGA_DATABASE = [
       "Psychological",
       "Romance"
     ],
-    "rating": 3.95,
+    "rating": 4.15,
     "totalChapters": 4,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -27113,7 +26981,7 @@ const MANGA_DATABASE = [
       "Romance",
       "Slice of Life"
     ],
-    "rating": 3.95,
+    "rating": 4.2,
     "totalChapters": 0,
     "releaseDay": "Wed",
     "latestChapter": {
@@ -27303,7 +27171,7 @@ const MANGA_DATABASE = [
       "Fantasy",
       "Slice of Life"
     ],
-    "rating": 3.95,
+    "rating": 4.35,
     "totalChapters": 7,
     "releaseDay": "Fri",
     "latestChapter": {
@@ -28389,7 +28257,7 @@ const MANGA_DATABASE = [
       "Mystery",
       "Slice of Life"
     ],
-    "rating": 3.95,
+    "rating": 4.2,
     "totalChapters": 9,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -29089,7 +28957,7 @@ const MANGA_DATABASE = [
       "Fantasy",
       "Romance"
     ],
-    "rating": 3.95,
+    "rating": 4.25,
     "totalChapters": 21,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -29152,7 +29020,7 @@ const MANGA_DATABASE = [
       "Drama",
       "Psychological"
     ],
-    "rating": 3.95,
+    "rating": 4.15,
     "totalChapters": 1,
     "releaseDay": "Thu",
     "latestChapter": {
@@ -29215,7 +29083,7 @@ const MANGA_DATABASE = [
       "Fantasy",
       "Romance"
     ],
-    "rating": 3.95,
+    "rating": 4.15,
     "totalChapters": 0,
     "releaseDay": "Mon",
     "latestChapter": {
@@ -29406,7 +29274,7 @@ const MANGA_DATABASE = [
     "genres": [
       "Romance"
     ],
-    "rating": 3.95,
+    "rating": 4.15,
     "totalChapters": 1,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -29596,7 +29464,7 @@ const MANGA_DATABASE = [
       "Comedy",
       "Supernatural"
     ],
-    "rating": 3.9,
+    "rating": 4.15,
     "totalChapters": 28,
     "releaseDay": "Fri",
     "latestChapter": {
@@ -29785,7 +29653,7 @@ const MANGA_DATABASE = [
       "Drama",
       "Fantasy"
     ],
-    "rating": 3.9,
+    "rating": 4.15,
     "totalChapters": 233,
     "releaseDay": "Thu",
     "latestChapter": {
@@ -29879,7 +29747,7 @@ const MANGA_DATABASE = [
       "Comedy",
       "Romance"
     ],
-    "rating": 3.9,
+    "rating": 4.1,
     "totalChapters": 0,
     "releaseDay": "Sat",
     "latestChapter": {
@@ -29974,7 +29842,7 @@ const MANGA_DATABASE = [
       "Drama",
       "Slice of Life"
     ],
-    "rating": 3.9,
+    "rating": 4.1,
     "totalChapters": 36,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -30038,7 +29906,7 @@ const MANGA_DATABASE = [
       "Mystery",
       "Slice of Life"
     ],
-    "rating": 3.9,
+    "rating": 4.2,
     "totalChapters": 7,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -30166,7 +30034,7 @@ const MANGA_DATABASE = [
       "Drama",
       "Mystery"
     ],
-    "rating": 3.9,
+    "rating": 4.15,
     "totalChapters": 28,
     "releaseDay": "Thu",
     "latestChapter": {
@@ -30261,7 +30129,7 @@ const MANGA_DATABASE = [
       "Romance",
       "Slice of Life"
     ],
-    "rating": 3.9,
+    "rating": 4.4,
     "totalChapters": 8,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -30423,7 +30291,7 @@ const MANGA_DATABASE = [
       "Slice of Life",
       "Supernatural"
     ],
-    "rating": 3.9,
+    "rating": 4.1,
     "totalChapters": 93,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -30584,7 +30452,7 @@ const MANGA_DATABASE = [
       "Romance",
       "Slice of Life"
     ],
-    "rating": 3.9,
+    "rating": 4.15,
     "totalChapters": 59,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -30709,7 +30577,7 @@ const MANGA_DATABASE = [
       "Drama",
       "Romance"
     ],
-    "rating": 3.9,
+    "rating": 4.1,
     "totalChapters": 71,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -30867,7 +30735,7 @@ const MANGA_DATABASE = [
       "Romance",
       "Slice of Life"
     ],
-    "rating": 3.9,
+    "rating": 4.1,
     "totalChapters": 91,
     "releaseDay": "Mon",
     "latestChapter": {
@@ -30997,7 +30865,7 @@ const MANGA_DATABASE = [
       "Mystery",
       "Psychological"
     ],
-    "rating": 3.9,
+    "rating": 4.1,
     "totalChapters": 0,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -31320,7 +31188,7 @@ const MANGA_DATABASE = [
       "Slice of Life",
       "Supernatural"
     ],
-    "rating": 3.9,
+    "rating": 4.1,
     "totalChapters": 116,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -31840,7 +31708,7 @@ const MANGA_DATABASE = [
     "genres": [
       "Romance"
     ],
-    "rating": 3.9,
+    "rating": 4.15,
     "totalChapters": 31,
     "releaseDay": "Tue",
     "latestChapter": {
@@ -32185,7 +32053,7 @@ const MANGA_DATABASE = [
       "Romance",
       "Sports"
     ],
-    "rating": 3.9,
+    "rating": 4.35,
     "totalChapters": 208,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -32348,7 +32216,7 @@ const MANGA_DATABASE = [
       "Slice of Life",
       "Supernatural"
     ],
-    "rating": 3.9,
+    "rating": 4.1,
     "totalChapters": 0,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -32571,7 +32439,7 @@ const MANGA_DATABASE = [
       "Mahou Shoujo",
       "Slice of Life"
     ],
-    "rating": 3.9,
+    "rating": 4.3,
     "totalChapters": 5,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -32697,7 +32565,7 @@ const MANGA_DATABASE = [
       "Fantasy",
       "Romance"
     ],
-    "rating": 3.9,
+    "rating": 4.15,
     "totalChapters": 10,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -32729,7 +32597,7 @@ const MANGA_DATABASE = [
       "Fantasy",
       "Supernatural"
     ],
-    "rating": 3.9,
+    "rating": 4.1,
     "totalChapters": 43,
     "releaseDay": "Mon",
     "latestChapter": {
@@ -32886,7 +32754,7 @@ const MANGA_DATABASE = [
     "genres": [
       "Romance"
     ],
-    "rating": 3.9,
+    "rating": 4.15,
     "totalChapters": 0,
     "releaseDay": "Sat",
     "latestChapter": {
@@ -32981,7 +32849,7 @@ const MANGA_DATABASE = [
       "Fantasy",
       "Sci-Fi"
     ],
-    "rating": 3.9,
+    "rating": 4.1,
     "totalChapters": 126,
     "releaseDay": "Archive",
     "latestChapter": {
@@ -33133,20 +33001,27 @@ const MANGA_DATABASE = [
     "synopsis": "Makoto Misumi was an average, everyday high schooler, who found himself shipped off to another world at his parents' whims. Upon arrival, however, he's insulted by the Goddess for being too ugly and thrown into a desolate wasteland. He frantically searches for human warmth and connection, but can find nothing but monsters and inhuman settlers. When he finally meets companions he can trust, they turn out to be a pair of powerful perverts in a former dragon and a former giant spider! His high-octa",
     "language": "ja"
   },
-
-  // ── TOP-100 MISSING ENTRIES (Batches 5-10) ──────────────────────────────
-
   {
     "id": "blue-exorcist",
     "title": "Blue Exorcist",
     "altTitle": "Ao no Exorcist",
     "type": "Manga",
     "demographic": "Shōnen",
-    "genres": ["Action", "Fantasy", "Supernatural", "School Life"],
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Supernatural",
+      "School Life"
+    ],
     "rating": 4.2,
     "totalChapters": 139,
     "releaseDay": "Mon",
-    "latestChapter": { "number": 139, "title": "Chapter 139", "views": "180K", "dropTime": "Live" },
+    "latestChapter": {
+      "number": 139,
+      "title": "Chapter 139",
+      "views": "180K",
+      "dropTime": "Live"
+    },
     "isSimulpub": true,
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30654-FXFxE9GqNWJW.jpg",
@@ -33165,11 +33040,20 @@ const MANGA_DATABASE = [
     "altTitle": "Cowboy Bebop",
     "type": "Manga",
     "demographic": "Seinen",
-    "genres": ["Action", "Sci-Fi", "Adventure"],
-    "rating": 4.3,
-    "totalChapters": 24,
-    "releaseDay": "Sat",
-    "latestChapter": { "number": 24, "title": "Chapter 24", "views": "90K", "dropTime": "Complete" },
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "Adventure"
+    ],
+    "rating": 4,
+    "totalChapters": 61,
+    "releaseDay": "Archive",
+    "latestChapter": {
+      "number": 61,
+      "title": "Chapter 61",
+      "views": "90K",
+      "dropTime": "Synced 2026-12-12"
+    },
     "isSimulpub": false,
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30092-rDpzVcJHv4lJ.jpg",
@@ -33180,7 +33064,8 @@ const MANGA_DATABASE = [
     "author": "Yutaka Nanten",
     "artist": "Yutaka Nanten",
     "synopsis": "Adaptation of the cult classic anime series following bounty hunters Spike Spiegel and Jet Black across a retrofuturistic solar system, blending jazz, action, and existential melancholy.",
-    "language": "ja"
+    "language": "ja",
+    "syncedAt": "2026-12-12T13:39:53.696Z"
   },
   {
     "id": "fairy-tail",
@@ -33188,11 +33073,21 @@ const MANGA_DATABASE = [
     "altTitle": "FAIRY TAIL",
     "type": "Manga",
     "demographic": "Shōnen",
-    "genres": ["Action", "Adventure", "Fantasy", "Magic"],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Magic"
+    ],
     "rating": 4.1,
     "totalChapters": 545,
-    "releaseDay": "Wed",
-    "latestChapter": { "number": 545, "title": "Chapter 545", "views": "2.1M", "dropTime": "Complete" },
+    "releaseDay": "Archive",
+    "latestChapter": {
+      "number": 545,
+      "title": "Chapter 545",
+      "views": "2.1M",
+      "dropTime": "Complete"
+    },
     "isSimulpub": false,
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30664-3nwuRQ5NRZEW.jpg",
@@ -33211,12 +33106,22 @@ const MANGA_DATABASE = [
     "altTitle": "Black Clover",
     "type": "Manga",
     "demographic": "Shōnen",
-    "genres": ["Action", "Adventure", "Fantasy", "Magic"],
-    "rating": 4.0,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Magic"
+    ],
+    "rating": 3.45,
     "totalChapters": 374,
-    "releaseDay": "Mon",
-    "latestChapter": { "number": 374, "title": "Chapter 374", "views": "1.4M", "dropTime": "Live" },
-    "isSimulpub": true,
+    "releaseDay": "Archive",
+    "latestChapter": {
+      "number": 374,
+      "title": "Chapter 374",
+      "views": "1.4M",
+      "dropTime": "Live"
+    },
+    "isSimulpub": false,
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx85656-ExL30bZFTLX9.jpg",
     "coverPath": null,
@@ -33234,11 +33139,20 @@ const MANGA_DATABASE = [
     "altTitle": "Dragon Quest: Dai no Daibouken",
     "type": "Manga",
     "demographic": "Shōnen",
-    "genres": ["Action", "Adventure", "Fantasy"],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
     "rating": 4.4,
     "totalChapters": 347,
     "releaseDay": "Sat",
-    "latestChapter": { "number": 347, "title": "Chapter 347", "views": "800K", "dropTime": "Complete" },
+    "latestChapter": {
+      "number": 347,
+      "title": "Chapter 347",
+      "views": "800K",
+      "dropTime": "Complete"
+    },
     "isSimulpub": false,
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx1004-ACFh6KxU2bXE.jpg",
@@ -33257,12 +33171,23 @@ const MANGA_DATABASE = [
     "altTitle": "Arslan Senki",
     "type": "Manga",
     "demographic": "Shōnen",
-    "genres": ["Action", "Adventure", "Fantasy", "Historical", "Military"],
-    "rating": 4.3,
-    "totalChapters": 86,
-    "releaseDay": "Wed",
-    "latestChapter": { "number": 86, "title": "Chapter 86", "views": "350K", "dropTime": "Live" },
-    "isSimulpub": true,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Historical",
+      "Military"
+    ],
+    "rating": 3.6,
+    "totalChapters": 93,
+    "releaseDay": "Archive",
+    "latestChapter": {
+      "number": 93,
+      "title": "Chapter 93",
+      "views": "350K",
+      "dropTime": "Synced 2026-12-12"
+    },
+    "isSimulpub": false,
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx86677-LE4mI1qAJP6o.jpg",
     "coverPath": null,
@@ -33272,7 +33197,8 @@ const MANGA_DATABASE = [
     "author": "Yoshiki Tanaka",
     "artist": "Hiromu Arakawa",
     "synopsis": "Prince Arslan of Pars survives a devastating military defeat that leaves his kingdom in flames. He must grow from a sheltered royal into a true leader, rallying warriors and outcasts to reclaim his throne.",
-    "language": "ja"
+    "language": "ja",
+    "syncedAt": "2026-12-12T13:40:04.070Z"
   },
   {
     "id": "seven-deadly-sins",
@@ -33280,11 +33206,21 @@ const MANGA_DATABASE = [
     "altTitle": "Nanatsu no Taizai",
     "type": "Manga",
     "demographic": "Shōnen",
-    "genres": ["Action", "Adventure", "Fantasy", "Magic"],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Magic"
+    ],
     "rating": 4.1,
     "totalChapters": 346,
     "releaseDay": "Wed",
-    "latestChapter": { "number": 346, "title": "Chapter 346", "views": "1.6M", "dropTime": "Complete" },
+    "latestChapter": {
+      "number": 346,
+      "title": "Chapter 346",
+      "views": "1.6M",
+      "dropTime": "Complete"
+    },
     "isSimulpub": false,
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx78399-qTXxBhRImUHK.jpg",
@@ -33303,11 +33239,22 @@ const MANGA_DATABASE = [
     "altTitle": "InuYasha",
     "type": "Manga",
     "demographic": "Shōnen",
-    "genres": ["Action", "Adventure", "Fantasy", "Romance", "Historical"],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Romance",
+      "Historical"
+    ],
     "rating": 4.4,
     "totalChapters": 558,
     "releaseDay": "Sat",
-    "latestChapter": { "number": 558, "title": "Chapter 558", "views": "2.5M", "dropTime": "Complete" },
+    "latestChapter": {
+      "number": 558,
+      "title": "Chapter 558",
+      "views": "2.5M",
+      "dropTime": "Complete"
+    },
     "isSimulpub": false,
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30664-3nwuRQ5NRZEW.jpg",
@@ -33326,11 +33273,20 @@ const MANGA_DATABASE = [
     "altTitle": "Ushio to Tora",
     "type": "Manga",
     "demographic": "Shōnen",
-    "genres": ["Action", "Adventure", "Supernatural"],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Supernatural"
+    ],
     "rating": 4.3,
     "totalChapters": 313,
     "releaseDay": "Sat",
-    "latestChapter": { "number": 313, "title": "Chapter 313", "views": "400K", "dropTime": "Complete" },
+    "latestChapter": {
+      "number": 313,
+      "title": "Chapter 313",
+      "views": "400K",
+      "dropTime": "Complete"
+    },
     "isSimulpub": false,
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx1105-rHKK7BKGM9MG.jpg",
@@ -33349,11 +33305,20 @@ const MANGA_DATABASE = [
     "altTitle": "Toriko",
     "type": "Manga",
     "demographic": "Shōnen",
-    "genres": ["Action", "Adventure", "Food/Cooking"],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Food/Cooking"
+    ],
     "rating": 4.2,
     "totalChapters": 396,
     "releaseDay": "Mon",
-    "latestChapter": { "number": 396, "title": "Chapter 396", "views": "950K", "dropTime": "Complete" },
+    "latestChapter": {
+      "number": 396,
+      "title": "Chapter 396",
+      "views": "950K",
+      "dropTime": "Complete"
+    },
     "isSimulpub": false,
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30701-QSgxXnFRe3kC.jpg",
@@ -33372,11 +33337,20 @@ const MANGA_DATABASE = [
     "altTitle": "Saihate no Paladin",
     "type": "Manga",
     "demographic": "Seinen",
-    "genres": ["Action", "Adventure", "Fantasy"],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
     "rating": 4.4,
     "totalChapters": 60,
     "releaseDay": "Thu",
-    "latestChapter": { "number": 60, "title": "Chapter 60", "views": "280K", "dropTime": "Live" },
+    "latestChapter": {
+      "number": 60,
+      "title": "Chapter 60",
+      "views": "280K",
+      "dropTime": "Live"
+    },
     "isSimulpub": true,
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx98578-wPQUCYQKdTzD.jpg",
@@ -33395,11 +33369,20 @@ const MANGA_DATABASE = [
     "altTitle": "Lodoss-tou Senki",
     "type": "Manga",
     "demographic": "Seinen",
-    "genres": ["Action", "Adventure", "Fantasy"],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
     "rating": 4.3,
     "totalChapters": 50,
     "releaseDay": "Sat",
-    "latestChapter": { "number": 50, "title": "Chapter 50", "views": "250K", "dropTime": "Complete" },
+    "latestChapter": {
+      "number": 50,
+      "title": "Chapter 50",
+      "views": "250K",
+      "dropTime": "Complete"
+    },
     "isSimulpub": false,
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx1217-oNtLuQ4V0l5F.jpg",
@@ -33418,11 +33401,21 @@ const MANGA_DATABASE = [
     "altTitle": "Fushigi Yuugi",
     "type": "Manga",
     "demographic": "Shōjo",
-    "genres": ["Action", "Adventure", "Fantasy", "Romance"],
-    "rating": 4.3,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Romance"
+    ],
+    "rating": 2.75,
     "totalChapters": 18,
-    "releaseDay": "Sat",
-    "latestChapter": { "number": 18, "title": "Chapter 18", "views": "500K", "dropTime": "Complete" },
+    "releaseDay": "Archive",
+    "latestChapter": {
+      "number": 18,
+      "title": "Chapter 18",
+      "views": "500K",
+      "dropTime": "Complete"
+    },
     "isSimulpub": false,
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30641-oGM2FLjPIMDR.jpg",
@@ -33441,11 +33434,20 @@ const MANGA_DATABASE = [
     "altTitle": "Saint Seiya: The Lost Canvas",
     "type": "Manga",
     "demographic": "Shōnen",
-    "genres": ["Action", "Adventure", "Fantasy"],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
     "rating": 4.4,
     "totalChapters": 224,
     "releaseDay": "Sat",
-    "latestChapter": { "number": 224, "title": "Chapter 224", "views": "1.2M", "dropTime": "Complete" },
+    "latestChapter": {
+      "number": 224,
+      "title": "Chapter 224",
+      "views": "1.2M",
+      "dropTime": "Complete"
+    },
     "isSimulpub": false,
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx1251-Rce7f80D8G7c.jpg",
@@ -33464,11 +33466,19 @@ const MANGA_DATABASE = [
     "altTitle": "Golgo 13",
     "type": "Manga",
     "demographic": "Seinen",
-    "genres": ["Action", "Military"],
-    "rating": 4.3,
+    "genres": [
+      "Action",
+      "Military"
+    ],
+    "rating": 3.35,
     "totalChapters": 207,
-    "releaseDay": "Sat",
-    "latestChapter": { "number": 207, "title": "Chapter 207", "views": "400K", "dropTime": "Live" },
+    "releaseDay": "Archive",
+    "latestChapter": {
+      "number": 207,
+      "title": "Chapter 207",
+      "views": "400K",
+      "dropTime": "Live"
+    },
     "isSimulpub": false,
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30093-I6CzVS3t3v2G.jpg",
@@ -33487,11 +33497,20 @@ const MANGA_DATABASE = [
     "altTitle": "Lupin III",
     "type": "Manga",
     "demographic": "Seinen",
-    "genres": ["Action", "Adventure", "Comedy"],
-    "rating": 4.3,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "rating": 3.55,
     "totalChapters": 130,
-    "releaseDay": "Sat",
-    "latestChapter": { "number": 130, "title": "Chapter 130", "views": "600K", "dropTime": "Complete" },
+    "releaseDay": "Archive",
+    "latestChapter": {
+      "number": 130,
+      "title": "Chapter 130",
+      "views": "600K",
+      "dropTime": "Complete"
+    },
     "isSimulpub": false,
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30094-iFJ7P5MRBG3h.jpg",
@@ -33510,11 +33529,19 @@ const MANGA_DATABASE = [
     "altTitle": "Grappler Baki",
     "type": "Manga",
     "demographic": "Shōnen",
-    "genres": ["Action", "Martial Arts"],
+    "genres": [
+      "Action",
+      "Martial Arts"
+    ],
     "rating": 4.3,
     "totalChapters": 539,
     "releaseDay": "Mon",
-    "latestChapter": { "number": 539, "title": "Chapter 539", "views": "1.8M", "dropTime": "Complete" },
+    "latestChapter": {
+      "number": 539,
+      "title": "Chapter 539",
+      "views": "1.8M",
+      "dropTime": "Complete"
+    },
     "isSimulpub": false,
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx1251-Rce7f80D8G7c.jpg",
@@ -33533,11 +33560,19 @@ const MANGA_DATABASE = [
     "altTitle": "Toukyou 卍 Revengers",
     "type": "Manga",
     "demographic": "Shōnen",
-    "genres": ["Action", "Drama"],
+    "genres": [
+      "Action",
+      "Drama"
+    ],
     "rating": 4.2,
     "totalChapters": 278,
     "releaseDay": "Wed",
-    "latestChapter": { "number": 278, "title": "Chapter 278", "views": "2.8M", "dropTime": "Complete" },
+    "latestChapter": {
+      "number": 278,
+      "title": "Chapter 278",
+      "views": "2.8M",
+      "dropTime": "Complete"
+    },
     "isSimulpub": false,
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx116589-KcQhJGWJqGXh.jpg",
@@ -33556,11 +33591,21 @@ const MANGA_DATABASE = [
     "altTitle": "Ranma ½",
     "type": "Manga",
     "demographic": "Shōnen",
-    "genres": ["Action", "Comedy", "Romance", "Martial Arts"],
+    "genres": [
+      "Action",
+      "Comedy",
+      "Romance",
+      "Martial Arts"
+    ],
     "rating": 4.4,
     "totalChapters": 407,
     "releaseDay": "Sat",
-    "latestChapter": { "number": 407, "title": "Chapter 407", "views": "2.0M", "dropTime": "Complete" },
+    "latestChapter": {
+      "number": 407,
+      "title": "Chapter 407",
+      "views": "2.0M",
+      "dropTime": "Complete"
+    },
     "isSimulpub": false,
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx2719-XsPR1VwJ2kAX.jpg",
@@ -33579,11 +33624,21 @@ const MANGA_DATABASE = [
     "altTitle": "Gintama",
     "type": "Manga",
     "demographic": "Shōnen",
-    "genres": ["Action", "Comedy", "Sci-Fi", "Samurai"],
-    "rating": 4.7,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Sci-Fi",
+      "Samurai"
+    ],
+    "rating": 3.1,
     "totalChapters": 704,
     "releaseDay": "Mon",
-    "latestChapter": { "number": 704, "title": "Chapter 704", "views": "3.5M", "dropTime": "Complete" },
+    "latestChapter": {
+      "number": 704,
+      "title": "Chapter 704",
+      "views": "3.5M",
+      "dropTime": "Complete"
+    },
     "isSimulpub": false,
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30681-3TzzKnu5tNmR.jpg",
@@ -33602,11 +33657,20 @@ const MANGA_DATABASE = [
     "altTitle": "Kaijuu 8-gou",
     "type": "Manga",
     "demographic": "Shōnen",
-    "genres": ["Action", "Sci-Fi", "Monsters"],
-    "rating": 4.4,
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "Monsters"
+    ],
+    "rating": 4.1,
     "totalChapters": 118,
     "releaseDay": "Thu",
-    "latestChapter": { "number": 118, "title": "Chapter 118", "views": "2.2M", "dropTime": "Live" },
+    "latestChapter": {
+      "number": 118,
+      "title": "Chapter 118",
+      "views": "2.2M",
+      "dropTime": "Live"
+    },
     "isSimulpub": true,
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx132029-o8fL2V9cWpIs.jpg",
@@ -33625,11 +33689,21 @@ const MANGA_DATABASE = [
     "altTitle": "Mashle",
     "type": "Manga",
     "demographic": "Shōnen",
-    "genres": ["Action", "Comedy", "Fantasy", "Magic"],
-    "rating": 4.2,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Fantasy",
+      "Magic"
+    ],
+    "rating": 3.5,
     "totalChapters": 162,
-    "releaseDay": "Fri",
-    "latestChapter": { "number": 162, "title": "Chapter 162", "views": "1.6M", "dropTime": "Complete" },
+    "releaseDay": "Archive",
+    "latestChapter": {
+      "number": 162,
+      "title": "Chapter 162",
+      "views": "1.6M",
+      "dropTime": "Complete"
+    },
     "isSimulpub": false,
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx132588-H1WsT8GmKqtP.jpg",
@@ -33648,11 +33722,20 @@ const MANGA_DATABASE = [
     "altTitle": "Akame ga Kill!",
     "type": "Manga",
     "demographic": "Shōnen",
-    "genres": ["Action", "Fantasy", "Dark Fantasy"],
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Dark Fantasy"
+    ],
     "rating": 4.1,
-    "totalChapters": 78,
-    "releaseDay": "Sat",
-    "latestChapter": { "number": 78, "title": "Chapter 78", "views": "1.4M", "dropTime": "Complete" },
+    "totalChapters": 141,
+    "releaseDay": "Archive",
+    "latestChapter": {
+      "number": 141,
+      "title": "Chapter 141",
+      "views": "1.4M",
+      "dropTime": "Synced 2026-12-12"
+    },
     "isSimulpub": false,
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx53390-UXqNrAFI93rk.jpg",
@@ -33663,7 +33746,8 @@ const MANGA_DATABASE = [
     "author": "Takahiro",
     "artist": "Tetsuya Tashiro",
     "synopsis": "Tatsumi, a young boy from a poor village, travels to the capital and finds himself recruited by Night Raid—a team of assassins fighting to topple a corrupt empire. In this world, death is never far away.",
-    "language": "ja"
+    "language": "ja",
+    "syncedAt": "2026-12-12T13:39:41.070Z"
   },
   {
     "id": "deadman-wonderland",
@@ -33671,11 +33755,20 @@ const MANGA_DATABASE = [
     "altTitle": "Deadman Wonderland",
     "type": "Manga",
     "demographic": "Shōnen",
-    "genres": ["Action", "Sci-Fi", "Horror"],
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "Horror"
+    ],
     "rating": 4.1,
-    "totalChapters": 58,
-    "releaseDay": "Sat",
-    "latestChapter": { "number": 58, "title": "Chapter 58", "views": "800K", "dropTime": "Complete" },
+    "totalChapters": 120,
+    "releaseDay": "Archive",
+    "latestChapter": {
+      "number": 120,
+      "title": "Chapter 120",
+      "views": "800K",
+      "dropTime": "Synced 2026-12-12"
+    },
     "isSimulpub": false,
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30664-3nwuRQ5NRZEW.jpg",
@@ -33686,7 +33779,8 @@ const MANGA_DATABASE = [
     "author": "Jinsei Kataoka",
     "artist": "Kazuma Kondou",
     "synopsis": "Framed for a massacre he didn't commit, middle-schooler Ganta is sent to Deadman Wonderland—a prison where inmates perform for spectators. He discovers he can weaponize his blood, drawing him into deadly arena battles.",
-    "language": "ja"
+    "language": "ja",
+    "syncedAt": "2026-12-12T13:39:42.407Z"
   },
   {
     "id": "i-am-a-hero",
@@ -33694,11 +33788,20 @@ const MANGA_DATABASE = [
     "altTitle": "Ore wa Hero da",
     "type": "Manga",
     "demographic": "Seinen",
-    "genres": ["Action", "Horror", "Post-Apocalyptic"],
-    "rating": 4.4,
+    "genres": [
+      "Action",
+      "Horror",
+      "Post-Apocalyptic"
+    ],
+    "rating": 2.1,
     "totalChapters": 22,
-    "releaseDay": "Sat",
-    "latestChapter": { "number": 22, "title": "Chapter 22", "views": "600K", "dropTime": "Complete" },
+    "releaseDay": "Archive",
+    "latestChapter": {
+      "number": 22,
+      "title": "Chapter 22",
+      "views": "600K",
+      "dropTime": "Complete"
+    },
     "isSimulpub": false,
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx55775-GwdixJxFoHZN.jpg",
@@ -33717,11 +33820,19 @@ const MANGA_DATABASE = [
     "altTitle": "Ginga Tetsudou 999",
     "type": "Manga",
     "demographic": "Shōnen",
-    "genres": ["Sci-Fi", "Adventure"],
+    "genres": [
+      "Sci-Fi",
+      "Adventure"
+    ],
     "rating": 4.4,
     "totalChapters": 112,
     "releaseDay": "Sat",
-    "latestChapter": { "number": 112, "title": "Chapter 112", "views": "500K", "dropTime": "Complete" },
+    "latestChapter": {
+      "number": 112,
+      "title": "Chapter 112",
+      "views": "500K",
+      "dropTime": "Complete"
+    },
     "isSimulpub": false,
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx1210-hn52pFDtChzc.jpg",
@@ -33740,11 +33851,20 @@ const MANGA_DATABASE = [
     "altTitle": "Mazinga Z",
     "type": "Manga",
     "demographic": "Shōnen",
-    "genres": ["Action", "Mecha", "Sci-Fi"],
+    "genres": [
+      "Action",
+      "Mecha",
+      "Sci-Fi"
+    ],
     "rating": 4.3,
     "totalChapters": 20,
     "releaseDay": "Sat",
-    "latestChapter": { "number": 20, "title": "Chapter 20", "views": "350K", "dropTime": "Complete" },
+    "latestChapter": {
+      "number": 20,
+      "title": "Chapter 20",
+      "views": "350K",
+      "dropTime": "Complete"
+    },
     "isSimulpub": false,
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx1247-oV1BZTV00pJi.jpg",
@@ -33763,11 +33883,20 @@ const MANGA_DATABASE = [
     "altTitle": "Tetsuwan Atom",
     "type": "Manga",
     "demographic": "Shōnen",
-    "genres": ["Action", "Sci-Fi", "Adventure"],
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "Adventure"
+    ],
     "rating": 4.4,
     "totalChapters": 23,
     "releaseDay": "Sat",
-    "latestChapter": { "number": 23, "title": "Chapter 23", "views": "700K", "dropTime": "Complete" },
+    "latestChapter": {
+      "number": 23,
+      "title": "Chapter 23",
+      "views": "700K",
+      "dropTime": "Complete"
+    },
     "isSimulpub": false,
     "isFeatured": false,
     "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx1223-o5oGOFr2wkRL.jpg",
@@ -33817,23 +33946,23 @@ const ALL_GENRE_TAGS = [
 const CAMPAIGN_PRESETS = {
   princess: {
     badge: "Featured Event",
-    title: "National Princess Day: Free Chapters & Passes",
-    desc: "Read featured romance and fantasy chapters for free, and claim event passes for your library.",
-    spotlightId: "mv-villainess-destiny",
+    title: "Romance & Shōjo Showcase: Official Guides & Releases",
+    desc: "Explore featured romance and villainess series with official licensed publisher links and series guides.",
+    spotlightId: "mv-al-109206",
     code: "PRINCESS50"
   },
   jumpfest: {
     badge: "Weekly Simulpub",
-    title: "Weekly Shonen Jump Releases",
-    desc: "Follow the latest weekly Shonen Jump chapters with synchronized release schedules.",
-    spotlightId: "mv-chrono-samurai",
+    title: "Weekly Shonen Release Tracker",
+    desc: "Follow weekly Shōnen release schedules, chapter counts, and authorized publisher platforms.",
+    spotlightId: "mv-al-30013",
     code: "JUMPZERO"
   },
   isekai: {
     badge: "Genre Spotlight",
-    title: "Fantasy & Isekai Showcase",
-    desc: "Explore top-rated fantasy, regression, and reincarnation manga and manhwa titles.",
-    spotlightId: "mv-void-hunter",
+    title: "Fantasy & Isekai Editorial Hub",
+    desc: "Explore top-rated fantasy, adventure, and dark fantasy manga and manhwa series.",
+    spotlightId: "mv-al-118586",
     code: "ISEKAI100"
   }
 };
@@ -35093,7 +35222,7 @@ async function openReader(mangaId, chapterNum = 1, mangadexChapterId = null) {
 
   updateReaderSEOMeta(manga, chapterNum);
 
-  // Resolve distinct chapter pages or PDF specifically for chapterNum (do NOT bleed between chapters)
+  // Resolve distinct chapter pages or local Creator Studio PDF specifically for chapterNum
   let activeChapterPdf = null;
   let activeChapterPages = null;
 
@@ -35108,42 +35237,6 @@ async function openReader(mangaId, chapterNum = 1, mangadexChapterId = null) {
     }
   }
 
-  // ── Try Supabase Cloud chapters for this specific chapter number
-  if (!activeChapterPages && !activeChapterPdf) {
-    try {
-      const sbChapters = await fetchSupabaseChapters(manga.id);
-      if (sbChapters) {
-        const sbCh = sbChapters.find(c => String(c.number) === String(chapterNum));
-        if (sbCh) {
-          if (sbCh.pageUrls && Array.isArray(sbCh.pageUrls) && sbCh.pageUrls.length > 0) {
-            activeChapterPages = sbCh.pageUrls;
-          } else if (Array.isArray(sbCh.pages) && sbCh.pages.length > 0) {
-            activeChapterPages = sbCh.pages;
-          } else if (sbCh.pdfUrl) {
-            activeChapterPdf = sbCh.pdfUrl;
-          }
-        }
-      }
-    } catch (e) {}
-  }
-
-  // ── Try PHP API chapters for this specific chapter number
-  if (!activeChapterPages && !activeChapterPdf) {
-    try {
-      const apiChapters = await fetchApiChapters(manga.id);
-      if (apiChapters) {
-        const apiCh = apiChapters.find(c => String(c.number) === String(chapterNum));
-        if (apiCh) {
-          if (apiCh.pages && Array.isArray(apiCh.pages) && apiCh.pages.length > 0) {
-            activeChapterPages = apiCh.pages;
-          } else if (apiCh.pdfUrl) {
-            activeChapterPdf = apiCh.pdfUrl;
-          }
-        }
-      }
-    } catch (e) {}
-  }
-
   if (activeChapterPages && activeChapterPages.length > 0) {
     manga.customPages = activeChapterPages;
     AppState.activeReader.totalPages = activeChapterPages.length;
@@ -35152,7 +35245,7 @@ async function openReader(mangaId, chapterNum = 1, mangadexChapterId = null) {
     manga.pdfData = activeChapterPdf;
   }
 
-  // Check if offline chapter is stored first
+  // Check if offline chapter is stored locally in IndexedDB
   try {
     const offlineCh = await MangaDB.getOfflineChapter(`${manga.id}-ch${chapterNum}`);
     if (offlineCh) {
@@ -35173,125 +35266,29 @@ async function openReader(mangaId, chapterNum = 1, mangadexChapterId = null) {
 
   document.getElementById("readerMangaTitle").textContent = manga.title;
 
-  // If we have a resolved chapterMap from the detail modal, use it
-  // Otherwise fall back to the passed-in mangadexChapterId
-  let resolvedChapterId = mangadexChapterId;
-  if (!resolvedChapterId && manga._chapterMap) {
-    resolvedChapterId = manga._chapterMap[String(chapterNum)];
-  }
-
-  // Fast direct chapter query from MangaDex if not in chapterMap
-  if (!resolvedChapterId && !manga.mangadexId && !manga.pdfData) {
-    try {
-      const searchRes = await fetch(`https://api.mangadex.org/manga?title=${encodeURIComponent(manga.title)}&limit=1`);
-      if (searchRes.ok) {
-        const searchJson = await searchRes.json();
-        if (searchJson.data && searchJson.data.length > 0) {
-          manga.mangadexId = searchJson.data[0].id;
-        }
-      }
-    } catch (e) {}
-  }
-
-  if (!resolvedChapterId && manga.mangadexId) {
-    try {
-      const directRes = await fetch(`https://api.mangadex.org/chapter?manga=${manga.mangadexId}&chapter=${encodeURIComponent(chapterNum)}&translatedLanguage[]=en&limit=10`);
-      if (directRes.ok) {
-        const directJson = await directRes.json();
-        if (directJson.data && directJson.data.length > 0) {
-          // Find chapter with real pages first
-          const internalCh = directJson.data.find(c => !c.attributes?.externalUrl && (c.attributes?.pages > 0));
-          const directCh = internalCh || directJson.data[0];
-          if (directCh.attributes?.externalUrl) {
-            window.open(directCh.attributes.externalUrl, "_blank", "noopener,noreferrer");
-            return;
-          }
-          resolvedChapterId = directCh.id;
-        }
-      }
-    } catch (e) {}
-  }
-
-  // If chapterMap is not yet loaded and this manga is from MangaDex, fetch it
-  if (!resolvedChapterId && manga.mangadexId) {
-    try {
-      if (!manga._chapterMap) {
-        const feedRes = await fetch(`https://api.mangadex.org/manga/${manga.mangadexId}/feed?translatedLanguage[]=en&limit=100&order[chapter]=asc`);
-        if (feedRes.ok) {
-          const feedJson = await feedRes.json();
-          manga._chapterMap = {};
-          manga._externalMap = {};
-          (feedJson.data || []).forEach(c => {
-            const num = c.attributes.chapter;
-            if (num) {
-              if (c.attributes.externalUrl) {
-                manga._externalMap[num] = c.attributes.externalUrl;
-              } else if (!manga._chapterMap[num]) {
-                manga._chapterMap[num] = c.id;
-              }
-            }
-          });
-        }
-      }
-      if (manga._externalMap && manga._externalMap[String(chapterNum)]) {
-        window.open(manga._externalMap[String(chapterNum)], "_blank", "noopener,noreferrer");
-        return;
-      }
-      if (manga._chapterMap) {
-        resolvedChapterId = manga._chapterMap[String(chapterNum)];
-      }
-    } catch (err) {
-      console.warn("Could not resolve MangaDex chapter:", err);
-    }
-  }
-
-  // Build chapter select from chapterMap keys if available, else use totalChapters
+  // Build chapter selector cleanly from verified catalog counts
   const select = document.getElementById("readerChapterSelect");
+  const totalChCount = Math.max(1, Number(manga.totalChapters) || 1);
   if (select) {
-    if (manga._chapterMap) {
-      const keys = Object.keys(manga._chapterMap).sort((a, b) => parseFloat(a) - parseFloat(b));
-      select.innerHTML = keys.map(ch =>
-        `<option value="${ch}" ${String(ch) === String(chapterNum) ? "selected" : ""}>Chapter ${ch}</option>`
-      ).join("");
+    if (Array.isArray(manga.chapters) && manga.chapters.length > 0) {
+      select.innerHTML = manga.chapters
+        .map(c => `<option value="${c.number}" ${String(c.number) === String(chapterNum) ? "selected" : ""}>Chapter ${c.number}</option>`)
+        .join("");
     } else {
-      select.innerHTML = Array.from({ length: manga.totalChapters }, (_, i) => i + 1)
+      select.innerHTML = Array.from({ length: totalChCount }, (_, i) => i + 1)
         .map(ch => `<option value="${ch}" ${ch == chapterNum ? "selected" : ""}>Chapter ${ch}</option>`)
         .join("");
     }
   }
 
   const slider = document.getElementById("pageScrubber");
-
-  // Show loading state in viewport immediately and reset scroll to top
   const viewport = document.getElementById("readerViewport");
   if (viewport) {
     viewport.scrollTop = 0;
-    viewport.innerHTML = `<div class="reader-pages-loading"><div class="chapter-spinner"></div><span>Loading chapter pages...</span></div>`;
   }
 
-  // Fetch real pages from MangaDex at-home server if we have a chapter ID
-  if (!manga.customPages && resolvedChapterId && !AppState.activeReader._offlinePages && !manga.pdfData) {
-    try {
-      const atHomeRes = await fetch(`https://api.mangadex.org/at-home/server/${resolvedChapterId}`);
-      if (atHomeRes.ok) {
-        const atHome = await atHomeRes.json();
-        const baseUrl = atHome.baseUrl;
-        const hash = atHome.chapter.hash;
-        const pageFiles = atHome.chapter.dataSaver || atHome.chapter.data;
-        if (pageFiles && pageFiles.length > 0) {
-          const subFolder = atHome.chapter.dataSaver ? "data-saver" : "data";
-          manga.customPages = pageFiles.map(p => `${baseUrl}/${subFolder}/${hash}/${p}`);
-          AppState.activeReader.totalPages = manga.customPages.length;
-        }
-      }
-    } catch (e) {
-      console.error("At-home fetch error:", e);
-    }
-  }
-
-  // If still no pages found, fall back to default preview pages with SVG
   if (!manga.customPages && !AppState.activeReader._offlinePages && !manga.pdfData) {
-    AppState.activeReader.totalPages = 8;
+    AppState.activeReader.totalPages = 1;
   }
 
   if (slider) {
@@ -35464,6 +35461,55 @@ async function renderPdfChapterCanvas(viewport, pdfUrl, manga) {
   }
 }
 
+function resolveOfficialPublisher(manga) {
+  const KODANSHA_IDS = new Set(["mv-al-87395","mv-al-118371","mv-al-98263","mv-al-86569","mv-al-107237","attack-on-titan","mv-al-86099","mv-al-94490","mv-al-53390","mv-al-86355","mv-al-169272","mv-al-33575","mv-al-86399","mv-al-101311","mv-al-30401","mv-al-106130","mv-al-54692","mv-al-122063","mv-al-86279","mv-al-105332","mv-al-99757","mv-al-135083","mv-al-47904","mv-al-97830","mv-al-43897","mv-al-41243","mv-al-85199","mv-al-99346","mv-al-125116","fairy-tail","heroic-legend-of-arslan","tokyo-revengers"]);
+  const MANGAUP_IDS = new Set(["mv-al-54875","mv-al-98741","mv-al-42854","mv-al-59211","mv-al-108946","mv-al-106176","mv-al-138928","mv-al-114531","mv-al-105865","mv-al-106531","mv-al-40010"]);
+  const COMIKEY_IDS = new Set(["mv-al-126399","mv-al-86265","mv-al-105641","mv-al-85898","mv-al-45805","mv-al-85533","mv-al-159142","mv-al-99758"]);
+  const VIZ_IDS = new Set(["mv-al-30583","mv-al-87510","fushigi-yugi","ranma-half"]);
+  const TAPAS_IDS = new Set(["mv-al-131128"]);
+
+  const isKodansha = KODANSHA_IDS.has(manga.id) || /attack on titan|shingeki|vinland|fairy tail|tokyo revengers|alita|gunnm|ghost in the shell|inuyashiki|parasyte|kiseijuu|gto|great teacher onizuka|inuyasha|ushio and tora|ushio to tora|a silent voice|grand blue|witch hat atelier|blue lock|blue period|the fable/i.test(manga.title);
+  const isViz = VIZ_IDS.has(manga.id) || /one-punch man|my hero academia|demon slayer|jujutsu kaisen|chainsaw man|bleach|naruto|frieren|claymore|dr\. stone|nausicaa|assassination classroom|promised neverland|jigokuraku|hell's paradise|sakamoto days|dandadan|spy x family|seven deadly sins|nanatsu no taizai|black clover|ranma|blue exorcist|ao no exorcist|kaiju no\. 8|mashle|goodnight punpun|pluto/i.test(manga.title);
+  const isDarkHorse = /mob psycho 100|berserk|gantz|hellsing|lone wolf and cub|blade of the immortal|cowboy bebop/i.test(manga.title);
+  const isYenPress = /soul eater|dungeon meshi|delicious in dungeon|to your eternity|heroic legend of arslan|arslan senki|faraway paladin|saihate no paladin|pandora hearts|monogatari|rascal does not dream|umineko/i.test(manga.title);
+  const isMangaUp = MANGAUP_IDS.has(manga.id);
+  const isComikey = COMIKEY_IDS.has(manga.id) || /kengan ashura/i.test(manga.title);
+  const isTapas = TAPAS_IDS.has(manga.id);
+  const isWebtoon = !isKodansha && !isViz && !isDarkHorse && !isYenPress && !isMangaUp && !isComikey && !isTapas && /manhwa|webtoon/i.test(manga.type || "");
+
+  let publisherName = "MangaPlus / Shueisha";
+  let publisherUrl = `https://mangaplus.shueisha.co.jp/search/result?keyword=${encodeURIComponent(manga.title)}`;
+
+  if (isKodansha) {
+    publisherName = "Kodansha / K-Manga";
+    publisherUrl = `https://kodansha.us/series/${encodeURIComponent(manga.title.toLowerCase().replace(/[^a-z0-9]+/g, '-'))}/`;
+  } else if (isDarkHorse) {
+    publisherName = "Dark Horse Comics";
+    publisherUrl = `https://www.darkhorse.com/Search/${encodeURIComponent(manga.title)}`;
+  } else if (isMangaUp) {
+    publisherName = "Square Enix / Manga UP!";
+    publisherUrl = `https://global.manga-up.com/`;
+  } else if (isComikey) {
+    publisherName = "Comikey Official";
+    publisherUrl = `https://comikey.com/search/?q=${encodeURIComponent(manga.title)}`;
+  } else if (isTapas) {
+    publisherName = "Tapas Official";
+    publisherUrl = `https://tapas.io/search?q=${encodeURIComponent(manga.title)}`;
+  } else if (isYenPress) {
+    publisherName = "Yen Press Official";
+    publisherUrl = `https://yenpress.com/search?q=${encodeURIComponent(manga.title)}`;
+  } else if (isViz) {
+    publisherName = "VIZ Media / Shonen Jump";
+    publisherUrl = `https://www.viz.com/search?search=${encodeURIComponent(manga.title)}`;
+  } else if (isWebtoon) {
+    publisherName = "WEBTOON Official";
+    publisherUrl = `https://www.webtoons.com/en/search?keyword=${encodeURIComponent(manga.title)}`;
+  }
+
+  const anilistUrl = manga.anilistId ? `https://anilist.co/manga/${encodeURIComponent(manga.anilistId)}` : null;
+  return { publisherName, publisherUrl, anilistUrl };
+}
+
 function renderReaderViewport() {
   const viewport = document.getElementById("readerViewport");
   if (!viewport) return;
@@ -35472,13 +35518,14 @@ function renderReaderViewport() {
   if (!manga) return;
   viewport.className = `reader-viewport-container reader-theme-${theme}`;
 
-  // Update page number label
+  const hasLivePages = (manga.customPages && manga.customPages.length > 0) || (AppState.activeReader._offlinePages && AppState.activeReader._offlinePages.length > 0);
+
   const pageLabel = document.getElementById("readerPageNumLabel");
-  if (pageLabel) pageLabel.textContent = `Page ${currentPage} / ${totalPages}`;
+  if (pageLabel) pageLabel.textContent = hasLivePages ? `Page ${currentPage} / ${totalPages}` : `Chapter ${chapterNumber}`;
 
   const breadcrumbPage = document.getElementById("readerBreadcrumbPageBadge");
   if (breadcrumbPage) {
-    breadcrumbPage.textContent = mode === "vertical" ? "All Pages" : `Page ${currentPage} / ${totalPages}`;
+    breadcrumbPage.textContent = !hasLivePages ? `Chapter ${chapterNumber} Tracker` : (mode === "vertical" ? "All Pages" : `Page ${currentPage} / ${totalPages}`);
   }
 
   const subbarTitle = document.getElementById("readerSubbarTitle");
@@ -35491,7 +35538,7 @@ function renderReaderViewport() {
   }
 
   const fill = document.getElementById("readerProgressFill");
-  if (fill) fill.style.width = `${Math.min(100, Math.round((currentPage / totalPages) * 100))}%`;
+  if (fill) fill.style.width = `${Math.min(100, Math.round((currentPage / Math.max(1, totalPages)) * 100))}%`;
 
   if (manga.pdfData) {
     renderPdfChapterCanvas(viewport, manga.pdfData, manga);
@@ -35527,91 +35574,50 @@ function renderReaderViewport() {
     </div>
   `;
 
-  const hasLivePages = (manga.customPages && manga.customPages.length > 0) || (AppState.activeReader._offlinePages && AppState.activeReader._offlinePages.length > 0);
-
-  // If no live image pages are available for this specific chapter, show an Official Release Bridge Card
-  const KODANSHA_IDS = new Set(["mv-al-87395","mv-al-118371","mv-al-98263","mv-al-86569","mv-al-107237","attack-on-titan","mv-al-86099","mv-al-94490","mv-al-53390","mv-al-86355","mv-al-169272","mv-al-33575","mv-al-86399","mv-al-101311","mv-al-30401","mv-al-106130","mv-al-54692","mv-al-122063","mv-al-86279","mv-al-105332","mv-al-99757","mv-al-135083","mv-al-47904","mv-al-97830","mv-al-43897","mv-al-41243","mv-al-85199","mv-al-99346","mv-al-125116","fairy-tail","heroic-legend-of-arslan","tokyo-revengers"]);
-  const MANGAUP_IDS = new Set(["mv-al-54875","mv-al-98741","mv-al-42854","mv-al-59211","mv-al-108946","mv-al-106176","mv-al-138928","mv-al-114531","mv-al-105865","mv-al-106531","mv-al-40010"]);
-  const COMIKEY_IDS = new Set(["mv-al-126399","mv-al-86265","mv-al-105641","mv-al-85898","mv-al-45805","mv-al-85533","mv-al-159142","mv-al-99758"]);
-  const VIZ_IDS = new Set(["mv-al-30583","mv-al-87510","fushigi-yugi","ranma-half"]);
-  const TAPAS_IDS = new Set(["mv-al-131128"]);
-
-  const isKodansha = KODANSHA_IDS.has(manga.id) || /attack on titan|shingeki|vinland|fairy tail|tokyo revengers|alita|gunnm|ghost in the shell|inuyashiki|parasyte|kiseijuu|gto|great teacher onizuka|inuyasha|ushio and tora|ushio to tora|a silent voice|grand blue|witch hat atelier|blue lock|blue period|the fable/i.test(manga.title);
-  const isViz = VIZ_IDS.has(manga.id) || /one-punch man|my hero academia|demon slayer|jujutsu kaisen|chainsaw man|bleach|naruto|frieren|claymore|dr\. stone|nausicaa|assassination classroom|promised neverland|jigokuraku|hell's paradise|sakamoto days|dandadan|spy x family|seven deadly sins|nanatsu no taizai|black clover|ranma|blue exorcist|ao no exorcist|kaiju no\. 8|mashle|goodnight punpun|pluto/i.test(manga.title);
-  const isDarkHorse = /mob psycho 100|berserk|gantz|hellsing|lone wolf and cub|blade of the immortal|cowboy bebop/i.test(manga.title);
-  const isYenPress = /soul eater|dungeon meshi|delicious in dungeon|to your eternity|heroic legend of arslan|arslan senki|faraway paladin|saihate no paladin|pandora hearts|monogatari|rascal does not dream|umineko/i.test(manga.title);
-  const isMangaUp = MANGAUP_IDS.has(manga.id);
-  const isComikey = COMIKEY_IDS.has(manga.id) || /kengan ashura/i.test(manga.title);
-  const isTapas = TAPAS_IDS.has(manga.id);
-  const isWebtoon = !isKodansha && !isViz && !isDarkHorse && !isYenPress && !isMangaUp && !isComikey && !isTapas && /manhwa|webtoon/i.test(manga.type || "");
-
-  let publisherName = "MangaPlus / Shueisha";
-  let publisherUrl = `https://mangaplus.shueisha.co.jp/search/result?keyword=${encodeURIComponent(manga.title)}`;
-
-  if (isKodansha) {
-    publisherName = "Kodansha / K-Manga";
-    publisherUrl = `https://kodansha.us/series/${encodeURIComponent(manga.title.toLowerCase().replace(/[^a-z0-9]+/g, '-'))}/`;
-  } else if (isDarkHorse) {
-    publisherName = "Dark Horse Comics";
-    publisherUrl = `https://www.darkhorse.com/Search/${encodeURIComponent(manga.title)}`;
-  } else if (isMangaUp) {
-    publisherName = "Square Enix / Manga UP!";
-    publisherUrl = `https://global.manga-up.com/`;
-  } else if (isComikey) {
-    publisherName = "Comikey Official";
-    publisherUrl = `https://comikey.com/search/?q=${encodeURIComponent(manga.title)}`;
-  } else if (isTapas) {
-    publisherName = "Tapas Official";
-    publisherUrl = `https://tapas.io/search?q=${encodeURIComponent(manga.title)}`;
-  } else if (isYenPress) {
-    publisherName = "Yen Press / Square Enix";
-    publisherUrl = `https://yenpress.com/search?q=${encodeURIComponent(manga.title)}`;
-  } else if (isViz) {
-    publisherName = "VIZ Media / Shonen Jump";
-    publisherUrl = `https://www.viz.com/search?search=${encodeURIComponent(manga.title)}`;
-  } else if (isWebtoon) {
-    publisherName = "WEBTOON / Official Manhwa";
-    publisherUrl = `https://www.webtoons.com/en/search?keyword=${encodeURIComponent(manga.title)}`;
-  }
+  const { publisherName, publisherUrl, anilistUrl } = resolveOfficialPublisher(manga);
+  const secondaryActionHtml = anilistUrl
+    ? `<a class="btn-bridge-secondary" href="${anilistUrl}" target="_blank" rel="noopener noreferrer">View Metadata on AniList ↗</a>`
+    : `<button type="button" class="btn-bridge-secondary" onclick="toggleCardFavorite(event, '${manga.id}')">Save Series to Library</button>`;
 
   const officialBridgeHtml = !hasLivePages ? `
     <div class="reader-official-bridge-card">
       <div class="bridge-card-icon">
         <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
       </div>
-      <span class="bridge-tag">OFFICIAL CHAPTER RELEASE</span>
+      <span class="bridge-tag">OFFICIAL LICENSED RELEASE</span>
       <h2 class="bridge-title">${escapeHtml(manga.title)} — Chapter ${chapterNumber}</h2>
-      <p class="bridge-desc">This chapter is distributed via official licensed publisher feeds (${publisherName}). You can read the official high-resolution release directly on the authorized publisher platform.</p>
+      <p class="bridge-desc">Managaa respects creator and publisher rights by directing readers to authorized licensed platforms. Read Chapter ${chapterNumber} officially on ${publisherName} and track your progress here.</p>
       <div class="bridge-actions">
         <a class="btn-bridge-read" href="${publisherUrl}" target="_blank" rel="noopener noreferrer">
-          Read Official Chapter on ${publisherName} →
+          Read on ${publisherName} →
         </a>
-        <a class="btn-bridge-secondary" href="https://www.google.com/search?q=${encodeURIComponent(manga.title + ' chapter ' + chapterNumber + ' read online')}" target="_blank" rel="noopener noreferrer">
-          Search Community Scans ↗
-        </a>
+        ${secondaryActionHtml}
       </div>
       <div class="bridge-meta-note">
-        <span>Verified Official Index • Managaa Fast Reader</span>
+        <span>Official Publisher Hub • Progress Saved in Local Tracker</span>
       </div>
     </div>
   ` : "";
 
-  if (mode === "vertical") {
-    // Mode 1: Continuous Webtoon Scroll (Seamless, Eleceed/Webtoons style)
+  const livePagesHtml = hasLivePages
+    ? Array.from({ length: totalPages }, (_, i) => {
+        const pageNum = i + 1;
+        const pageSrc = getReaderPageSrc(manga, chapterNumber, pageNum, totalPages);
+        return `
+          <div class="reader-page-card">
+            <img class="manga-page-img" src="${pageSrc}" alt="Page ${pageNum}" loading="lazy" referrerpolicy="no-referrer"/>
+            <div class="reader-page-pill">Page ${pageNum} / ${totalPages}</div>
+          </div>
+        `;
+      }).join("")
+    : "";
+
+  if (mode === "vertical" || !hasLivePages) {
     viewport.innerHTML = `
       <div class="reader-viewport-vertical">
         ${quickNavHtml}
         ${officialBridgeHtml}
-        ${Array.from({ length: totalPages }, (_, i) => {
-          const pageNum = i + 1;
-          const pageSrc = getReaderPageSrc(manga, chapterNumber, pageNum, totalPages);
-          return `
-            <div class="reader-page-card">
-              <img class="manga-page-img" src="${pageSrc}" alt="Page ${pageNum}" loading="lazy" referrerpolicy="no-referrer"/>
-              <div class="reader-page-pill">Page ${pageNum} / ${totalPages}</div>
-            </div>
-          `;
-        }).join("")}
+        ${livePagesHtml}
 
         <!-- Screen 4 Chapter Climax / Milestone Completed Card (Stitch design system) -->
         <div class="reader-climax-card reader-milestone-card">
@@ -36642,8 +36648,8 @@ function renderSeriesPage(manga) {
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
       </div>
       <div class="schedule-text-wrap">
-        <div class="schedule-headline">Official Release Schedule & Research Data</div>
-        <div id="seriesScheduleNote" class="schedule-subline">Analyzing latest chapter updates from MangaDex network...</div>
+        <div class="schedule-headline">Official Publisher Release Schedule & Catalog Tracker</div>
+        <div id="seriesScheduleNote" class="schedule-subline">Loading official publisher schedule & chapter index...</div>
       </div>
     </div>
 
@@ -36651,7 +36657,7 @@ function renderSeriesPage(manga) {
     <div class="series-chapters-section">
       <div class="chapters-header-bar">
         <div class="chapters-heading-wrap">
-          <h2 class="chapters-section-title">Official Chapters & Episodes</h2>
+          <h2 class="chapters-section-title">Indexed Chapters & Official Releases</h2>
           <span id="seriesChapterCounterBadge" class="chapter-count-tag">Loading...</span>
         </div>
 
@@ -36677,7 +36683,7 @@ function renderSeriesPage(manga) {
       <div id="seriesChapterGrid" class="series-chapter-grid">
         <div class="chapter-grid-loading">
           <div class="chapter-spinner"></div>
-          <span>Fetching official chapters from MangaDex...</span>
+          <span>Building chapter release directory...</span>
         </div>
       </div>
 
@@ -36685,32 +36691,36 @@ function renderSeriesPage(manga) {
       <div id="seriesChapterPagination" class="series-chapter-pagination"></div>
     </div>
 
-    <!-- Semantic SEO Reading Guide (Intro, H3 Body, Bullet Facts, Conclusion & CTA) -->
-    <article class="series-seo-guide" aria-label="Reading Guide">
-      <h2>How to Read ${safeTitle} ${escapeHtml(manga.type)} Online Free</h2>
+    <!-- Semantic SEO & Editorial Reading Guide -->
+    ${(() => {
+      const { publisherName, publisherUrl, anilistUrl } = resolveOfficialPublisher(manga);
+      return `<article class="series-seo-guide" aria-label="Editorial Series Guide">
+      <h2>About ${safeTitle} (${escapeHtml(manga.type)} Guide &amp; Official Releases)</h2>
       <p>
-        If you want to <strong>read ${safeTitle} online free</strong>, Managaa provides a fast, distraction-free reader with ${manga.totalChapters} indexed chapters. Created by ${safeAuthor}${manga.artist && manga.artist !== manga.author ? ` with art by ${safeArtist}` : ""}, this ${escapeHtml(manga.demographic)} ${escapeHtml(manga.type.toLowerCase())} blends ${manga.genres.slice(0, 3).map(g => escapeHtml(g)).join(", ")} themes into a gripping story.
+        <strong>${safeTitle}</strong> is a ${escapeHtml(manga.demographic)} ${escapeHtml(manga.type.toLowerCase())} created by ${safeAuthor}${manga.artist && manga.artist !== manga.author ? ` with artwork by ${safeArtist}` : ""}. Featuring themes of ${manga.genres.slice(0, 3).map(g => escapeHtml(g)).join(", ")}, the series currently has ${resolvedTotalCh} indexed chapters tracked on Managaa.
       </p>
 
       <h3>${safeTitle} Key Series Details</h3>
       <ul>
         <li><strong>Format &amp; Demographic:</strong> ${escapeHtml(manga.type)} • ${escapeHtml(manga.demographic)}</li>
-        <li><strong>Status:</strong> ${isOngoing ? "Ongoing Simulpub Schedule" : "Completed Series Archive"}</li>
+        <li><strong>Release Status:</strong> ${isOngoing ? "Ongoing Weekly Serialization" : "Completed Series Archive"}</li>
+        <li><strong>Official Publisher Platform:</strong> <a href="${publisherUrl}" target="_blank" rel="noopener noreferrer">${escapeHtml(publisherName)} ↗</a></li>
         <li><strong>Reader Rating:</strong> ★ ${manga.rating} / 5 across ${resolvedTotalCh} chapters</li>
         <li><strong>Genres &amp; Themes:</strong> ${manga.genres.map(g => escapeHtml(g)).join(", ")}</li>
       </ul>
 
-      <h3>Tips for the Best Reading Experience</h3>
+      <h3>How to Follow ${safeTitle} Legally &amp; Track Progress</h3>
       <ol>
-        <li>Choose <strong>Vertical Webtoon</strong> or <strong>Right-to-Left</strong> mode inside the reader toolbar to match your screen.</li>
-        <li>Save chapters offline with one tap so you can continue reading ${safeTitle} anywhere with zero buffering.</li>
-        <li>Add ${safeTitle} to your personal shelf to resume right from your last read page.</li>
+        <li>Open the <a href="${publisherUrl}" target="_blank" rel="noopener noreferrer">official ${escapeHtml(publisherName)} release page</a> to support the creators with licensed chapters.</li>
+        <li>Save <strong>${safeTitle}</strong> to your personal Managaa shelf to keep track of read chapters offline in your browser.</li>
+        <li>Explore curated recommendations and genre tags below to discover similar serialized stories.${anilistUrl ? ` Cross-reference full publication metadata on <a href="${anilistUrl}" target="_blank" rel="noopener noreferrer">AniList ↗</a>.` : ""}</li>
       </ol>
 
       <div class="series-cta-row" style="margin-top:12px;">
-        <button type="button" class="btn-primary-glow" onclick="openReader('${manga.id}', 1)">Read ${safeTitle} Chapter 1</button>
-        <button type="button" class="btn-shelf-trigger" onclick="openContactModal()">Report Missing Chapter</button>
-      </div>
+        <a class="btn-primary-glow" href="${publisherUrl}" target="_blank" rel="noopener noreferrer" style="text-decoration:none; display:inline-flex; align-items:center;">Read on ${escapeHtml(publisherName)} ↗</a>
+        <button type="button" class="btn-shelf-trigger" onclick="openReader('${manga.id}', 1)">Open Chapter Tracker</button>
+      </div>`;
+    })()}
 
       <div class="series-faq-ssr" style="margin-top:16px;">
         <h3>Frequently Asked Questions</h3>
@@ -36757,124 +36767,38 @@ async function _fetchAndRenderSeriesChapters(manga) {
   const totalChLabel = document.getElementById("seriesTotalChLabel");
   if (!grid) return;
 
-  let allChapters = [];
+  const normalizedChapters = [];
+  const { publisherName } = resolveOfficialPublisher(manga);
 
-  if (manga._cachedChapters && manga._cachedChapters.length > 0) {
-    allChapters = manga._cachedChapters;
-  } else {
-    if (!manga.mangadexId && !manga.pdfData) {
-      try {
-        const sRes = await fetch(`https://api.mangadex.org/manga?title=${encodeURIComponent(manga.title)}&limit=1`);
-        if (sRes.ok) {
-          const sJson = await sRes.json();
-          if (sJson.data && sJson.data.length > 0) {
-            manga.mangadexId = sJson.data[0].id;
-          }
-        }
-      } catch (e) {}
-    }
-
-    if (manga.mangadexId) {
-      try {
-        let offset = 0;
-        const limit = 100;
-        while (true) {
-        const url = `https://api.mangadex.org/manga/${manga.mangadexId}/feed?translatedLanguage[]=en&order[chapter]=asc&limit=${limit}&offset=${offset}&contentRating[]=safe&contentRating[]=suggestive&contentRating[]=erotica&contentRating[]=pornographic`;
-        const res = await fetch(url);
-        if (!res.ok) break;
-        const data = await res.json();
-        const batch = data.data || [];
-        allChapters.push(...batch);
-        if (batch.length < limit || allChapters.length >= data.total) break;
-        offset += limit;
-        if (offset >= 500) break;
-        await new Promise(r => setTimeout(r, 150));
-      }
-      manga._cachedChapters = allChapters;
-    } catch (e) {
-      console.warn("MangaDex feed error:", e);
-    }
-  }
-}
-
-  // If MangaDex returned chapters, format them
-  // Otherwise generate official catalog chapters from manga.totalChapters
-  let normalizedChapters = [];
-
-  if (allChapters.length > 0) {
-    // Keep 1 chapter entry per chapter number
-    const seenNumbers = new Set();
-    const chapterMap = {};
-    const externalMap = {};
-
-    // Sort chapters so non-external chapters with real pages come first!
-    allChapters.sort((a, b) => {
-      const aHasPages = (!a.attributes.externalUrl && (a.attributes.pages > 0)) ? 1 : 0;
-      const bHasPages = (!b.attributes.externalUrl && (b.attributes.pages > 0)) ? 1 : 0;
-      return bHasPages - aHasPages;
-    });
-
-    allChapters.forEach(ch => {
-      const num = ch.attributes.chapter;
-      if (num && !seenNumbers.has(num)) {
-        seenNumbers.add(num);
-        if (ch.attributes.externalUrl) {
-          externalMap[num] = ch.attributes.externalUrl;
-        } else {
-          chapterMap[num] = ch.id;
-        }
-        normalizedChapters.push({
-          id: ch.id,
-          number: num,
-          volume: ch.attributes.volume || "1",
-          title: ch.attributes.title || `Chapter ${num}`,
-          publishAt: ch.attributes.publishAt,
-          pages: ch.attributes.pages || 0,
-          externalUrl: ch.attributes.externalUrl || null,
-          isOfficial: true
-        });
-      }
-    });
-    manga._chapterMap = chapterMap;
-    manga._externalMap = externalMap;
-  }
-
-  // ── NEW: Try Supabase cloud chapters
-  try {
-    const sbChapters = await fetchSupabaseChapters(manga.id);
-    if (sbChapters && sbChapters.length > 0) {
-      const existingNums = new Set(normalizedChapters.map(c => String(c.number)));
-      sbChapters.forEach(sc => {
-        if (!existingNums.has(String(sc.number))) {
-          existingNums.add(String(sc.number));
-          normalizedChapters.push({
-            id: sc.id,
-            number: String(sc.number),
-            volume: String(Math.ceil((parseFloat(sc.number) || 1) / 15) || 1),
-            title: sc.title || `Chapter ${sc.number}`,
-            publishAt: null,
-            pages: sc.pages || 1,
-            externalUrl: null,
-            isOfficial: true
-          });
-        }
+  // Build chapter entries from local Creator Studio chapters or verified catalog chapter totals
+  if (Array.isArray(manga.chapters) && manga.chapters.length > 0) {
+    manga.chapters.forEach((c, idx) => {
+      const chNum = c.number || (idx + 1);
+      normalizedChapters.push({
+        id: `studio-ch-${chNum}`,
+        number: String(chNum),
+        volume: String(Math.ceil((parseFloat(chNum) || 1) / 15) || 1),
+        title: c.title || `Chapter ${chNum}`,
+        publishAt: c.publishAt || null,
+        pages: Array.isArray(c.pages) ? c.pages.length : 1,
+        externalUrl: null,
+        isOfficial: true
       });
-    }
-  } catch (e) {}
-
-  // If no chapters from MangaDex or Supabase, generate structured official chapters from totalChapters
-  if (normalizedChapters.length === 0) {
-    const total = manga.totalChapters || 12;
+    });
+  } else {
+    const total = Math.max(1, Number(manga.totalChapters) || 1);
     for (let i = 1; i <= total; i++) {
       const volNum = Math.ceil(i / 15);
+      const isLatest = manga.latestChapter && Number(manga.latestChapter.number) === i;
       normalizedChapters.push({
-        id: `local-ch-${i}`,
+        id: `catalog-ch-${i}`,
         number: String(i),
         volume: String(volNum),
-        title: `Chapter ${i}`,
-        publishAt: null,
-        pages: 8,
+        title: (isLatest && manga.latestChapter.title) ? manga.latestChapter.title : `Chapter ${i}`,
+        publishAt: (isLatest && manga.syncedAt) ? manga.syncedAt : null,
+        pages: 0,
         externalUrl: null,
+        publisherName,
         isOfficial: true
       });
     }
@@ -37744,7 +37668,7 @@ function triggerLiveFeedSync() {
 }
 
 // ==========================================================================
-// 14. INTERACTIVE BOT SCANNER CONSOLE & AUTO-SYNC ENGINE
+// 14. CATALOG SYNC TELEMETRY & DIAGNOSTICS CONSOLE
 // ==========================================================================
 let autoSyncInterval = null;
 
@@ -37753,7 +37677,7 @@ function closeBotScanner() {
   if (modal) modal.classList.remove("open");
 }
 
-function runInteractiveBotScan() {
+async function runInteractiveBotScan() {
   const modal = document.getElementById("botScannerModal");
   const terminal = document.getElementById("botTerminalOutput");
   const statusEl = document.getElementById("botScanStatus");
@@ -37761,74 +37685,48 @@ function runInteractiveBotScan() {
 
   terminal.innerHTML = "";
   modal.classList.add("open");
+  statusEl.textContent = "Reading live sync-log.json...";
 
-  const lines = [
-    "[Bot] Initializing Managaa Ingestion Engine v3.0...",
-    "[Bot] Establishing secure TLS connection to Tokyo Simulpub endpoints...",
-    "[Bot] Polling public RSS feeds: MangaPlus, MangaDex, Webtoon Canvas...",
-    "[Bot] HTTP 200 OK — Received 24 syndication payloads.",
-    "[Bot +] Ingested: 'Chrono Blade: 10,000 Slash Paradox' → Chapter 125 (Tokyo Sync)!",
-    "[Bot +] Ingested: 'Shadow Sovereign: Planar Gate' → Chapter 46 (Live Drop)!",
-    "[Bot] Storing chapter assets in IndexedDB 'offline_chapters'...",
-    "[Bot] Re-building Web Worker inverted index (completed in 0.4ms)...",
-    "[Bot] ✅ SYNC COMPLETE: Catalog updated. Zero errors."
-  ];
+  const appendLine = (text) => {
+    const lineDiv = document.createElement("div");
+    lineDiv.className = "terminal-line";
+    lineDiv.innerHTML = `<span style="color:#38bdf8;">❯</span> ${escapeHtml(text)}`;
+    terminal.appendChild(lineDiv);
+    terminal.scrollTop = terminal.scrollHeight;
+  };
 
-  let currentLine = 0;
-  statusEl.textContent = "Connecting to feeds...";
+  appendLine("[Sync] Inspecting automated GitHub Actions -> AniList catalog telemetry...");
+  appendLine(`[Sync] Active verified catalog titles in bundle: ${MANGA_DATABASE.length}`);
 
-  const interval = setInterval(() => {
-    if (currentLine < lines.length) {
-      const lineDiv = document.createElement("div");
-      lineDiv.className = "terminal-line";
-      lineDiv.innerHTML = `<span style="color:#38bdf8;">❯</span> ${lines[currentLine]}`;
-      terminal.appendChild(lineDiv);
-      terminal.scrollTop = terminal.scrollHeight;
-      currentLine++;
-
-      if (currentLine === 4) statusEl.textContent = "Ingesting new chapter drops...";
-      if (currentLine === lines.length) {
-        statusEl.textContent = "✅ Sync Finished!";
-        clearInterval(interval);
-
-        // Update real database
-        const chrono = MANGA_DATABASE.find(m => m.id === "mv-chrono-samurai");
-        if (chrono) {
-          chrono.latestChapter.number = 125;
-          chrono.latestChapter.title = "The Dimension God's Awakening";
-          chrono.latestChapter.dropTime = "Just Now (Bot Ingested)";
-          chrono.totalChapters = 125;
-        }
-
-        const lastSync = document.getElementById("botLastSyncLabel");
-        if (lastSync) lastSync.textContent = `Monitoring 24+ feeds • Last sync: ${new Date().toLocaleTimeString()}`;
-
-        renderSimulpubGrid();
-        renderCatalog();
-        showToast("Bot ingestion complete. New chapter drops live in catalog.", "success");
+  try {
+    const res = await fetch("/sync-log.json", { cache: "no-store" });
+    if (res.ok) {
+      const log = await res.json();
+      appendLine(`[Sync] Last automated run: ${log.timestamp || "Unknown"}`);
+      appendLine(`[Sync] Pipeline source: ${log.distributionEngine || "AniList GraphQL API"} (${log.pipelineStatus || "active"})`);
+      appendLine(`[Sync] Titles added in last run: ${log.titlesAdded ?? 0} | Chapters updated: ${log.chaptersUpdated ?? 0}`);
+      appendLine(`[Sync] Total catalog verified: ${log.totalCatalogSize || MANGA_DATABASE.length}`);
+      appendLine("[Sync] Status: Healthy — zero client-side scraping; static pages & sitemaps aligned.");
+      statusEl.textContent = "Catalog Telemetry Verified";
+      const lastSync = document.getElementById("botLastSyncLabel");
+      if (lastSync && log.timestamp) {
+        lastSync.textContent = `AniList Auto-Sync • Last pipeline run: ${new Date(log.timestamp).toLocaleDateString()}`;
       }
+    } else {
+      appendLine(`[Sync] HTTP ${res.status} loading /sync-log.json; using local catalog snapshot (${MANGA_DATABASE.length} series).`);
+      statusEl.textContent = "Snapshot Ready";
     }
-  }, 350);
-}
-
-function toggleAutoSync(enabled) {
-  if (typeof setInterval !== "function" || typeof clearInterval !== "function") return;
-  if (enabled) {
-    autoSyncInterval = setInterval(() => {
-      // Background silent auto-poll
-      if (typeof document !== "undefined") {
-        const lastSync = document.getElementById("botLastSyncLabel");
-        if (lastSync) lastSync.textContent = `Monitoring 24+ feeds • Auto-polled: ${new Date().toLocaleTimeString()}`;
-      }
-    }, 60000);
-  } else {
-    if (autoSyncInterval) clearInterval(autoSyncInterval);
+  } catch (err) {
+    appendLine(`[Sync] Offline mode — serving ${MANGA_DATABASE.length} cached series cleanly.`);
+    statusEl.textContent = "Offline Mode";
   }
 }
 
-// Auto-start auto-sync in browser
-if (typeof window !== "undefined") {
-  toggleAutoSync(true);
+function toggleAutoSync(enabled) {
+  if (autoSyncInterval) {
+    clearInterval(autoSyncInterval);
+    autoSyncInterval = null;
+  }
 }
 
 // ==========================================================================

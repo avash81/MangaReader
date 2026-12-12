@@ -5,10 +5,7 @@ Thumbs.db
 .env
 .env.local
 .vercel
-.github/
 
-# Internal research, logs and scratch scripts
+# Internal research and scratch scripts
 RESEARCH_AND_SPECIFICATION.md
-sync-log.json
-manga-bot.js
 /workflows/
