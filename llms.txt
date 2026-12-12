@@ -12,4 +12,5 @@ Managaa indexes 1,061 curated Manga (Japan), Manhwa (Korea), and Manhua (China) 
 - Privacy Policy: https://www.managaa.website/privacy
 - Terms of Service: https://www.managaa.website/terms
 - DMCA Copyright Policy: https://www.managaa.website/dmca
-- Full XML Sitemap (1,067 URLs): https://www.managaa.website/sitemap.xml
+- Full XML Sitemap (1,068 URLs): https://www.managaa.website/sitemap.xml
+- Segmented Sitemap Index (100-URL Category Batches): https://www.managaa.website/sitemap-index.xml

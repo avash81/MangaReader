@@ -48,40 +48,87 @@ console.log(`Loaded ${db.length} manga titles from MANGA_DATABASE.`);
 const baseUrl = 'https://www.managaa.website';
 const today = new Date().toISOString().split('T')[0];
 
-const xml = [];
-xml.push('<?xml version="1.0" encoding="UTF-8"?>');
-xml.push('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">');
-
-// Homepage & Trust/AdSense Static Pages
-xml.push('  <url>');
-xml.push(`    <loc>${baseUrl}/</loc>`);
-xml.push(`    <lastmod>${today}</lastmod>`);
-xml.push('    <changefreq>daily</changefreq>');
-xml.push('    <priority>1.0</priority>');
-xml.push('  </url>');
-
-for (const staticPath of ['/directory', '/about', '/contact', '/privacy', '/terms', '/dmca']) {
-  xml.push('  <url>');
-  xml.push(`    <loc>${baseUrl}${staticPath}</loc>`);
-  xml.push(`    <lastmod>${today}</lastmod>`);
-  xml.push(`    <changefreq>${staticPath === '/directory' ? 'daily' : 'monthly'}</changefreq>`);
-  xml.push(`    <priority>${staticPath === '/directory' ? '0.9' : '0.5'}</priority>`);
-  xml.push('  </url>');
+function formatUrlEntry(loc, changefreq, priority) {
+  return [
+    '  <url>',
+    `    <loc>${loc}</loc>`,
+    `    <lastmod>${today}</lastmod>`,
+    `    <changefreq>${changefreq}</changefreq>`,
+    `    <priority>${priority}</priority>`,
+    '  </url>',
+  ].join('\n');
 }
 
-// Real individual manga series canonical URLs
+function writeUrlset(filePath, entries) {
+  const content = [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    ...entries,
+    '</urlset>',
+    '',
+  ].join('\n');
+  fs.writeFileSync(filePath, content, 'utf8');
+}
+
+const coreEntries = [
+  formatUrlEntry(`${baseUrl}/`, 'daily', '1.0'),
+  ...['/directory', '/about', '/contact', '/privacy', '/terms', '/dmca'].map((staticPath) =>
+    formatUrlEntry(`${baseUrl}${staticPath}`, staticPath === '/directory' ? 'daily' : 'monthly', staticPath === '/directory' ? '0.9' : '0.5')
+  ),
+];
+
+const seenSlugs = new Set();
+const mangaByType = { Manga: [], Manhwa: [], Manhua: [] };
+const allMangaEntries = [];
+
 for (const manga of db) {
   const slug = encodeURIComponent(manga.slug || manga.id);
-  const loc = `${baseUrl}/manga/${slug}`;
-  xml.push('  <url>');
-  xml.push(`    <loc>${loc}</loc>`);
-  xml.push(`    <lastmod>${today}</lastmod>`);
-  xml.push('    <changefreq>weekly</changefreq>');
-  xml.push('    <priority>0.8</priority>');
-  xml.push('  </url>');
+  if (seenSlugs.has(slug)) continue;
+  seenSlugs.add(slug);
+  const entry = formatUrlEntry(`${baseUrl}/manga/${slug}`, 'weekly', '0.8');
+  allMangaEntries.push(entry);
+  const bucket = mangaByType[manga.type] ? manga.type : 'Manga';
+  mangaByType[bucket].push(entry);
 }
 
-xml.push('</urlset>');
+// 1. Primary flat sitemap.xml (all URLs)
+const allEntries = [...coreEntries, ...allMangaEntries];
+writeUrlset(sitemapPath, allEntries);
+console.log(`Successfully generated sitemap.xml with ${allEntries.length} URLs at ${sitemapPath}`);
 
-fs.writeFileSync(sitemapPath, xml.join('\n') + '\n', 'utf8');
-console.log(`Successfully generated sitemap.xml with ${db.length + 1} URLs at ${sitemapPath}`);
+// 2. Segmented sub-sitemaps (<= 100 URLs each) + sitemap-index.xml
+const subDir = path.join(__dirname, '..', 'sitemaps');
+if (!fs.existsSync(subDir)) fs.mkdirSync(subDir, { recursive: true });
+
+const childSitemaps = [];
+const writeChild = (filename, entries) => {
+  writeUrlset(path.join(subDir, filename), entries);
+  childSitemaps.push({ url: `${baseUrl}/sitemaps/${filename}`, count: entries.length });
+};
+
+writeChild('core.xml', coreEntries);
+if (mangaByType.Manhwa.length) writeChild('manhwa.xml', mangaByType.Manhwa);
+if (mangaByType.Manhua.length) writeChild('manhua.xml', mangaByType.Manhua);
+
+const CHUNK_SIZE = 100;
+for (let i = 0; i < mangaByType.Manga.length; i += CHUNK_SIZE) {
+  const chunk = mangaByType.Manga.slice(i, i + CHUNK_SIZE);
+  const num = String(Math.floor(i / CHUNK_SIZE) + 1).padStart(2, '0');
+  writeChild(`manga-${num}.xml`, chunk);
+}
+
+const indexPath = path.join(__dirname, '..', 'sitemap-index.xml');
+const indexXml = [
+  '<?xml version="1.0" encoding="UTF-8"?>',
+  '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+  ...childSitemaps.map((c) => [
+    '  <sitemap>',
+    `    <loc>${c.url}</loc>`,
+    `    <lastmod>${today}</lastmod>`,
+    '  </sitemap>',
+  ].join('\n')),
+  '</sitemapindex>',
+  '',
+].join('\n');
+fs.writeFileSync(indexPath, indexXml, 'utf8');
+console.log(`Generated sitemap-index.xml with ${childSitemaps.length} sub-sitemaps (${allEntries.length} total URLs).`);
