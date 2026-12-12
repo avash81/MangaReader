@@ -10,7 +10,7 @@
 const https = require('https');
 
 const BASE_URL = 'https://www.managaa.website';
-const KEY = 'a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4';
+const KEY = 'a3eb2e9182608f942ad7c40e4624c75a';
 const KEY_LOCATION = `${BASE_URL}/${KEY}.txt`;
 
 // Static pages

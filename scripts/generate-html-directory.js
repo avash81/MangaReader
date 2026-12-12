@@ -118,6 +118,16 @@ const html = `<!DOCTYPE html>
   <link rel="alternate" hreflang="en" href="https://www.managaa.website/directory">
   <link rel="alternate" hreflang="x-default" href="https://www.managaa.website/directory">
   <link rel="sitemap" type="application/xml" title="Sitemap" href="https://www.managaa.website/sitemap.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Managaa">
+  <meta property="og:title" content="Manga &amp; Webtoon Directory A–Z (${db.length} Series) | Managaa">
+  <meta property="og:description" content="Complete A-Z HTML directory of all ${db.length} curated manga, manhwa, manhua, and webtoon series available to explore and read free on Managaa.">
+  <meta property="og:url" content="https://www.managaa.website/directory">
+  <meta property="og:image" content="https://www.managaa.website/og-managaa.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Manga &amp; Webtoon Directory A–Z (${db.length} Series) | Managaa">
+  <meta name="twitter:description" content="Complete A-Z HTML directory of all ${db.length} curated manga, manhwa, manhua, and webtoon series available to explore and read free on Managaa.">
+  <meta name="twitter:image" content="https://www.managaa.website/og-managaa.png">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="stylesheet" href="/styles.css">
   <script type="application/ld+json">

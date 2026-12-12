@@ -3,11 +3,11 @@
  * Enables sub-100ms load times and offline reading for millions of concurrent users.
  */
 
-const CACHE_NAME = 'managaa-v2.7';
+const CACHE_NAME = 'managaa-v2.8';
 const CORE_ASSETS = [
   './',
   './index.html',
-  './offline.html',
+  './offline',
   './styles.css',
   './app.js',
   './db.js',
@@ -62,7 +62,7 @@ self.addEventListener('fetch', (event) => {
       return caches.match(event.request).then((cached) => {
         if (cached) return cached;
         if (event.request.mode === 'navigate') {
-          return caches.match('./offline.html');
+          return caches.match('./offline');
         }
         return undefined;
       });
